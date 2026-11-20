@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "hourglass-au-option3-seed380338",
+  "label": "Option 3 \u2014 experimental portable alternative",
+  "relationship": "different_voice_from_approved_take_b",
+  "request": {
+    "model_id": "eleven_ttv_v3",
+    "voice_description": "Original Australian male voice, late 30s, contemporary educated Sydney or Melbourne accent\u2014clearly Australian but not broad, ocker, nasal or caricatured. Warm low-mid register with dry wit, intelligent restraint and a slight sardonic edge. Sounds like a technology journalist telling one person a surprising story, not an advertisement, podcast intro, trailer, broadcaster or virtual assistant. Brisk 160\u2013170 words per minute with natural breath, softened consonants, contractions, small hesitations and varied sentence endings. Let curiosity build without hype. Avoid glossy radio polish, booming bass, over-enunciation, upward inflection on every line, metallic brightness, robotic timing and singsong cadence. Distinctive and cinematic but fully original. Clean close microphone.",
+    "text": "Australia didn't invent Wi-Fi. But here's the strange part: your home Wi-Fi works because Australian scientists once searched for exploding black holes\u2014and found nothing. The experiment failed. The maths didn't. Years later, that same maths solved a problem inside ordinary homes: one wireless message arriving again and again, each copy slightly late.",
+    "auto_generate_text": false,
+    "seed": 380338,
+    "loudness": 0.5,
+    "guidance_scale": 5,
+    "should_enhance": true
+  },
+  "selected_preview": 3,
+  "reference_preview_sha256": "4c99a5db72f60a4d49051ea4fdbe69a2418d06422145daa0733f09c0bcfad2d2",
+  "narration": {
+    "model_id": "eleven_v4",
+    "settings": {
+      "stability": 0.3,
+      "similarity_boost": 0.55,
+      "speed": 1,
+      "style": 0,
+      "use_speaker_boost": true
+    }
+  },
+  "validation": {
+    "status": "live_seed_replay_blocked_by_free_plan",
+    "date": "2026-11-06",
+    "developer_account_replay_http": 403,
+    "provider_reason": "Creating a voice through the API is only available on a paid plan.",
+    "seeded_reproduction_verified": false,
+    "cross_account_reproduction_verified": false,
+    "owner_voice_quality_approval": false,
+    "owner_feedback": "Option 3 preferred among new candidates; still synthetic, metallic and higher pitched than approved Take B.",
+    "existing_option3_saved_and_v4_auditioned": true,
+    "original_take_b_seed_and_design_model": "not_recovered"
+  },
+  "media": [
+    {
+      "file": "option3-preview.mp3",
+      "sha256": "4c99a5db72f60a4d49051ea4fdbe69a2418d06422145daa0733f09c0bcfad2d2"
+    },
+    {
+      "file": "option3-v4-sample.mp3",
+      "sha256": "821e5080aa2bd0c7c1384fe616e6f0ac681a6fb902869269ff74d056c37e170c"
+    },
+    {
+      "file": "approved-take-b.wav",
+      "sha256": "2a62f8be770fe16a6b77c3bda05fd3069f05f3b8b3da594a1c438c292cfcf02f"
+    },
+    {
+      "file": "option3-v4-matched.wav",
+      "sha256": "64bd7a7700b7cf98c97975a4652702274dca86c1459af6aeedaaa77c807738c1"
+    }
+  ],
+  "comparison_processing": "Take B and Option 3 matched WAV files use constant gain to -20 LUFS only. Raw design preview and v4 MP3 sample retained."
+}

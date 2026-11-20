@@ -1,0 +1,109 @@
+contract_version: 4
+project_id: "open-sauce-skills-r4"
+topic: "Hourglass gives away, for free, the AI skills clients pay it thousands to set up"
+audience: "Curious operators and business leaders at 20–100-person Australian companies"
+desired_response: "comment"
+content_job: "lead_generation"
+story_type: "promotion"
+viewer_value: "The setup an AI firm charges thousands for, built from 20+ companies, free and usable today without engineers; three concrete examples and a way to make your own."
+cta_required: true
+cta_naturalness_notes: "The question about which job to turn into a skill grows from the skill maker example."
+engagement_trigger: "Money first: what clients pay thousands for, now free."
+commentable_proposition: "Which job would you turn into a skill first?"
+credible_counterposition: "Free skills still need someone to own them; results vary by run."
+caption_mode: "editorial_expansion"
+caption_require_new_information: true
+caption_first_line_must_differ_from_hook: true
+caption_outputs:
+  - "CAPTIONS.md"
+  - "captions.json"
+media_sourcing:
+  primary_source_search_required: true
+  generated_fallback_allowed: false
+  media_source_ledger: "media-ledger.json"
+  visual_credits_required: true
+  notes: "All picture is original code illustration; no third-party logos."
+cover:
+  output: "COVER-SPEC.md"
+  visual_asset_ids: []
+  source_credit_ids:
+    - "S01"
+    - "S02"
+  brand_lock: "hourglass_official_wordmark"
+engagement_risk_limit: "No invented prices or results; the examples are labelled illustrations."
+platforms:
+  - "instagram"
+  - "tiktok"
+  - "linkedin"
+target_duration_sec: 90
+directing:
+  poster_frame: "Skill cards with $X,XXX price tags, FREE slammed across them"
+  first_complete_idea_by_sec: 3
+  hardest_comprehension_shot: "why a skill matters: a chat wiping back to blank every time, replaced by one skill card"
+  continuity_object: "the skill card"
+  motion_route: "hybrid"
+  peak_moment: "the skill maker folding a weekly report into a skill"
+  planned_stop: "Start with one job, then the next"
+  energy_curve:
+    - "money hook"
+    - "free"
+    - "credibility"
+    - "why it matters"
+    - "what's included"
+    - "three demonstrations"
+    - "meaning"
+    - "ask"
+  sync_points:
+    - "price tags slap on on 'thousands'"
+    - "tags tear off and FREE slams on 'free'"
+    - "industry chips pour in on 'twenty companies'"
+    - "the stack drops into the AI window on 'your team'"
+    - "chat wipes on 'from scratch'"
+    - "skill card on 'A skill'"
+    - "1, 2, 3 on 'Here are three'"
+tone:
+  - "generous"
+  - "clear"
+  - "practical"
+story_family: "promotion_value"
+story_hypothesis: "Leading on the price clients pay, then making it free, stops the scroll; explaining why skills matter keeps the viewer for the examples."
+story_clarity:
+  governing_question: "What do clients pay thousands for, and why would my team want it now it's free?"
+  plain_language_retelling: "Clients pay Hourglass thousands to set up the AI skills it runs on; now they're free. They come from AI work at 20+ companies and need no engineers. A skill matters because every new chat starts from scratch; a skill does one job your way every time. There are eleven plus playbooks. Three examples: make AI writing sound human, map how a competitor wins customers, and turn your own weekly job into a skill."
+  actors_and_stable_names:
+    - "Hourglass"
+    - "skills"
+    - "your team"
+  essential_context_before_action:
+    - "the re-explaining problem"
+  terms_to_explain_before_use:
+    - "skill: written instructions your AI follows to do one job your way, every time"
+  likely_confusion_points:
+    - "free with a work email, not anonymous"
+  first_listen_review: "pending"
+  ending:
+    documented_outcome: "Eleven skills are free on Hourglass's site, adding to Claude or ChatGPT in about two minutes."
+    higher_level_meaning: "Turning repeat jobs into skills, one at a time, is how a company becomes AI-native."
+    evidence_bridge: "The skill maker turns a weekly job into a skill that runs the same way every time."
+    viewer_relevance: "Any team has weekly jobs it could turn into skills."
+    source_and_scope_limit: "Hourglass's own pages; examples illustrative."
+    opening_payoff: "The 'free' from the money hook is delivered with how to get it."
+ending_cta:
+  kind: "comment_prompt"
+  spoken_line: "Which job would you turn into a skill first? Tell us below, or get them all at AI Open Sauce, on thehourglass.ai."
+  on_screen_line: "11 free AI skills · thehourglass.ai/open-sauce"
+  connects_to: "the skill maker example and the re-explaining problem"
+  none_reason: null
+must_include:
+  - "free with a work email"
+  - "examples labelled as illustrations"
+must_avoid:
+  - "third-party logos"
+  - "invented prices"
+voice:
+  route: "house_preset"
+  consent_or_licence_id: null
+music:
+  mode: "story_selected"
+  recognition_priority: "medium"
+  licensed_asset_id: "phase-shift"

@@ -1,0 +1,435 @@
+{
+ "project_id": "commbank-scam-bots-r2",
+ "timing_source": "assets/audio/generated/word-timings.json (Take B provider alignment) + 0.15 s placement offset. Narration placed whole; music drops out for the kicker.",
+ "duration_sec": 91.71,
+ "narration_placement": {
+  "file": "assets/audio/generated/narration-provider-original.mp3",
+  "data_start": 0.15,
+  "data_media_start": 0,
+  "data_duration": 88.76
+ },
+ "captions": [
+  {
+   "text": "A scammer spent two hours and / twelve minutes on this call.",
+   "start": 0.15,
+   "end": 4.07
+  },
+  {
+   "text": "The person they were / trying to scam was an AI.",
+   "start": 4.07,
+   "end": 7.11
+  },
+  {
+   "text": "It's one of more than / two hundred thousand bots",
+   "start": 7.11,
+   "end": 9.67
+  },
+  {
+   "text": "run by Apate, a / Sydney company.",
+   "start": 9.67,
+   "end": 12.15
+  },
+  {
+   "text": "And its first customer was",
+   "start": 12.15,
+   "end": 13.67
+  },
+  {
+   "text": "Australia's biggest / bank, CommBank.",
+   "start": 13.67,
+   "end": 16.63
+  },
+  {
+   "text": "Phone calls are where scams / cost Australians the most,",
+   "start": 16.63,
+   "end": 19.75
+  },
+  {
+   "text": "and scammers / are increasingly",
+   "start": 19.75,
+   "end": 21.19
+  },
+  {
+   "text": "using AI to refine / their tactics.",
+   "start": 21.19,
+   "end": 24.07
+  },
+  {
+   "text": "So why would a bank want / scammers on the phone for longer?",
+   "start": 24.07,
+   "end": 27.59
+  },
+  {
+   "text": "The idea began at / a family picnic.",
+   "start": 27.59,
+   "end": 30.07
+  },
+  {
+   "text": "Professor Dali Kaafar / got a scam call,",
+   "start": 30.07,
+   "end": 32.63
+  },
+  {
+   "text": "kept the scammer talking / for forty-four minutes,",
+   "start": 32.63,
+   "end": 35.11
+  },
+  {
+   "text": "then asked: what if AI / could do that, at scale?",
+   "start": 35.11,
+   "end": 39.19
+  },
+  {
+   "text": "So each bot plays a / different Australian,",
+   "start": 39.19,
+   "end": 41.55
+  },
+  {
+   "text": "with its own number, / personality and local slang.",
+   "start": 41.55,
+   "end": 45.11
+  },
+  {
+   "text": "CommBank says hundreds of / thousands of scam calls",
+   "start": 45.11,
+   "end": 47.83
+  },
+  {
+   "text": "have been / diverted to them.",
+   "start": 47.83,
+   "end": 49.55
+  },
+  {
+   "text": "But for the bank, wasting / their time isn't the prize.",
+   "start": 49.55,
+   "end": 53.27
+  },
+  {
+   "text": "While the scammer talks,",
+   "start": 53.27,
+   "end": 54.603
+  },
+  {
+   "text": "the bot records / how the scam works:",
+   "start": 54.603,
+   "end": 56.99
+  },
+  {
+   "text": "the fake links,",
+   "start": 56.99,
+   "end": 58.11
+  },
+  {
+   "text": "and the bank accounts the / money is meant to land in.",
+   "start": 58.11,
+   "end": 60.87
+  },
+  {
+   "text": "CommBank feeds that / into its scam systems",
+   "start": 60.87,
+   "end": 63.31
+  },
+  {
+   "text": "in near real time.",
+   "start": 63.31,
+   "end": 64.99
+  },
+  {
+   "text": "So as tactics change, the / bank can warn customers",
+   "start": 64.99,
+   "end": 68.07
+  },
+  {
+   "text": "and block those scams / before they reach them.",
+   "start": 68.07,
+   "end": 70.99
+  },
+  {
+   "text": "The scammer thinks / they're running a con.",
+   "start": 70.99,
+   "end": 73.23
+  },
+  {
+   "text": "They're actually / handing the bank",
+   "start": 73.23,
+   "end": 74.47
+  },
+  {
+   "text": "the evidence it / needs to stop them.",
+   "start": 74.47,
+   "end": 77.03
+  },
+  {
+   "text": "That's the shift / worth noticing:",
+   "start": 77.03,
+   "end": 79.07
+  },
+  {
+   "text": "AI that doesn't / just answer,",
+   "start": 79.07,
+   "end": 80.95
+  },
+  {
+   "text": "but learns from every / conversation, and acts on it.",
+   "start": 80.95,
+   "end": 84.79
+  },
+  {
+   "text": "What could your / conversations teach you?",
+   "start": 84.79,
+   "end": 87.11
+  },
+  {
+   "text": "Talk to Hourglass.",
+   "start": 87.11,
+   "end": 88.81
+  }
+ ],
+ "events": [
+  {
+   "id": "ev-open",
+   "visual_time_sec": 0.0,
+   "description": "Live call opens: scammer side, reconstructed timer at 2:11:56, the 'victim' card"
+  },
+  {
+   "id": "ev-hook-push",
+   "visual_time_sec": 4.07,
+   "description": "Camera pushes in on the victim card (words: The person)"
+  },
+  {
+   "id": "ev-hook-ai",
+   "visual_time_sec": 6.07,
+   "description": "The victim card flips to AI · BOT ID 48213 (word: AI)"
+  },
+  {
+   "id": "ev-fleet",
+   "visual_time_sec": 7.11,
+   "description": "Cut: one bot handset under Apate's logo (word: It's)"
+  },
+  {
+   "id": "ev-fleet-scale",
+   "visual_time_sec": 7.99,
+   "description": "Handsets fill out ring by ring as the camera rises; 200,000+ lands (words: two hundred thousand)"
+  },
+  {
+   "id": "ev-apate-sydney",
+   "visual_time_sec": 10.95,
+   "description": "Label: Apate · Sydney (word: Sydney)"
+  },
+  {
+   "id": "ev-first-customer",
+   "visual_time_sec": 12.59,
+   "description": "Tag: FIRST CUSTOMER (words: first customer)"
+  },
+  {
+   "id": "ev-cba-mark",
+   "visual_time_sec": 13.67,
+   "description": "CommBank's mark lands beside the tag (word: Australia's biggest bank)"
+  },
+  {
+   "id": "ev-cba-name",
+   "visual_time_sec": 15.35,
+   "description": "Name: CommBank (word: CommBank)"
+  },
+  {
+   "id": "ev-stakes",
+   "visual_time_sec": 16.63,
+   "description": "Cut: a person on a phone call; scam ring pulses; plate: phone calls, biggest scam losses (word: Phone)"
+  },
+  {
+   "id": "ev-ai-tactics",
+   "visual_time_sec": 21.59,
+   "description": "Red glitching plate: scammers use AI to refine tactics (word: AI)"
+  },
+  {
+   "id": "ev-question",
+   "visual_time_sec": 24.07,
+   "description": "Call controls appear; camera pushes in (word: So why)"
+  },
+  {
+   "id": "ev-callctl",
+   "visual_time_sec": 25.12,
+   "description": "The call controls appear as the push-in lands (words: So why)"
+  },
+  {
+   "id": "ev-hangup-away",
+   "visual_time_sec": 25.19,
+   "description": "The hang-up button slides away and the call bar keeps stretching (word: want)"
+  },
+  {
+   "id": "ev-kaafar",
+   "visual_time_sec": 27.59,
+   "description": "Cut: Kaafar's press photo and the picnic memory (words: The idea)"
+  },
+  {
+   "id": "ev-picnic",
+   "visual_time_sec": 29.19,
+   "description": "Label: FAMILY PICNIC (word: picnic)"
+  },
+  {
+   "id": "ev-kaafar-name",
+   "visual_time_sec": 30.07,
+   "description": "Name strip: Prof. Dali Kaafar (word: Professor)"
+  },
+  {
+   "id": "ev-picnic-answer",
+   "visual_time_sec": 32.63,
+   "description": "The picnic call timer starts (word: kept)"
+  },
+  {
+   "id": "ev-picnic-44",
+   "visual_time_sec": 34.18,
+   "description": "The timer settles on 44:00 (words: forty-four minutes)"
+  },
+  {
+   "id": "ev-scale",
+   "visual_time_sec": 36.07,
+   "description": "Camera pulls back from the picnic (words: what if AI)"
+  },
+  {
+   "id": "ev-scale-grid",
+   "visual_time_sec": 37.75,
+   "description": "The picnic phone copies outward into a grid (words: at scale)"
+  },
+  {
+   "id": "ev-personas",
+   "visual_time_sec": 39.19,
+   "description": "Cut: three persona cards (words: So each bot)"
+  },
+  {
+   "id": "ev-persona-number",
+   "visual_time_sec": 42.15,
+   "description": "Each card's phone number appears (word: number)"
+  },
+  {
+   "id": "ev-persona-personality",
+   "visual_time_sec": 42.79,
+   "description": "Each card's personality appears (word: personality)"
+  },
+  {
+   "id": "ev-persona-slang",
+   "visual_time_sec": 44.07,
+   "description": "Each card's slang line appears (word: slang)"
+  },
+  {
+   "id": "ev-junction",
+   "visual_time_sec": 45.11,
+   "description": "Camera moves down to the junction; red scam calls head toward customers (words: CommBank says)"
+  },
+  {
+   "id": "ev-diverted-tag",
+   "visual_time_sec": 45.91,
+   "description": "Tag: hundreds of thousands diverted (word: hundreds)"
+  },
+  {
+   "id": "ev-build",
+   "visual_time_sec": 47.35,
+   "description": "Diverted calls quicken and the bot branch brightens ahead of the turn"
+  },
+  {
+   "id": "ev-divert",
+   "visual_time_sec": 48.07,
+   "description": "The switch flips; calls bend into the bots (word: diverted)"
+  },
+  {
+   "id": "ev-turn",
+   "visual_time_sec": 49.55,
+   "description": "Cut inside one bot conversation (word: But)"
+  },
+  {
+   "id": "ev-waste-strike",
+   "visual_time_sec": 51.67,
+   "description": "TIME WASTED is struck through (word: isn't)"
+  },
+  {
+   "id": "ev-scam-message",
+   "visual_time_sec": 53.27,
+   "description": "The scammer's payment request arrives with a link (word: While)"
+  },
+  {
+   "id": "ev-account-message",
+   "visual_time_sec": 53.81,
+   "description": "The scammer sends the account details"
+  },
+  {
+   "id": "ev-recording",
+   "visual_time_sec": 54.95,
+   "description": "RECORDING header pulses (word: records)"
+  },
+  {
+   "id": "ev-link-flag",
+   "visual_time_sec": 57.11,
+   "description": "The fake link is flagged (word: fake)"
+  },
+  {
+   "id": "ev-account-flag",
+   "visual_time_sec": 58.55,
+   "description": "The account is flagged: where the money lands (word: accounts)"
+  },
+  {
+   "id": "ev-intel-wire",
+   "visual_time_sec": 60.87,
+   "description": "The two evidence chips slide down the wire into the bank; camera follows (words: CommBank feeds)"
+  },
+  {
+   "id": "ev-systems",
+   "visual_time_sec": 62.71,
+   "description": "The scam systems light as the evidence arrives (word: systems)"
+  },
+  {
+   "id": "ev-near-real-time",
+   "visual_time_sec": 63.51,
+   "description": "Tag: near real time (words: near real time)"
+  },
+  {
+   "id": "ev-tactics-change",
+   "visual_time_sec": 65.43,
+   "description": "Tick: new pattern added (word: tactics)"
+  },
+  {
+   "id": "ev-customer-warning",
+   "visual_time_sec": 67.31,
+   "description": "A customer's phone shows a scam warning (word: warn)"
+  },
+  {
+   "id": "ev-blocked",
+   "visual_time_sec": 68.39,
+   "description": "BLOCKED stamps on the payment (word: block)"
+  },
+  {
+   "id": "ev-callback",
+   "visual_time_sec": 70.99,
+   "description": "Cut back to the opening call (words: The scammer thinks)"
+  },
+  {
+   "id": "ev-evidence-stamp",
+   "visual_time_sec": 74.63,
+   "description": "The call is stamped EVIDENCE · 1 LINK · 1 ACCOUNT (word: evidence)"
+  },
+  {
+   "id": "ev-meaning",
+   "visual_time_sec": 77.03,
+   "description": "Cut: a single ANSWER pill (word: That's)"
+  },
+  {
+   "id": "ev-answer",
+   "visual_time_sec": 79.07,
+   "description": "ANSWER pill lights (words: AI that doesn't just answer)"
+  },
+  {
+   "id": "ev-learns",
+   "visual_time_sec": 81.19,
+   "description": "The loop draws: conversation → learn (word: learns)"
+  },
+  {
+   "id": "ev-acts",
+   "visual_time_sec": 83.51,
+   "description": "Loop completes: act (word: acts)"
+  },
+  {
+   "id": "ev-endcard",
+   "visual_time_sec": 84.79,
+   "description": "End card: wordmark and the question (words: What could)"
+  }
+ ]
+}

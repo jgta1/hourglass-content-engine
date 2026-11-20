@@ -1,0 +1,263 @@
+{
+  "schema_version": 2,
+  "purpose": "Describe the central explanation and the spatial shot plan before animating. Agent working fields reviewed inside the story-direction review; not a new human form or proof of comprehension.",
+  "camera": {
+    "world": "#world",
+    "frame": [
+      540,
+      640
+    ]
+  },
+  "beats": [
+    {
+      "id": "retype-to-skill",
+      "role": "central_proof",
+      "kind": "state_change",
+      "source_claims": [
+        "C04",
+        "C05",
+        "C08"
+      ],
+      "viewer_understanding": "Without a skill you re-explain the same job in every chat; a skill captures it once so it runs the same way every time, for anyone on the team.",
+      "original_meaning": "Each new chat starts blank, so the same instructions are typed again.",
+      "changed_meaning": "One skill card replaces the retyped instructions.",
+      "consequence": "Three teammates run the weekly-report skill and get matching reports.",
+      "factual_limit": "Illustrative chats and report.",
+      "states": [
+        {
+          "role": "evidence",
+          "visible_state": "a chat wipes back to blank and the instructions are typed again",
+          "event_id": "ev-scratch",
+          "visible_label": "New chat"
+        },
+        {
+          "role": "interpretation",
+          "visible_state": "one skill card replaces the retyping",
+          "event_id": "ev-skill-replaces",
+          "visible_label": "Your way, every time"
+        },
+        {
+          "role": "consequence",
+          "visible_state": "three teammates run the same skill and get matching reports",
+          "event_id": "ev-three-runs",
+          "visible_label": "Same every time"
+        }
+      ]
+    },
+    {
+      "id": "free-value",
+      "role": "context",
+      "kind": "state_change",
+      "source_claims": [
+        "C01",
+        "C03"
+      ],
+      "viewer_understanding": "Skills that clients pay thousands for are now free.",
+      "original_meaning": "The company's working skill cards, each priced $X,XXX.",
+      "changed_meaning": "The price tags tear off under a FREE stamp.",
+      "consequence": "What 20+ companies taught Hourglass drops into your team's AI.",
+      "factual_limit": "Placeholder prices; no invented amounts.",
+      "states": [
+        {
+          "role": "before",
+          "visible_state": "price tags on the skill cards",
+          "event_id": "ev-thousands"
+        },
+        {
+          "role": "after",
+          "visible_state": "tags torn off, FREE stamped",
+          "event_id": "ev-free-stamp"
+        }
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "S1",
+      "subject": "the AI skills the company runs on",
+      "viewer_relationship": "close on the live stack of skill cards",
+      "action": "cards light up in a ripple; $X,XXX tags slap onto them; on 'free' the tags tear away and FREE slams across",
+      "visible_state": "what clients pay thousands for is free",
+      "visible_label": "FREE",
+      "camera": {
+        "type": "cut",
+        "focus": [
+          1070,
+          840
+        ],
+        "scale": 1.0,
+        "reason": "money first, in motion from frame one",
+        "at_sec": 0
+      },
+      "handoff": "cut to what 20+ companies taught Hourglass"
+    },
+    {
+      "id": "S1b",
+      "subject": "what 20+ companies taught Hourglass",
+      "viewer_relationship": "facing the stack as industries pour in",
+      "action": "industry chips stream into the stack; '20+ companies' counts up; the stack drops into a team's AI window",
+      "visible_state": "learned at 20+ companies, ready for your team",
+      "visible_label": "20+ companies",
+      "camera": {
+        "type": "cut",
+        "focus": [
+          5470,
+          2730
+        ],
+        "scale": 1.0,
+        "reason": "credibility and 'today, no engineers' made visible",
+        "event_id": "ev-learned"
+      },
+      "handoff": "cut to a new AI chat"
+    },
+    {
+      "id": "S2",
+      "subject": "a new AI chat",
+      "viewer_relationship": "facing the chat window",
+      "action": "the chat wipes to blank and the instructions are typed again, three times; one skill card replaces them",
+      "visible_state": "a skill ends starting from scratch",
+      "visible_label": "Your way, every time",
+      "camera": {
+        "type": "cut",
+        "focus": [
+          3245,
+          740
+        ],
+        "scale": 1.0,
+        "reason": "the problem before the product",
+        "event_id": "ev-why"
+      },
+      "handoff": "cut to Hourglass's eleven skills"
+    },
+    {
+      "id": "S3",
+      "subject": "Hourglass's eleven skills",
+      "viewer_relationship": "facing the grid of skill cards",
+      "action": "eleven named skill cards arrive in order, a playbooks shelf and 'more on the way' slots join, then three light as 1, 2, 3",
+      "visible_state": "eleven skills plus playbooks; three shown",
+      "visible_label": "11 skills",
+      "camera": {
+        "type": "cut",
+        "focus": [
+          1090,
+          2700
+        ],
+        "scale": 1.0,
+        "reason": "show the size of what's free",
+        "event_id": "ev-eleven"
+      },
+      "handoff": "cut to an AI-drafted email"
+    },
+    {
+      "id": "S4",
+      "subject": "an AI-drafted email",
+      "viewer_relationship": "reading the draft",
+      "action": "the giveaway phrases highlight and strike out; a plain human version settles",
+      "visible_state": "AI writing that reads like a person",
+      "visible_label": "Sound less like AI",
+      "camera": {
+        "type": "cut",
+        "focus": [
+          3245,
+          2700
+        ],
+        "scale": 1.0,
+        "reason": "the change has to be readable",
+        "event_id": "ev-ex1"
+      },
+      "handoff": "cut to a competitor's path to a sale"
+    },
+    {
+      "id": "S5",
+      "subject": "a competitor's path to a sale",
+      "viewer_relationship": "looking down at the map",
+      "action": "a website card unrolls into Ad → Page → Call → Deal with 'worth copying' tags",
+      "visible_state": "how a rival wins customers",
+      "visible_label": "Funnel teardown",
+      "camera": {
+        "type": "cut",
+        "focus": [
+          1090,
+          4620
+        ],
+        "scale": 1.0,
+        "reason": "revenue value made visible",
+        "event_id": "ev-ex2"
+      },
+      "handoff": "cut to a weekly report folding into a skill"
+    },
+    {
+      "id": "S6",
+      "subject": "a weekly report folding into a skill",
+      "viewer_relationship": "facing the skill card and the team",
+      "action": "scattered steps fold into a 'Weekly report' skill card; three teammates run it and get matching reports",
+      "visible_state": "your own repeat work as a skill",
+      "visible_label": "Skill maker",
+      "camera": {
+        "type": "cut",
+        "focus": [
+          3218,
+          4620
+        ],
+        "scale": 1.0,
+        "reason": "the biggest value, and it answers the opening problem",
+        "event_id": "ev-ex3"
+      },
+      "handoff": "cut to the team's skills building into a tower"
+    },
+    {
+      "id": "S7",
+      "subject": "the team's skills building into a tower",
+      "viewer_relationship": "facing the tower as it builds",
+      "action": "skill blocks stack one on top of another; a value bar rises; AI-native crowns the top",
+      "visible_state": "one job, then the next",
+      "visible_label": "AI-native",
+      "camera": {
+        "type": "cut",
+        "focus": [
+          1092,
+          6520
+        ],
+        "scale": 1.0,
+        "reason": "the meaning as accumulation",
+        "event_id": "ev-shelf"
+      },
+      "handoff": "cut to how to get them"
+    },
+    {
+      "id": "S8",
+      "subject": "how to get them",
+      "viewer_relationship": "facing three setup facts",
+      "action": "Claude or ChatGPT · about 2 minutes · free with a work email, each lighting on its word",
+      "visible_state": "easy and free",
+      "camera": {
+        "type": "cut",
+        "focus": [
+          3245,
+          6520
+        ],
+        "scale": 1.0,
+        "reason": "ease before the ask",
+        "event_id": "ev-setup"
+      },
+      "handoff": "cut to the Hourglass end card"
+    },
+    {
+      "id": "S9",
+      "subject": "the Hourglass end card",
+      "viewer_relationship": "clean field",
+      "action": "wordmark, the question and the address settle",
+      "visible_state": "Which job would you turn into a skill first?",
+      "camera": {
+        "type": "cut",
+        "focus": [
+          5470,
+          800
+        ],
+        "scale": 1.0,
+        "reason": "brand field clear of the guards",
+        "event_id": "ev-endcard"
+      }
+    }
+  ]
+}

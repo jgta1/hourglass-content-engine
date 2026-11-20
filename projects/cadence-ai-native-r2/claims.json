@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "project_id": "cadence-ai-native-r2",
+  "checked_at": "2026-11-11",
+  "status": "story_direction_approved",
+  "claims": [
+    {
+      "id": "C01",
+      "script_line": 1,
+      "wording": "Cadence Property Group has 36 staff and about $1 billion in its pipeline.",
+      "source": "S01",
+      "source_url": "https://thehourglass.ai/results/cadence-property-group",
+      "exact_source_text": "It has 36 staff and about $1 billion in its pipeline.",
+      "verification": "supported",
+      "confidence": "confirmed",
+      "event_status": "not_applicable",
+      "script_condition": "Stated directly on the results page; shown as a count-up that lands on the stated figure."
+    },
+    {
+      "id": "C02",
+      "script_line": 1,
+      "wording": "Five people were using AI at kickoff, mostly as a chatbot; seven weeks after kickoff most of the office was using it.",
+      "source": "S01",
+      "source_url": "https://thehourglass.ai/results/cadence-property-group",
+      "exact_source_text": "7 weeks From 5 people using AI to most of the office",
+      "verification": "supported",
+      "confidence": "confirmed",
+      "event_status": "not_applicable",
+      "script_condition": "Stated directly on the results page; shown as a count-up that lands on the stated figure."
+    },
+    {
+      "id": "C03",
+      "script_line": 1,
+      "wording": "Seven weeks after kickoff, staff with no coding background were building their own tools.",
+      "source": "S01",
+      "source_url": "https://thehourglass.ai/results/cadence-property-group",
+      "exact_source_text": "staff with no coding background were building their own tools",
+      "verification": "attributed",
+      "confidence": "attributed_to_source",
+      "event_status": "not_applicable"
+    },
+    {
+      "id": "C04",
+      "script_line": 2,
+      "wording": "Cadence's work involves a lot of compliance, administration, reporting and information processing; presentations were 'massively time-consuming'.",
+      "source": "S01",
+      "source_url": "https://thehourglass.ai/results/cadence-property-group",
+      "exact_source_text": "there's a lot of compliance, there's a lot of administration, there's a lot of reporting",
+      "verification": "attributed",
+      "confidence": "attributed_to_source",
+      "event_status": "not_applicable"
+    },
+    {
+      "id": "C05",
+      "script_line": 2,
+      "wording": "Staff used AI 'like a glorified Google search engine'.",
+      "source": "S01",
+      "source_url": "https://thehourglass.ai/results/cadence-property-group",
+      "exact_source_text": "it took a long time for people to stop using AI as like a glorified Google search engine",
+      "verification": "attributed",
+      "confidence": "attributed_to_source",
+      "event_status": "not_applicable"
+    },
+    {
+      "id": "C06",
+      "script_line": 2,
+      "wording": "The operations manager: 'we're not software engineers'.",
+      "source": "S01",
+      "source_url": "https://thehourglass.ai/results/cadence-property-group",
+      "exact_source_text": "the truth is we're in the property sector. You know, we're not software engineers.",
+      "verification": "attributed",
+      "confidence": "attributed_to_source",
+      "event_status": "not_applicable"
+    },
+    {
+      "id": "C07",
+      "script_line": 3,
+      "wording": "Email sorting for the executive assistants' inboxes started with labels only until the labels were right; it labels and drafts, a person sends; it never sends or deletes anything.",
+      "source": "S01",
+      "source_url": "https://thehourglass.ai/results/cadence-property-group",
+      "exact_source_text": "It started with labels only, until the labels were right. ... It labels and drafts, a person sends. ... never sends or deletes anything.",
+      "verification": "attributed",
+      "confidence": "attributed_to_source",
+      "event_status": "not_applicable"
+    },
+    {
+      "id": "C08",
+      "script_line": 3,
+      "wording": "In the week to 23 October the email sorting handled 3,686 emails.",
+      "source": "S01",
+      "source_url": "https://thehourglass.ai/results/cadence-property-group",
+      "exact_source_text": "In the week to 23 October the email sorting handled 3,686 emails",
+      "verification": "supported",
+      "confidence": "confirmed",
+      "event_status": "not_applicable",
+      "script_condition": "Stated directly on the results page; shown as a count-up that lands on the stated figure."
+    },
+    {
+      "id": "C09",
+      "script_line": 4,
+      "wording": "A company AI brain reads Cadence's SharePoint and email and is backed up to Cadence's own GitHub.",
+      "source": "S01",
+      "source_url": "https://thehourglass.ai/results/cadence-property-group",
+      "exact_source_text": "The brain reads Cadence's SharePoint and email ... It is backed up to Cadence's own GitHub.",
+      "verification": "attributed",
+      "confidence": "attributed_to_source",
+      "event_status": "not_applicable"
+    },
+    {
+      "id": "C10",
+      "script_line": 5,
+      "wording": "A shared library of skills includes skills for sign-off sheets and equity drawdown notices.",
+      "source": "S01",
+      "source_url": "https://thehourglass.ai/results/cadence-property-group",
+      "exact_source_text": "skills for sign-off sheets and equity drawdown notices",
+      "verification": "attributed",
+      "confidence": "attributed_to_source",
+      "event_status": "not_applicable"
+    },
+    {
+      "id": "C11",
+      "script_line": 6,
+      "wording": "Hourglass trained the team and ran a working session every fortnight; it helped build the foundations, then taught the team to build on top.",
+      "source": "S01",
+      "source_url": "https://thehourglass.ai/results/cadence-property-group",
+      "exact_source_text": "Training for the team, and a working session every fortnight. ... We helped the team build the foundations, then taught them to build on top of them.",
+      "verification": "attributed",
+      "confidence": "attributed_to_source",
+      "event_status": "not_applicable"
+    },
+    {
+      "id": "C12",
+      "script_line": 7,
+      "wording": "A finance team member with no coding experience built interactive websites that show the finance numbers; a new deal is set up by dragging in one email.",
+      "source": "S01",
+      "source_url": "https://thehourglass.ai/results/cadence-property-group",
+      "exact_source_text": "has no coding experience. He built interactive websites that show the finance numbers ... I drag an email and I tell it to set up the deal",
+      "verification": "attributed",
+      "confidence": "attributed_to_source",
+      "event_status": "not_applicable"
+    },
+    {
+      "id": "C13",
+      "script_line": 7,
+      "wording": "The operations manager puts presentations at half the time, at least.",
+      "source": "S01",
+      "source_url": "https://thehourglass.ai/results/cadence-property-group",
+      "exact_source_text": "Brock puts presentations at half the time , at least.",
+      "verification": "attributed",
+      "confidence": "attributed_to_source",
+      "event_status": "not_applicable"
+    },
+    {
+      "id": "C14",
+      "script_line": 8,
+      "wording": "The operations manager's advice: 'This space moves so fast, you need to have someone in your corner.'",
+      "source": "S01",
+      "source_url": "https://thehourglass.ai/results/cadence-property-group",
+      "exact_source_text": "This space moves so fast, you need to have someone in your corner.",
+      "verification": "attributed",
+      "confidence": "attributed_to_source",
+      "event_status": "not_applicable"
+    },
+    {
+      "id": "C15",
+      "script_line": 9,
+      "wording": "If your team still uses AI as a search box, talk to Hourglass (Hourglass's ask).",
+      "source": "editorial",
+      "source_url": "editorial",
+      "exact_source_text": "Hourglass ask",
+      "verification": "interpretation",
+      "confidence": "editorial",
+      "event_status": "not_applicable"
+    }
+  ]
+}

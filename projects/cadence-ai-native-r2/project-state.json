@@ -1,0 +1,42 @@
+{
+ "contract_version": 4,
+ "project_id": "cadence-ai-native-r2",
+ "current_stage": "finished_preview_review",
+ "approved": {
+  "idea": true,
+  "script": true,
+  "storyboard": true,
+  "picture": true,
+  "voice": true,
+  "mix": true,
+  "render": true
+ },
+ "artifacts": {
+  "narration": "assets/audio/generated/narration-provider-original.mp3",
+  "word_timings": "word-timings.json (provider alignment + 0.15 s placement)",
+  "film": "index.html",
+  "cover": "cover.png, cover-4x5.png (source renders/cover/index.html)",
+  "captions": "CAPTIONS.md, captions.json",
+  "renders": {
+   "original-score": {
+    "file": "renders/original-score.mp4",
+    "sha256": "123825aeadca98fe6e35045cf06255fdfe50cd2f394faaf711ff8b996df29dad",
+    "size": "1080x1920",
+    "audio": true,
+    "rendered_on": "2026-11-20"
+   },
+   "musicless": {
+    "file": "renders/musicless.mp4",
+    "sha256": "0e9215cdd20c8cb096ea10728d73f6abece22e4ff5fe84253ad1fad9321ae572",
+    "size": "1080x1920",
+    "audio": true,
+    "rendered_on": "2026-11-20"
+   }
+  }
+ },
+ "story_type": "client_story",
+ "narration_chars": 1373,
+ "pending_items": [
+  "Obtain Cadence’s written consent before publication."
+ ]
+}

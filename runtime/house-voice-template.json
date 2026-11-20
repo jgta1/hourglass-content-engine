@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "purpose": "Deprecated historical approximation; not used by setup. See voice-recreation/option3.json for the recovered-prompt experimental alternative.",
+  "reference": {
+    "provider": "elevenlabs",
+    "name": "Hourglass Signal AU 01",
+    "voice_id": "8NHcqrc9YdLfrfDMi8tb",
+    "category": "generated",
+    "model_id": "eleven_v4",
+    "access": "original workspace only unless provider explicitly supports another route",
+    "audio": "runtime/voice-recreation/approved-take-b.wav"
+  },
+  "delivery_settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.55,
+    "speed": 1.0
+  },
+  "recreation": {
+    "status": "approximation_not_original_prompt_not_auditioned",
+    "prompt": "Native English, contemporary general Australian. Adult male. Studio quality. Persona: curious investigative storyteller. Emotion: engaged, thoughtful, understated. Conversational delivery with natural connected speech, light variation in pace and short purposeful pauses. Warm, dry and close, without a booming announcer tone. Underplay dramatic phrases and technical terms; avoid exaggerated consonants or a theatrical character performance.",
+    "preview_text": "They put an AI in charge of a snack shop. Customers found they could talk it into giving things away. It was an experiment, with people doing the physical restocking. The interesting part was what happened when the AI had to make the decisions.",
+    "requires": "A new explicit owner decision to replace the preset, paid sample approval and listening acceptance. Never a fallback for missing access."
+  },
+  "limitations": [
+    "Settings do not grant access to the reference voice.",
+    "No voice weights, credentials or guaranteed identical reconstruction are included.",
+    "Confirm selected model and settings support in the connected account; do not silently change the locked voice."
+  ],
+  "current_experimental_recipe": "runtime/voice-recreation/option3.json"
+}

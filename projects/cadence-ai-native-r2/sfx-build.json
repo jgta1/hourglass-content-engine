@@ -1,0 +1,271 @@
+{
+  "generator": "hourglass_procedural_micro_foley_v1",
+  "paid_calls": 0,
+  "cues": [
+    {
+      "id": "sfx-label-fix",
+      "file": "assets/audio/sfx/label-fix-v1.wav",
+      "recipe": "ui_latch",
+      "seed": 63,
+      "sha256": "6e0fb83244967587d2e745c146a40bcbc5c5a21fd41f5d634c8638053b3ae598",
+      "duration": 0.18
+    },
+    {
+      "id": "sfx-draft",
+      "file": "assets/audio/sfx/draft-v1.wav",
+      "recipe": "paper_slide",
+      "seed": 64,
+      "sha256": "659b51668afe8524865f7d0149520849f434cabea37e9ac4e80db7587416984f",
+      "duration": 0.38
+    },
+    {
+      "id": "sfx-tick",
+      "file": "assets/audio/sfx/signoff-tick-v1.wav",
+      "recipe": "pen_ticks",
+      "seed": 65,
+      "sha256": "804af91f48578a1d8d667a8422641e0e0a9a91411bc26b84a8a43168b5b1a91e",
+      "duration": 0.2
+    },
+    {
+      "id": "sfx-drag",
+      "file": "assets/audio/sfx/deal-drag-v1.wav",
+      "recipe": "paper_slide",
+      "seed": 66,
+      "sha256": "17088e349a22371cd8e37d39c8e9f513c36ef08f82448a4f6ac27a4c45db0af9",
+      "duration": 0.38
+    },
+    {
+      "id": "sfx-folders",
+      "file": "assets/audio/sfx/deal-folders-v1.wav",
+      "recipe": "ui_latch",
+      "seed": 67,
+      "sha256": "82eae44b361ca01bc6ec959ca08822d2056697a9453a2de562644f06a8066afa",
+      "duration": 0.18
+    },
+    {
+      "id": "sfx-count-1bn",
+      "file": "assets/audio/sfx/count-1bn-v1.wav",
+      "recipe": "counter",
+      "seed": 81,
+      "sha256": "946aee0faf2bc8908052658f2279591cd3b2cfd0310b355223e453cba5b24e5a",
+      "duration": 1.1
+    },
+    {
+      "id": "sfx-1bn-land",
+      "file": "assets/audio/sfx/land-1bn-v1.wav",
+      "recipe": "rubber_stamp",
+      "seed": 82,
+      "sha256": "1824a2f620754ebd255b2bfbe67174761c28c0f8e5be5d2a8d8cfc410f989fdd",
+      "duration": 0.4
+    },
+    {
+      "id": "sfx-five-run",
+      "file": "assets/audio/sfx/five-run-v1.wav",
+      "recipe": "tick_run",
+      "seed": 83,
+      "sha256": "fb38a21eb794f810307b2690d8ea3ebd53acdc98831ed15446016d1bf263ed03",
+      "duration": 0.9
+    },
+    {
+      "id": "sfx-flood",
+      "file": "assets/audio/sfx/flood-v1.wav",
+      "recipe": "tick_run",
+      "seed": 84,
+      "sha256": "de00ec32e0eccb9c746c900df495af4ce74bc312300eca923c307e6df90b0be4",
+      "duration": 1.2
+    },
+    {
+      "id": "sfx-tools",
+      "file": "assets/audio/sfx/tools-v1.wav",
+      "recipe": "tick_run",
+      "seed": 85,
+      "sha256": "0112a487a3b1d78c203f6af4ed645035621352406e511bcd1f3db82402376b1e",
+      "duration": 0.7
+    },
+    {
+      "id": "sfx-steps",
+      "file": "assets/audio/sfx/steps-v1.wav",
+      "recipe": "soft_pop",
+      "seed": 86,
+      "sha256": "0f979b9a7b4e4c77a58ef542ad05b9224333924173b12820829799969e1e6ba8",
+      "duration": 0.12
+    },
+    {
+      "id": "sfx-piles",
+      "file": "assets/audio/sfx/piles-v1.wav",
+      "recipe": "paper_peel",
+      "seed": 87,
+      "sha256": "0227470f51fbcdf3d1aab149ebe447dd3aeabcd36f8791720016234ffab5dc4e",
+      "duration": 0.62
+    },
+    {
+      "id": "sfx-bubble",
+      "file": "assets/audio/sfx/bubble-v1.wav",
+      "recipe": "soft_pop",
+      "seed": 88,
+      "sha256": "ccd785a1597a907de1072bb225a11d5e7382ecb88f9ee8f5cbd295fb08fed4b2",
+      "duration": 0.12
+    },
+    {
+      "id": "sfx-engq",
+      "file": "assets/audio/sfx/engq-v2.wav",
+      "recipe": "soft_pop",
+      "seed": 89,
+      "sha256": "cf6db79d037e5a9ebe91b9f0d2bb9417d9d87077348fae69c08991bc4b2b7f20",
+      "duration": 0.12
+    },
+    {
+      "id": "sfx-inbox",
+      "file": "assets/audio/sfx/inbox-v1.wav",
+      "recipe": "tick_run",
+      "seed": 90,
+      "sha256": "acafac210740c56a0f18e08e305f115f492948567e1092311704c7f94b6b17b8",
+      "duration": 0.75
+    },
+    {
+      "id": "sfx-wrong",
+      "file": "assets/audio/sfx/wrong-v1.wav",
+      "recipe": "tick_run",
+      "seed": 91,
+      "sha256": "a30aae69299193dce2ff57ff3a15967affd6608f834a862d244b29d7551ad97f",
+      "duration": 0.5
+    },
+    {
+      "id": "sfx-safeguard",
+      "file": "assets/audio/sfx/safeguard-v1.wav",
+      "recipe": "ui_latch",
+      "seed": 92,
+      "sha256": "420be5da9183aae1aeff3e55993e3b6e99bcd49364d714925e9075e535e58a03",
+      "duration": 0.18
+    },
+    {
+      "id": "sfx-count-emails",
+      "file": "assets/audio/sfx/count-emails-v1.wav",
+      "recipe": "counter",
+      "seed": 93,
+      "sha256": "cc573a9f8b857916593aebd99e6ded54fedc8032ead442b66428c5fd352b04c7",
+      "duration": 1.4
+    },
+    {
+      "id": "sfx-sp",
+      "file": "assets/audio/sfx/sp-v1.wav",
+      "recipe": "graphite",
+      "seed": 94,
+      "sha256": "53f76caded368099a9194646e5be65907a63ea6eb480c67ed7fdf16a8d43f454",
+      "duration": 0.45
+    },
+    {
+      "id": "sfx-em",
+      "file": "assets/audio/sfx/em-v1.wav",
+      "recipe": "graphite",
+      "seed": 95,
+      "sha256": "254d851c07f8620f5ea1b07d3ffac2e0a2d12a29430a1b6b12976cf34f4c89d8",
+      "duration": 0.45
+    },
+    {
+      "id": "sfx-backup",
+      "file": "assets/audio/sfx/backup-v1.wav",
+      "recipe": "air_pass",
+      "seed": 96,
+      "sha256": "8e43aa2c736cccdaa7df9a209732a4e085fbd4eb393024344441acfb6a11b1a0",
+      "duration": 0.8
+    },
+    {
+      "id": "sfx-drawdown",
+      "file": "assets/audio/sfx/drawdown-v1.wav",
+      "recipe": "pen_ticks",
+      "seed": 97,
+      "sha256": "fb775fb7a96810777cf03fca33c488d2c560a08bf488052d02cca343deb7ac74",
+      "duration": 1.0
+    },
+    {
+      "id": "sfx-shared",
+      "file": "assets/audio/sfx/shared-v1.wav",
+      "recipe": "tick_run",
+      "seed": 98,
+      "sha256": "a30aae69299193dce2ff57ff3a15967affd6608f834a862d244b29d7551ad97f",
+      "duration": 0.5
+    },
+    {
+      "id": "sfx-sessions",
+      "file": "assets/audio/sfx/sessions-v1.wav",
+      "recipe": "tick_run",
+      "seed": 99,
+      "sha256": "1f0afe17ac1a90567d729e3f150113bd7c87dec0e53fc35b05778e13233627f7",
+      "duration": 0.56
+    },
+    {
+      "id": "sfx-teamtools",
+      "file": "assets/audio/sfx/teamtools-v1.wav",
+      "recipe": "tick_run",
+      "seed": 100,
+      "sha256": "703fe42a3fa91cdc1b2224acc914ce821ab638e8966761280c02f434ce342e36",
+      "duration": 0.4
+    },
+    {
+      "id": "sfx-bars",
+      "file": "assets/audio/sfx/bars-v1.wav",
+      "recipe": "tick_run",
+      "seed": 101,
+      "sha256": "a30aae69299193dce2ff57ff3a15967affd6608f834a862d244b29d7551ad97f",
+      "duration": 0.5
+    },
+    {
+      "id": "sfx-pres",
+      "file": "assets/audio/sfx/pres-v1.wav",
+      "recipe": "soft_pop",
+      "seed": 102,
+      "sha256": "974f0a8d07a4032eac4a0e458f8c3eb42643be2ca0c54cf6b3dc0a4b75364224",
+      "duration": 0.12
+    },
+    {
+      "id": "sfx-cta",
+      "file": "assets/audio/sfx/cta-v1.wav",
+      "recipe": "ui_latch",
+      "seed": 103,
+      "sha256": "cb37e273b80bba80a0130737eb56e5b6de707f63353e9426af6c09776a2255cd",
+      "duration": 0.18
+    },
+    {
+      "id": "sfx-inside",
+      "file": "assets/audio/sfx/inside-v1.wav",
+      "recipe": "air_pass",
+      "seed": 104,
+      "sha256": "4a76b9d24fbf924126b01bc6ab4073bcfcffe263419d4a9d954020a9b9aa4085",
+      "duration": 0.7
+    },
+    {
+      "id": "sfx-typing",
+      "file": "assets/audio/sfx/typing-v1.wav",
+      "recipe": "tick_run",
+      "seed": 105,
+      "sha256": "8b28489c924c7b186dea3f1dbd4655d4a99ae72bc62f64c7f1e3f358d0dced3d",
+      "duration": 0.75
+    },
+    {
+      "id": "sfx-results",
+      "file": "assets/audio/sfx/results-v1.wav",
+      "recipe": "soft_pop",
+      "seed": 106,
+      "sha256": "299042e5f808cb20665ec5321004b90d1cbb50458e3c1ff66dbe8b79d1d55d4f",
+      "duration": 0.12
+    },
+    {
+      "id": "sfx-tabs",
+      "file": "assets/audio/sfx/tabs-v1.wav",
+      "recipe": "tick_run",
+      "seed": 107,
+      "sha256": "61d836309e9cf74b8e13b391415309bd9094cafc1b3a189b4d20d8537b9cd1b1",
+      "duration": 0.9
+    },
+    {
+      "id": "sfx-bury",
+      "file": "assets/audio/sfx/bury-v1.wav",
+      "recipe": "paper_slide",
+      "seed": 108,
+      "sha256": "861acbb4d3588688dde45ef4cc3d929140149b707d5cb29126525a726ea4920a",
+      "duration": 0.45
+    }
+  ],
+  "listening_acceptance": "pending"
+}

@@ -1,0 +1,359 @@
+{
+  "schema_version": 2,
+  "purpose": "Describe the central explanation and the spatial shot plan before animating. Agent working fields reviewed inside the story-direction review; not a new human form or proof of comprehension.",
+  "camera": {
+    "world": "#world",
+    "frame": [
+      540,
+      640
+    ]
+  },
+  "beats": [
+    {
+      "id": "call-to-block",
+      "role": "central_proof",
+      "kind": "state_change",
+      "source_claims": [
+        "C11",
+        "C12"
+      ],
+      "viewer_understanding": "The scammer's own conversation becomes evidence: the fake link and the account the money is meant to land in are lifted out and fed into CommBank's scam systems, which warn customers and block the scam.",
+      "original_meaning": "Inside the call, the scammer sends a payment request with a link and an account, exactly what would hurt a real victim.",
+      "changed_meaning": "The link and account lift out of the conversation as tagged evidence and travel into the bank's scam systems in near real time.",
+      "consequence": "On a customer's phone, the same link triggers a warning and the payment to that account is blocked.",
+      "factual_limit": "Illustrative, redacted link and account. CommBank does not share specific methods; intelligence types are from Forbes; alerts and blocks are CommBank's general statement.",
+      "states": [
+        {
+          "role": "evidence",
+          "visible_state": "the scammer's payment request in the bot conversation, with a link and an account",
+          "event_id": "ev-scam-message",
+          "visible_label": "What the scammer sends"
+        },
+        {
+          "role": "interpretation",
+          "visible_state": "the link and account lift out as evidence chips and slide into the bank's scam systems",
+          "event_id": "ev-intel-wire",
+          "visible_label": "Evidence, in near real time"
+        },
+        {
+          "role": "consequence",
+          "visible_state": "a customer's phone shows a scam warning and the payment is stamped BLOCKED",
+          "event_id": "ev-customer-warning",
+          "visible_label": "Warned · blocked"
+        }
+      ]
+    },
+    {
+      "id": "stakes-question",
+      "role": "context",
+      "kind": "state_change",
+      "source_claims": [
+        "C06",
+        "C07"
+      ],
+      "viewer_understanding": "Phone calls are where Australians lose the most to scams, so keeping scammers on the phone looks backwards.",
+      "original_meaning": "A real person on a phone call: the place scams cost most.",
+      "changed_meaning": "The call bar keeps stretching instead of ending: the bank wants these calls longer.",
+      "consequence": "The question the film answers.",
+      "factual_limit": "CommBank's summary of NASC 2024 data; photo is a stock image, not a scam victim.",
+      "states": [
+        {
+          "role": "before",
+          "visible_state": "a person on a phone with 'Phone calls · biggest scam losses (2024)'",
+          "event_id": "ev-stakes"
+        },
+        {
+          "role": "after",
+          "visible_state": "the hang-up button slides away and the call bar keeps stretching",
+          "event_id": "ev-question"
+        }
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "S1",
+      "subject": "a live scam call: the scammer's side and the 'victim' card",
+      "viewer_relationship": "listening in on the line, close",
+      "action": "the scammer's waveform pulses; the reconstructed call timer ticks to 2:12:00",
+      "visible_state": "a call that has run over two hours",
+      "visible_label": "RECONSTRUCTION · RECORD CALL 2 H 12 MIN (FORBES)",
+      "camera": {
+        "type": "cut",
+        "focus": [
+          1110,
+          740
+        ],
+        "scale": 1.0,
+        "reason": "open on the scene and the stake in one frame",
+        "at_sec": 0
+      },
+      "handoff": "move to the 'victim' card"
+    },
+    {
+      "id": "S2",
+      "subject": "the 'victim' card",
+      "viewer_relationship": "pushing in on the person being scammed",
+      "action": "the card flips from a friendly Australian to 'AI'",
+      "visible_state": "the victim is an AI",
+      "visible_label": "AI",
+      "camera": {
+        "type": "move",
+        "focus": [
+          1111,
+          700
+        ],
+        "scale": 1.18,
+        "reason": "push in on the reveal",
+        "event_id": "ev-hook-push",
+        "duration_sec": 1.6
+      },
+      "handoff": "cut to Apate's fleet of bot handsets"
+    },
+    {
+      "id": "S3",
+      "subject": "Apate's fleet of bot handsets",
+      "viewer_relationship": "facing one bot handset under Apate's logo",
+      "action": "one handset multiplies into a field; Apate's logo and 200,000+ land; CommBank's mark lands as first customer",
+      "visible_state": "a company of 200,000 bots, and its first customer is CommBank",
+      "visible_label": "200,000+ bots · first customer: CommBank",
+      "camera": {
+        "type": "cut",
+        "focus": [
+          3300,
+          800
+        ],
+        "scale": 1.0,
+        "reason": "answer 'whose AI?' with the company and the bank",
+        "event_id": "ev-fleet"
+      },
+      "handoff": "move to the whole fleet and the CommBank mark"
+    },
+    {
+      "id": "S4",
+      "subject": "the whole fleet and the CommBank mark",
+      "viewer_relationship": "rising above the field",
+      "action": "the field fills out ring by ring as the camera rises",
+      "visible_state": "scale",
+      "camera": {
+        "type": "move",
+        "focus": [
+          3300,
+          860
+        ],
+        "scale": 0.85,
+        "reason": "scale is the point",
+        "event_id": "ev-fleet-scale",
+        "duration_sec": 1.6
+      },
+      "handoff": "cut to a real person on a phone call"
+    },
+    {
+      "id": "S5",
+      "subject": "a real person on a phone call",
+      "viewer_relationship": "close on someone taking a call",
+      "action": "a red scam tag pulses over the call; 'AI refines tactics' glitches in",
+      "visible_state": "phone calls are where scams cost most",
+      "visible_label": "Phone calls · biggest scam losses (2024)",
+      "camera": {
+        "type": "cut",
+        "focus": [
+          1070,
+          2700
+        ],
+        "scale": 1.0,
+        "reason": "ground the stakes in a real person",
+        "event_id": "ev-stakes"
+      },
+      "handoff": "move to the call bar and hang-up button"
+    },
+    {
+      "id": "S6",
+      "subject": "the call bar and hang-up button",
+      "viewer_relationship": "pushing in on the call controls",
+      "action": "the hang-up button slides away and the call bar keeps stretching",
+      "visible_state": "the bank wants the call longer",
+      "camera": {
+        "type": "move",
+        "focus": [
+          1070,
+          2900
+        ],
+        "scale": 1.12,
+        "reason": "make the question a visible contradiction",
+        "event_id": "ev-question",
+        "duration_sec": 1.2
+      },
+      "handoff": "cut to Professor Dali Kaafar and the picnic call"
+    },
+    {
+      "id": "S7",
+      "subject": "Professor Dali Kaafar and the picnic call",
+      "viewer_relationship": "beside him, then into the memory",
+      "action": "press photo with name strip; the picnic phone's timer runs to 44:00",
+      "visible_state": "one man kept a scammer talking for 44 minutes",
+      "visible_label": "44:00",
+      "camera": {
+        "type": "cut",
+        "focus": [
+          3256,
+          2700
+        ],
+        "scale": 1.0,
+        "reason": "a human origin for the method",
+        "event_id": "ev-kaafar"
+      },
+      "handoff": "move to the picnic phone becoming many"
+    },
+    {
+      "id": "S8",
+      "subject": "the picnic phone becoming many",
+      "viewer_relationship": "pulling back as one phone becomes many",
+      "action": "the phone copies outward into a grid on 'at scale'",
+      "visible_state": "AI could do it at scale",
+      "camera": {
+        "type": "move",
+        "focus": [
+          3300,
+          2760
+        ],
+        "scale": 0.85,
+        "reason": "the idea scales in front of the viewer",
+        "event_id": "ev-scale",
+        "duration_sec": 1.4
+      },
+      "handoff": "cut to persona cards for three bots"
+    },
+    {
+      "id": "S9",
+      "subject": "persona cards for three bots",
+      "viewer_relationship": "facing three persona cards",
+      "action": "cards deal in: number, personality, slang",
+      "visible_state": "each bot plays a different Australian",
+      "visible_label": "Illustrative personas",
+      "camera": {
+        "type": "cut",
+        "focus": [
+          1090,
+          4600
+        ],
+        "scale": 1.0,
+        "reason": "show what makes a bot believable",
+        "event_id": "ev-personas"
+      },
+      "handoff": "move to scam calls at a network junction"
+    },
+    {
+      "id": "S10",
+      "subject": "scam calls at a network junction",
+      "viewer_relationship": "looking down on the junction",
+      "action": "red scam calls head toward customers; the switch flips and they bend into the bots",
+      "visible_state": "calls diverted to bots",
+      "visible_label": "Hundreds of thousands diverted (CommBank)",
+      "camera": {
+        "type": "move",
+        "focus": [
+          1075,
+          4740
+        ],
+        "scale": 0.95,
+        "reason": "follow the calls to the diversion",
+        "event_id": "ev-junction",
+        "duration_sec": 1.2
+      },
+      "handoff": "cut to inside one bot conversation"
+    },
+    {
+      "id": "S11",
+      "subject": "inside one bot conversation",
+      "viewer_relationship": "reading over the bot's shoulder",
+      "action": "the scammer's payment request arrives; the link and the account are flagged",
+      "visible_state": "the scammer gives away evidence",
+      "visible_label": "Fake link · the account the money lands in",
+      "camera": {
+        "type": "cut",
+        "focus": [
+          3240,
+          4600
+        ],
+        "scale": 1.05,
+        "reason": "the central proof needs to be readable",
+        "event_id": "ev-turn"
+      },
+      "handoff": "move to the evidence travelling into the bank and out to a customer"
+    },
+    {
+      "id": "S12",
+      "subject": "the evidence travelling into the bank and out to a customer",
+      "viewer_relationship": "riding the wire down into the bank",
+      "action": "chips slide into CommBank's scam systems; a customer's phone shows a warning and BLOCKED",
+      "visible_state": "evidence becomes protection",
+      "visible_label": "Warned · blocked",
+      "camera": {
+        "type": "move",
+        "focus": [
+          3300,
+          6385
+        ],
+        "scale": 1.0,
+        "reason": "follow the same evidence to its consequence",
+        "event_id": "ev-intel-wire",
+        "duration_sec": 1.8
+      },
+      "handoff": "cut to the opening call, reframed"
+    },
+    {
+      "id": "S13",
+      "subject": "the opening call, reframed",
+      "viewer_relationship": "back on the line, close",
+      "action": "the call card is stamped EVIDENCE: 1 link, 1 account",
+      "visible_state": "the con became evidence",
+      "camera": {
+        "type": "cut",
+        "focus": [
+          1110,
+          740
+        ],
+        "scale": 1.05,
+        "reason": "the kicker reframes the opening scene",
+        "event_id": "ev-callback"
+      },
+      "handoff": "cut to a loop: conversation, learn, act"
+    },
+    {
+      "id": "S14",
+      "subject": "a loop: conversation, learn, act",
+      "viewer_relationship": "facing the loop",
+      "action": "a pulse travels around conversation → learn → act",
+      "visible_state": "AI that learns from every conversation and acts on it",
+      "camera": {
+        "type": "cut",
+        "focus": [
+          1090,
+          6500
+        ],
+        "scale": 1.0,
+        "reason": "the wider point as one simple object",
+        "event_id": "ev-meaning"
+      },
+      "handoff": "cut to the Hourglass end card"
+    },
+    {
+      "id": "S15",
+      "subject": "the Hourglass end card",
+      "viewer_relationship": "clean field after the story resolves",
+      "action": "wordmark, the discussion prompt and credits settle",
+      "visible_state": "Would you keep a scammer talking?",
+      "camera": {
+        "type": "cut",
+        "focus": [
+          5465,
+          800
+        ],
+        "scale": 1.0,
+        "reason": "separate brand field clear of the guards",
+        "event_id": "ev-endcard"
+      }
+    }
+  ]
+}

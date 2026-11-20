@@ -1,0 +1,313 @@
+{
+  "schema_version": 1,
+  "project_id": "open-sauce-skills-r4",
+  "policy": "Code illustration plus the Claude and ChatGPT marks (editorial identification).",
+  "assets": [
+    {
+      "id": "A01",
+      "type": "narration",
+      "file": "assets/audio/generated/narration-provider-original.mp3",
+      "sha256": "323dfb66c0c607d496170b982a227571ff9c0c91ec70c4c35d8afa28abe31925",
+      "source": "ElevenLabs eleven_v4, Hourglass Signal AU 01",
+      "usage_basis": "Narration produced for this film",
+      "provider_receipt_sha256": "323dfb66c0c607d496170b982a227571ff9c0c91ec70c4c35d8afa28abe31925"
+    },
+    {
+      "id": "MU1",
+      "type": "music",
+      "file": "assets/audio/music/machina-even.mp3",
+      "sha256": "e236283d640fb1fe691e910311770db587b6c8ffcb9db68139579bf02fce2b83",
+      "source": "Scott Buckley, 'Machina', www.scottbuckley.com.au/library/machina/; level-evened derivative made locally with ffmpeg dynaudnorm (f=500, g=15, p=0.9, m=6) so one continuous bed sits evenly under the voice (CC-BY 4.0 permits adaptation; credited)",
+      "usage_basis": "CC-BY-4.0; credit required: 'Machina' by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au",
+      "distribution": "Credited with-music MP4 only; raw library file omitted from editable exports."
+    },
+    {
+      "id": "sfx-skill-card",
+      "type": "sfx",
+      "file": "assets/audio/sfx/skill-card-v1.wav",
+      "sha256": "500ec58dcb06e2052fb42621739e86a45451ddd2334d158f871f2c5b78a4cbe5",
+      "source": "procedural: npm run sfx (recipe ui_latch, seed 73)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-strike",
+      "type": "sfx",
+      "file": "assets/audio/sfx/strike-v1.wav",
+      "sha256": "2fae542c77d0b043735681c18bf5629a53a9e736c8dee2a33eebbee4c1a8f16e",
+      "source": "procedural: npm run sfx (recipe highlighter, seed 75)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-path",
+      "type": "sfx",
+      "file": "assets/audio/sfx/path-v2.wav",
+      "sha256": "61012d961d5fd9576f04f526b4b2613fd0ffe06f63f3e93ecc8c153b30b4b1c7",
+      "source": "procedural: npm run sfx (recipe graphite, seed 76)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-fold",
+      "type": "sfx",
+      "file": "assets/audio/sfx/fold-v1.wav",
+      "sha256": "0d4148eeb27c2ac3a6f6e5c75b2b440e9c574f10fcc27337166bc4ba44ff8b20",
+      "source": "procedural: npm run sfx (recipe paper_peel, seed 77)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-runs",
+      "type": "sfx",
+      "file": "assets/audio/sfx/runs-v1.wav",
+      "sha256": "f6cf58371619da6328d63f618d7dce2e6a0afcc6c624ed42bde8dcd03fecdeed",
+      "source": "procedural: npm run sfx (recipe ui_arrive, seed 78)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-every",
+      "type": "sfx",
+      "file": "assets/audio/sfx/every-v1.wav",
+      "sha256": "fb21683314d0c0aa6cd147db4d815bc82a154f5949617485f2fd63988968a87d",
+      "source": "procedural: npm run sfx (recipe soft_pop, seed 126)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-eleven-run",
+      "type": "sfx",
+      "file": "assets/audio/sfx/eleven-run-v1.wav",
+      "sha256": "b3c6bb42846d6184c8fe9cbec9e43f8a13d6caacb089f841f83d24d21a10d274",
+      "source": "procedural: npm run sfx (recipe tick_run, seed 127)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-twenty",
+      "type": "sfx",
+      "file": "assets/audio/sfx/twenty-v1.wav",
+      "sha256": "059283c3d9f05c603f517b51beb1d460471e20b22aab0f46416c50a8e1aeedbc",
+      "source": "procedural: npm run sfx (recipe soft_pop, seed 128)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-ex1",
+      "type": "sfx",
+      "file": "assets/audio/sfx/ex1-v1.wav",
+      "sha256": "35c712cbfa79ad448e136089809028c848c9b02df4f5b0686b7af9caadccaf46",
+      "source": "procedural: npm run sfx (recipe soft_pop, seed 129)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-human",
+      "type": "sfx",
+      "file": "assets/audio/sfx/human-v1.wav",
+      "sha256": "8632e06231b566fb1331f5130d3938500d1a91fde21c28d84721b1b56a6c2843",
+      "source": "procedural: npm run sfx (recipe paper_slide, seed 130)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-ex2",
+      "type": "sfx",
+      "file": "assets/audio/sfx/ex2-v1.wav",
+      "sha256": "1032b83745e6e726f7c02cd898718e5a2b340196af271a18a5b755b6898fec4b",
+      "source": "procedural: npm run sfx (recipe soft_pop, seed 131)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-node1",
+      "type": "sfx",
+      "file": "assets/audio/sfx/node1-v1.wav",
+      "sha256": "b0d4c7282beb8e1a5932148d661ac83a479135359ddc7bc15baf69644807f655",
+      "source": "procedural: npm run sfx (recipe soft_pop, seed 132)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-node2",
+      "type": "sfx",
+      "file": "assets/audio/sfx/node2-v1.wav",
+      "sha256": "876914e17d2f4ecb541300bbe095ec8eaac2bf02310a2ce18107e0a947ee46a3",
+      "source": "procedural: npm run sfx (recipe soft_pop, seed 133)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-node3",
+      "type": "sfx",
+      "file": "assets/audio/sfx/node3-v1.wav",
+      "sha256": "ab5b0edf3339b9aa352a227c3e4f1e1298833d63b18016f0232df812f38e1af8",
+      "source": "procedural: npm run sfx (recipe soft_pop, seed 134)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-copy",
+      "type": "sfx",
+      "file": "assets/audio/sfx/copy-v1.wav",
+      "sha256": "9fd6039a78de25953902cc248aa352193c224c1bd3281ab7eec8181c266f86aa",
+      "source": "procedural: npm run sfx (recipe soft_pop, seed 135)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-ex3",
+      "type": "sfx",
+      "file": "assets/audio/sfx/ex3-v1.wav",
+      "sha256": "40646d93fb7950cb3b385035b0ea5ac9d436208ca450dde8897f2aec88e0b208",
+      "source": "procedural: npm run sfx (recipe paper_slide, seed 136)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-tower",
+      "type": "sfx",
+      "file": "assets/audio/sfx/tower-v1.wav",
+      "sha256": "cae9147e8d3883e5f3fc2dc3c4bfde9d0d3ca12d25ec39b069f79bb6c334d7f3",
+      "source": "procedural: npm run sfx (recipe tick_run, seed 137)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-native",
+      "type": "sfx",
+      "file": "assets/audio/sfx/native-v1.wav",
+      "sha256": "301aa3e9054c37e342f42c66bed1bc309f917ff4754d4a04d39247084c5e0ef2",
+      "source": "procedural: npm run sfx (recipe soft_pop, seed 138)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-fact0",
+      "type": "sfx",
+      "file": "assets/audio/sfx/fact0-v1.wav",
+      "sha256": "ebe6a1379a0e494bc4d20fc1823ba21e2644a0e5dd3a8c10b1b778054aac84ab",
+      "source": "procedural: npm run sfx (recipe soft_pop, seed 139)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-fact1",
+      "type": "sfx",
+      "file": "assets/audio/sfx/fact1-v1.wav",
+      "sha256": "e25eda3b128794042ebea7ab465dc2027f08d696b7b05611c7e6402517f32a5a",
+      "source": "procedural: npm run sfx (recipe soft_pop, seed 140)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-fact2",
+      "type": "sfx",
+      "file": "assets/audio/sfx/fact2-v1.wav",
+      "sha256": "353504fc9d9b85bda1b444eeb37dcbc779179a9b073e1473b9395825c871e6aa",
+      "source": "procedural: npm run sfx (recipe soft_pop, seed 141)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-open",
+      "type": "sfx",
+      "file": "assets/audio/sfx/open-ripple-v1.wav",
+      "sha256": "9afc32ebc333f1f6cadd036c01dae7407b6705a37abbb458812b5e748579d294",
+      "source": "procedural: npm run sfx (recipe tick_run, seed 151)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-tags",
+      "type": "sfx",
+      "file": "assets/audio/sfx/tags-v1.wav",
+      "sha256": "3df5deaef09880718912b57bc2165c0c77e846f66043f64c44fc8cbc392e8d31",
+      "source": "procedural: npm run sfx (recipe tick_run, seed 152)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-tear",
+      "type": "sfx",
+      "file": "assets/audio/sfx/tear-v1.wav",
+      "sha256": "e5cb381e241ce6ab97f01fc0d69cf6436e0a16313637fcd0fdf9031a86f365a5",
+      "source": "procedural: npm run sfx (recipe air_pass, seed 153)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-free",
+      "type": "sfx",
+      "file": "assets/audio/sfx/free-stamp-v2.wav",
+      "sha256": "1aa7d4ba9667a863f3ff291fcbbd9831ebba8838f7c19381116a22f449dccba5",
+      "source": "procedural: npm run sfx (recipe impact, seed 154)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-chips",
+      "type": "sfx",
+      "file": "assets/audio/sfx/chips-v1.wav",
+      "sha256": "fca95a8177c8f447fff1efb1f086f90a86a365bd7ec4cbb0d89de97eb1050223",
+      "source": "procedural: npm run sfx (recipe tick_run, seed 155)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-drop",
+      "type": "sfx",
+      "file": "assets/audio/sfx/drop-v1.wav",
+      "sha256": "344a6e6a2054e1555c28f50161f7730624f38d0aea331dc4898b9bb5454a35ec",
+      "source": "procedural: npm run sfx (recipe ui_arrive, seed 156)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-wipe",
+      "type": "sfx",
+      "file": "assets/audio/sfx/wipe-v1.wav",
+      "sha256": "1c3c823fb5598be5013c4cf9e8819ee335b94dfdbcac9653c9ad86b78b492613",
+      "source": "procedural: npm run sfx (recipe air_pass, seed 157)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-retype",
+      "type": "sfx",
+      "file": "assets/audio/sfx/retype-v3.wav",
+      "sha256": "7e853746bb10b2d4b59870cbde32ee5142e7c3063dbc2b8073c93aebebf1105f",
+      "source": "procedural: npm run sfx (recipe pen_ticks, seed 158)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-three",
+      "type": "sfx",
+      "file": "assets/audio/sfx/three-v1.wav",
+      "sha256": "0f8ca7e3d4a7c12d6089a6db1c06b5ab85dcaa78a65dfe63f816a10bf0f87ff5",
+      "source": "procedural: npm run sfx (recipe tick_run, seed 159)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-rise",
+      "type": "sfx",
+      "file": "assets/audio/sfx/rise-v1.wav",
+      "sha256": "a361d2f5a12026e2923336edb02e1fc8876fa80ca7822001240a9c45a6d5e194",
+      "source": "procedural: npm run sfx (recipe riser, seed 160)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-noeng",
+      "type": "sfx",
+      "file": "assets/audio/sfx/noeng-v1.wav",
+      "sha256": "9d2e693f5103112ccf1a7ecc1205232c366b83cbac83e197f68a863aa3a8e640",
+      "source": "procedural: npm run sfx (recipe rubber_stamp, seed 161)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-playbooks",
+      "type": "sfx",
+      "file": "assets/audio/sfx/playbooks-v1.wav",
+      "sha256": "6f48c9abfe02b62404e3112cfbf2b9e3c7cd300fc8ae9ed65156c76b615ae063",
+      "source": "procedural: npm run sfx (recipe paper_slide, seed 162)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "LG1",
+      "type": "logo",
+      "file": "assets/media/claude-symbol.svg",
+      "source": "Wikimedia Commons, File:Claude AI symbol.svg (credit: anthropic.com; CC0)",
+      "usage_basis": "Editorial identification of the product named; not affiliated",
+      "sha256": "5de1221c77cc91e748066fd642ad0eee1c1fa65328814f5178166f901e599709"
+    },
+    {
+      "id": "LG2",
+      "type": "logo",
+      "file": "assets/media/chatgpt-logo.svg",
+      "source": "Wikimedia Commons, File:ChatGPT logo.svg (credit: OpenAI; public domain as a simple logo; trademark of OpenAI)",
+      "usage_basis": "Editorial identification of the product named; not affiliated",
+      "sha256": "5a8dad2864cc1c8109ebae74bea447df2f30b978bdad56749247c406e1cb2227"
+    }
+  ],
+  "illustration": {
+    "id": "M10",
+    "type": "code_illustration",
+    "description": "Code-drawn skill cards with placeholder price tags, industry chips, team AI window, chat, skill cards, AI draft, competitor path, report, shelf, setup facts and end card (HTML/SVG/GSAP).",
+    "rights": "Hourglass-owned"
+  },
+  "generated_media": [],
+  "paid_media_calls": 1
+}

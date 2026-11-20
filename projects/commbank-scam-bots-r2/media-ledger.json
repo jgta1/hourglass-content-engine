@@ -1,0 +1,330 @@
+{
+  "schema_version": 1,
+  "project_id": "commbank-scam-bots-r2",
+  "policy": "Code illustration plus the listed press photo, stock photo and two logos (editorial identification).",
+  "assets": [
+    {
+      "id": "A01",
+      "type": "narration",
+      "file": "assets/audio/generated/narration-provider-original.mp3",
+      "sha256": "48f5ac29c4b937d3139bb414474f6d993b23a1817c425bbfabbd5ebd596bf3cc",
+      "source": "ElevenLabs eleven_v4, Hourglass Signal AU 01",
+      "usage_basis": "Narration produced for this film",
+      "provider_receipt_sha256": "48f5ac29c4b937d3139bb414474f6d993b23a1817c425bbfabbd5ebd596bf3cc"
+    },
+    {
+      "id": "MU1",
+      "type": "music",
+      "file": "assets/audio/music/nightfall-even.mp3",
+      "sha256": "fc53124eb8572f87fa929d6081b919a97b9691c3d72c3cedf523cb66aff35df2",
+      "source": "Scott Buckley, 'Nightfall', www.scottbuckley.com.au/library/nightfall/; level-evened derivative made locally with ffmpeg dynaudnorm (f=500, g=15, p=0.9, m=6) plus a smooth 16 s ease of about 4.7 dB into the track's climax (track 160-176 s) so one continuous bed sits evenly under the voice (CC-BY 4.0 permits adaptation; credited)",
+      "usage_basis": "CC-BY-4.0; credit required: 'Nightfall' by Scott Buckley, released under CC-BY 4.0. www.scottbuckley.com.au",
+      "distribution": "Credited with-music MP4 only; raw library file omitted from editable exports."
+    },
+    {
+      "id": "sfx-pulse",
+      "type": "sfx",
+      "file": "assets/audio/sfx/pulse-open-v1.wav",
+      "sha256": "874ab1b77eb3e6aa12a7a519e4c194acad6752d4751fe9e6d2b16fc2b82fa76f",
+      "source": "procedural: npm run sfx (recipe pulse, seed 3)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-hit-ai",
+      "type": "sfx",
+      "file": "assets/audio/sfx/hit-ai-v1.wav",
+      "sha256": "d5d50e509c80c5f3df9fd6b8085fa22804fd54e8494150d6f4366a5ef3db27c2",
+      "source": "procedural: npm run sfx (recipe impact, seed 5)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-cba-mark",
+      "type": "sfx",
+      "file": "assets/audio/sfx/cba-mark-v2.wav",
+      "sha256": "80d8a48654c2d6a09118663f6067fcaf87a231867c1678f84867ccbc4d231b43",
+      "source": "procedural: npm run sfx (recipe ui_arrive, seed 8)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-timer-44",
+      "type": "sfx",
+      "file": "assets/audio/sfx/timer-44-v1.wav",
+      "sha256": "4a33e196a8fe1056e269d2e85231cd0b2561e6188e2cdff6cd0bcb32dfa300fb",
+      "source": "procedural: npm run sfx (recipe counter, seed 11)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-divert",
+      "type": "sfx",
+      "file": "assets/audio/sfx/divert-v1.wav",
+      "sha256": "522187f6bbb1b2b1af0605ff582e2d6af3e5b60fe7e6fc6c033aec1dd9a12adb",
+      "source": "procedural: npm run sfx (recipe ui_latch, seed 21)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-riser",
+      "type": "sfx",
+      "file": "assets/audio/sfx/riser-turn-v1.wav",
+      "sha256": "de55190e91b447fc8db6bfac9f0744f33313122b8b6da90546a13d97288a176b",
+      "source": "procedural: npm run sfx (recipe riser, seed 13)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-hit-turn",
+      "type": "sfx",
+      "file": "assets/audio/sfx/hit-turn-v1.wav",
+      "sha256": "ca393b04fb1a286c109a294c4605fcddd40670fa37b2c92716f4b108624da609",
+      "source": "procedural: npm run sfx (recipe impact, seed 17)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-flag-link",
+      "type": "sfx",
+      "file": "assets/audio/sfx/flag-link-v1.wav",
+      "sha256": "d100af298c04b8262d67c878237e3d7ef1b388f8ba0d4cecef6c3ee43c4ca211",
+      "source": "procedural: npm run sfx (recipe highlighter, seed 31)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-flag-acct",
+      "type": "sfx",
+      "file": "assets/audio/sfx/flag-acct-v1.wav",
+      "sha256": "e10bd39e90e81b78dbe8eaa9e855b0870fec82b12442f1ab6074a202164ca4e9",
+      "source": "procedural: npm run sfx (recipe highlighter, seed 33)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-warn",
+      "type": "sfx",
+      "file": "assets/audio/sfx/warn-v1.wav",
+      "sha256": "f6aa47e4c9dd74c2b231f7d46141a5961cedf92b47dcaf331d88382afe8aefe0",
+      "source": "procedural: npm run sfx (recipe ui_arrive, seed 41)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-block",
+      "type": "sfx",
+      "file": "assets/audio/sfx/block-v1.wav",
+      "sha256": "00f43a7dae785361000a4476632d29838f04523ccaaec9e366aa59b769671c58",
+      "source": "procedural: npm run sfx (recipe rubber_stamp, seed 43)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-block-hit",
+      "type": "sfx",
+      "file": "assets/audio/sfx/block-hit-v1.wav",
+      "sha256": "2685ff0cc6eaac9aec0bfc484a57ba910a8eadc4a319f9b63caa517652c5c300",
+      "source": "procedural: npm run sfx (recipe impact, seed 47)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-evidence",
+      "type": "sfx",
+      "file": "assets/audio/sfx/evidence-stamp-v1.wav",
+      "sha256": "67bc4472ae0000712132bfbd1edbc17711e4a4d5e8c310f35011e4e1bbda60ca",
+      "source": "procedural: npm run sfx (recipe rubber_stamp, seed 53)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-hero",
+      "type": "sfx",
+      "file": "assets/audio/sfx/hero-v1.wav",
+      "sha256": "14bc3e54eb354e24a99b81bd87488b38ff02b178e002f413437299114ba93588",
+      "source": "procedural: npm run sfx (recipe soft_pop, seed 101)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-rings",
+      "type": "sfx",
+      "file": "assets/audio/sfx/rings-v1.wav",
+      "sha256": "6c95d43e090749a20d5eeaf78c77d47ffedebd31661a4147f378174aa0c9e7c0",
+      "source": "procedural: npm run sfx (recipe tick_run, seed 102)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-sydney",
+      "type": "sfx",
+      "file": "assets/audio/sfx/sydney-v1.wav",
+      "sha256": "f74d2fffc9772991ed4ededf99db28c1508f8fa44d927b78d82cec90b85dbfd8",
+      "source": "procedural: npm run sfx (recipe soft_pop, seed 103)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-first-cust",
+      "type": "sfx",
+      "file": "assets/audio/sfx/first-cust-v1.wav",
+      "sha256": "58c29b31346c256b9501e1ca3398250d0782cbde04b1d2d724fa3006d925afe0",
+      "source": "procedural: npm run sfx (recipe soft_pop, seed 104)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-glitch",
+      "type": "sfx",
+      "file": "assets/audio/sfx/glitch-v1.wav",
+      "sha256": "0c4c928e68b9321365731f9fd942b8f2443d8e11e537aae8ae982edfd341182f",
+      "source": "procedural: npm run sfx (recipe pen_ticks, seed 105)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-callctl",
+      "type": "sfx",
+      "file": "assets/audio/sfx/callctl-v1.wav",
+      "sha256": "1bcbb4c35c2a7532c419c7566dbb84d1c53c3ca4796b6078019e0e3f248eb149",
+      "source": "procedural: npm run sfx (recipe soft_pop, seed 106)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-hangup",
+      "type": "sfx",
+      "file": "assets/audio/sfx/hangup-v1.wav",
+      "sha256": "3fd1cba87e7422ac2df83ddd9bce60f272788e3b4690a38a657046e2a6480768",
+      "source": "procedural: npm run sfx (recipe air_pass, seed 107)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-name",
+      "type": "sfx",
+      "file": "assets/audio/sfx/name-v1.wav",
+      "sha256": "164d2b812d96e15a3b95eccd6c40b6ebe426f240bf21fc94b5c3e702bcf9f49b",
+      "source": "procedural: npm run sfx (recipe soft_pop, seed 108)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-grid",
+      "type": "sfx",
+      "file": "assets/audio/sfx/grid-v1.wav",
+      "sha256": "f8f67e94d36802e329e8023c37985b6ec136086e285721d61baa8eb7476e1464",
+      "source": "procedural: npm run sfx (recipe tick_run, seed 109)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-deal",
+      "type": "sfx",
+      "file": "assets/audio/sfx/deal-v1.wav",
+      "sha256": "f493c909c1cffc4bb74002cf00bffe3853dc3c62c5f9284ff4be2fd5a278728d",
+      "source": "procedural: npm run sfx (recipe paper_slide, seed 110)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-slang",
+      "type": "sfx",
+      "file": "assets/audio/sfx/slang-v1.wav",
+      "sha256": "88f95b2a517a686ecaf3d272b419b07aa03dc9cd423077b980c3667b041ac17b",
+      "source": "procedural: npm run sfx (recipe soft_pop, seed 111)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-waste",
+      "type": "sfx",
+      "file": "assets/audio/sfx/waste-v1.wav",
+      "sha256": "0cf2d01d1ed2219b8554259f9e9411ca221b7764570f8054c020eabe5621dd17",
+      "source": "procedural: npm run sfx (recipe highlighter, seed 112)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-msg1",
+      "type": "sfx",
+      "file": "assets/audio/sfx/msg1-v1.wav",
+      "sha256": "41bb95f2e54986640502f4d231c60f8f1a5ae5f004f9315e4618012e90972333",
+      "source": "procedural: npm run sfx (recipe ui_arrive, seed 113)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-msg2",
+      "type": "sfx",
+      "file": "assets/audio/sfx/msg2-v1.wav",
+      "sha256": "86a28a530203fa40ac74a575f86bde34d031930760dce4d7244abac8e036283f",
+      "source": "procedural: npm run sfx (recipe ui_arrive, seed 114)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-travel",
+      "type": "sfx",
+      "file": "assets/audio/sfx/travel-v1.wav",
+      "sha256": "e0a2f3ad8971bad8e28c07e91174c515a4a71d36d2dddd03d9332f88d5d85e63",
+      "source": "procedural: npm run sfx (recipe air_pass, seed 115)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-absorb",
+      "type": "sfx",
+      "file": "assets/audio/sfx/absorb-v1.wav",
+      "sha256": "e6b7b8cebb0cd30b522bf4dbe3a5c2b9b85f6262af005c89e0bf5a166eb5a9b2",
+      "source": "procedural: npm run sfx (recipe soft_pop, seed 116)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-pattern",
+      "type": "sfx",
+      "file": "assets/audio/sfx/pattern-v1.wav",
+      "sha256": "d186c27490b56dfa04c50969c0661182dde973604dbc83af5ad69e9bf56b5c3f",
+      "source": "procedural: npm run sfx (recipe soft_pop, seed 117)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-answer",
+      "type": "sfx",
+      "file": "assets/audio/sfx/answer-v2.wav",
+      "sha256": "9109df8cea522ae09b51fd93e99a75c7b5873a89b9e5f39899cbf518fa35ec74",
+      "source": "procedural: npm run sfx (recipe soft_pop, seed 118)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-learn",
+      "type": "sfx",
+      "file": "assets/audio/sfx/learn-v1.wav",
+      "sha256": "c2f662467d7ff20909e29f0d8343daaa7679d9a488a46d4f2c3071eca61f2259",
+      "source": "procedural: npm run sfx (recipe graphite, seed 119)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "sfx-act",
+      "type": "sfx",
+      "file": "assets/audio/sfx/act-v1.wav",
+      "sha256": "d8deee15b6f70a0113d6036e102902729a5a856a67f4dc3c270e4da914b239cc",
+      "source": "procedural: npm run sfx (recipe graphite, seed 120)",
+      "usage_basis": "Hourglass-generated locally"
+    },
+    {
+      "id": "IM1",
+      "type": "photo",
+      "file": "assets/media/kaafar-commbank-press.jpg",
+      "source": "CommBank Newsroom, 27 Jun 2025, downloadable press photo (Dali Kaafar with James Roberts), cropped to Kaafar and resized",
+      "usage_basis": "Provided by CommBank for media use with that announcement; credited 'Photo: CommBank'",
+      "credit": "Photo: CommBank",
+      "sha256": "efd0f79d78f3a11456110ea19453276dc24f85ccccb361250de4db9bc1bf03a1"
+    },
+    {
+      "id": "IM2",
+      "type": "photo",
+      "file": "assets/media/phone-call-unsplash.jpg",
+      "source": "Unsplash photo uxtt10wTK2U by Vitaly Gariev, resized",
+      "usage_basis": "Unsplash License: free commercial use, no attribution required",
+      "sha256": "0338e2c826b71c8ff563908065260b56c2d85802c409e5fc6a9e73aaa696043f"
+    },
+    {
+      "id": "LG1",
+      "type": "logo",
+      "file": "assets/media/apate-logo.svg",
+      "source": "apate.ai official SVG logo",
+      "usage_basis": "Editorial identification of the company discussed; not affiliated",
+      "sha256": "6bb972b1dd3cb5fc49c1f1de21a512a2b2c7fb2b4f7911c5a61bdb54168fc9de"
+    },
+    {
+      "id": "LG2",
+      "type": "logo",
+      "file": "assets/media/commbank-logo.svg",
+      "source": "commbank.com.au official SVG mark",
+      "usage_basis": "Editorial identification of the company discussed; not affiliated",
+      "sha256": "c0ba006f233a66cf29154cf4059aa0014a610bb1077acff3b057d175ef782268"
+    }
+  ],
+  "illustration": {
+    "id": "M10",
+    "type": "code_illustration",
+    "description": "Code-drawn call, fleet, junction, conversation, bank systems, customer phone, loop and end card (HTML/SVG/GSAP).",
+    "rights": "Hourglass-owned"
+  },
+  "generated_media": [],
+  "paid_media_calls": 1
+}

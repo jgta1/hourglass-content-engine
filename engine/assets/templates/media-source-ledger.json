@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "id": null,
+      "localPath": null,
+      "sourcePage": null,
+      "assetUrl": null,
+      "caption": null,
+      "credit": null,
+      "date": null,
+      "usageStatus": "pending_review",
+      "decision": null,
+      "usedIn": [],
+      "visualCredit": null,
+      "cropNotes": null
+    }
+  ]
+}

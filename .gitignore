@@ -1,0 +1,21 @@
+# Installed and generated locally
+node_modules/
+.npm-cache/
+.work/
+**/__pycache__/
+.DS_Store
+
+# Secrets and private local settings: never commit these
+.env
+.env.*
+!.env.example
+/.voice/
+config.json
+
+# Regenerated review evidence and scratch output (large)
+projects/*/qa/
+projects/*/snapshots/
+projects/*/.hyperframes/
+examples/*/qa/
+test-results/
+MANIFEST.json

@@ -1,0 +1,2051 @@
+{
+ "schema_version": 2,
+ "purpose": "Actual landing frame versus promised subject/viewpoint, per shot. Fill verdict (delivered | not_delivered), image_shows (what the frame actually shows) and reviewed_by after looking at the sheet. Not a taste or comprehension approval.",
+ "frames_inputs_sha256": "81a67f69382774e2233124c29bf91fb8ef496e8fa8b102a2d331e727a26fd3d9",
+ "sheet": "qa/viewpoint/81a67f693827/viewpoint-sheet.png",
+ "sheets": [
+  "qa/viewpoint/81a67f693827/viewpoint-sheet.png",
+  "qa/viewpoint/81a67f693827/viewpoint-sheet-p02.png",
+  "qa/viewpoint/81a67f693827/viewpoint-sheet-p03.png",
+  "qa/viewpoint/81a67f693827/viewpoint-sheet-p04.png"
+ ],
+ "shots": [
+  {
+   "shot": "S1",
+   "frame": "qa/frames/81a67f693827/002-ev-open.png",
+   "frame_sha256": "236dc3710c37764d95dc2b110ed1f7de8c2dfabf6a3e43e7997db5b373d86f8d",
+   "captured_at_sec": 0.6,
+   "promised_subject": "a live scam call: the scammer's side and the 'victim' card",
+   "promised_view": "listening in on the line, close",
+   "verdict": "delivered",
+   "image_shows": "A reconstructed LIVE CALL card: the red scammer headset on the left, a dotted line to the 'Bev, 72 · Geelong, VIC' card with a voice waveform, timer 2:11:57.",
+   "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+  },
+  {
+   "shot": "S2",
+   "frame": "qa/frames/81a67f693827/008-ev-hook-ai.png",
+   "frame_sha256": "0f864d3f1d90259c4df72e004ae6c232532eb562144a45b5046296efdb5ac83b",
+   "captured_at_sec": 6.67,
+   "promised_subject": "the 'victim' card",
+   "promised_view": "pushing in on the person being scammed",
+   "verdict": "delivered",
+   "image_shows": "Pushed in on the call: the victim card has flipped to a green 'AI · BOT · ID 48213' card, the timer reads 2:12:00.",
+   "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+  },
+  {
+   "shot": "S3",
+   "frame": "qa/frames/81a67f693827/011-ev-fleet.png",
+   "frame_sha256": "78503d8274e0ce28dc0ac37d079efd6b2e255c6e302ceeedad151c247eae3d09",
+   "captured_at_sec": 7.71,
+   "promised_subject": "Apate's fleet of bot handsets",
+   "promised_view": "facing one bot handset under Apate's logo",
+   "verdict": "delivered",
+   "image_shows": "One green bot handset in a ring at centre under the white Apate logo, which sits on a soft dark fade with a faint green glow; the field is otherwise quiet.",
+   "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+  },
+  {
+   "shot": "S4",
+   "frame": "qa/frames/81a67f693827/026-ev-cba-name.png",
+   "frame_sha256": "c15fb3191b4f03bad355ecff6f640d94291ea9d5f6c13ff336f6c644002297d9",
+   "captured_at_sec": 15.95,
+   "promised_subject": "the whole fleet and the CommBank mark",
+   "promised_view": "rising above the field",
+   "verdict": "delivered",
+   "image_shows": "Risen above the field: rings of handsets fading out behind a clear Apate logo, '200,000+ bots' and 'APATE · SYDNEY', with the centred 'FIRST CUSTOMER · CommBank' panel on its own soft fade below.",
+   "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+  },
+  {
+   "shot": "S5",
+   "frame": "qa/frames/81a67f693827/032-ev-ai-tactics.png",
+   "frame_sha256": "f56a4a9a89f1ee006e9425bd1fe26be6e8f5e7c07ac98b35ce00762efd90b907",
+   "captured_at_sec": 22.19,
+   "promised_subject": "a real person on a phone call",
+   "promised_view": "close on someone taking a call",
+   "verdict": "delivered",
+   "image_shows": "Close photo of a person holding a phone to their face, captioned 'Phone calls: the biggest scam losses · NASC data, 2024 · via CommBank' and a red 'Scammers use AI to refine their tactics' tag.",
+   "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+  },
+  {
+   "shot": "S6",
+   "frame": "qa/frames/81a67f693827/039-ev-hangup-away.png",
+   "frame_sha256": "08dca57e2642564dc53d3cef5856e7dc099640bd426361784679831093c4451c",
+   "captured_at_sec": 25.79,
+   "promised_subject": "the call bar and hang-up button",
+   "promised_view": "pushing in on the call controls",
+   "verdict": "delivered",
+   "image_shows": "Pushed in on the call controls under the photo: CALL TIME 0:47:27 with an amber progress bar, 'Hang up?' dimmed and 'STILL TALKING'.",
+   "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+  },
+  {
+   "shot": "S7",
+   "frame": "qa/frames/81a67f693827/054-ev-picnic-44.png",
+   "frame_sha256": "c28e8d2fd64a14f939cc54b34554e6e2caf823dcd08f3fee97c4fdfb982de2d3",
+   "captured_at_sec": 34.78,
+   "promised_subject": "Professor Dali Kaafar and the picnic call",
+   "promised_view": "beside him, then into the memory",
+   "verdict": "delivered",
+   "image_shows": "Press photo of Prof. Dali Kaafar (Founder, Apate) beside a 'FAMILY PICNIC' card with timer 44:00 and a phone on a picnic blanket.",
+   "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+  },
+  {
+   "shot": "S8",
+   "frame": "qa/frames/81a67f693827/060-ev-scale-grid.png",
+   "frame_sha256": "f0babb17688dcf97a4add32d45eef163f439cfe0201d29d7d736728ad31c6516",
+   "captured_at_sec": 38.35,
+   "promised_subject": "the picnic phone becoming many",
+   "promised_view": "pulling back as one phone becomes many",
+   "verdict": "delivered",
+   "image_shows": "Pulled back: the Kaafar photo and picnic card above three rows of bot handsets, one phone becoming many.",
+   "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+  },
+  {
+   "shot": "S9",
+   "frame": "qa/frames/81a67f693827/071-ev-persona-slang.png",
+   "frame_sha256": "73b77f0bca28e0b1327c874ead93761d7303b5b87a7fcf74723c5b1b8f31fac1",
+   "captured_at_sec": 44.67,
+   "promised_subject": "persona cards for three bots",
+   "promised_view": "facing three persona cards",
+   "verdict": "delivered",
+   "image_shows": "Three persona cards: 'Bev, 72 · Chatty, retired · No worries, love', 'Dave, 45 · Tradie, busy · Hang on, mate', 'Priya, 33 · Nurse, on break · Too easy', each with a masked number.",
+   "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+  },
+  {
+   "shot": "S10",
+   "frame": "qa/frames/81a67f693827/083-ev-divert.png",
+   "frame_sha256": "8e4d34ccf4ee3f68d23dbb2edf9aed458f899e5875ef8dbeed177055955a6afe",
+   "captured_at_sec": 48.67,
+   "promised_subject": "scam calls at a network junction",
+   "promised_view": "looking down on the junction",
+   "verdict": "delivered",
+   "image_shows": "Looking down on the junction under the persona cards: red SCAM CALLS pulses switched from CUSTOMERS to APATE BOTS, tagged 'Hundreds of thousands diverted · CommBank, June 2025'.",
+   "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+  },
+  {
+   "shot": "S11",
+   "frame": "qa/frames/81a67f693827/103-ev-account-flag.png",
+   "frame_sha256": "220a97df35f57189665013f1a80813f9f2f6ce9dc77854046b869eb713a6e467",
+   "captured_at_sec": 59.15,
+   "promised_subject": "inside one bot conversation",
+   "promised_view": "reading over the bot's shoulder",
+   "verdict": "delivered",
+   "image_shows": "Inside the BOT CONVERSATION (RECORDING): the scammer's messages, the bot's 'Oh no. What do I do, love?', a masked link tagged FAKE LINK and an account tagged MONEY LANDS, with an EVIDENCE label below.",
+   "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+  },
+  {
+   "shot": "S12",
+   "frame": "qa/frames/81a67f693827/121-ev-blocked.png",
+   "frame_sha256": "599a25a55da2ea0f75d0b2867b68f2d0ec5c896c975fab857a3c9a4e2d6c8122",
+   "captured_at_sec": 68.99,
+   "promised_subject": "the evidence travelling into the bank and out to a customer",
+   "promised_view": "riding the wire down into the bank",
+   "verdict": "delivered",
+   "image_shows": "Down the wire into 'CommBank scam systems · NEAR REAL TIME · NEW PATTERN ADDED', then a customer's phone showing a 'Likely scam' warning and a BLOCKED stamp on the payment.",
+   "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+  },
+  {
+   "shot": "S13",
+   "frame": "qa/frames/81a67f693827/127-ev-evidence-stamp.png",
+   "frame_sha256": "5a642d1992420d8465f4455f25cdb2b949b1763f4e9296ad2dfb2889b53b8492",
+   "captured_at_sec": 75.23,
+   "promised_subject": "the opening call, reframed",
+   "promised_view": "back on the line, close",
+   "verdict": "delivered",
+   "image_shows": "Back on the opening call at 2:12:00, the bot card stamped 'EVIDENCE · 1 LINK · 1 ACCOUNT' across the call.",
+   "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+  },
+  {
+   "shot": "S14",
+   "frame": "qa/frames/81a67f693827/139-ev-acts.png",
+   "frame_sha256": "ba8517a3499b83288395ab36a23feb819ca3268035f0033470bd459150522d68",
+   "captured_at_sec": 84.11,
+   "promised_subject": "a loop: conversation, learn, act",
+   "promised_view": "facing the loop",
+   "verdict": "delivered",
+   "image_shows": "A loop: CONVERSATION at the top, arcs down to ACT and LEARN joined beneath.",
+   "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+  },
+  {
+   "shot": "S15",
+   "frame": "qa/frames/81a67f693827/143-end-card.png",
+   "frame_sha256": "f2a2aecc698bb85e478cd8f233fd15eda5ef6b27d3e8be3591a32d79e34bddb5",
+   "captured_at_sec": 91.41,
+   "promised_subject": "the Hourglass end card",
+   "promised_view": "clean field after the story resolves",
+   "verdict": "delivered",
+   "image_shows": "End card: 'hourglass ai', 'Would you keep a scammer talking? Tell us below.' and the source, photo, logo, music and reconstruction credits.",
+   "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+  }
+ ],
+ "history": [
+  {
+   "frames_inputs_sha256": "100ca360f77c96980560ec5fcfff43b1e208fd2ed4b16cc4714af1873cdeb575",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/100ca360f77c/002-ev-open.png",
+     "frame_sha256": "876d125cc9ec1cb924044f4b1a96ab925aaa424930e2a6e07dee0974bda45f35",
+     "captured_at_sec": 0.6,
+     "promised_subject": "a live scam call: the scammer's side and the 'victim' card",
+     "promised_view": "listening in on the line, close",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/100ca360f77c/008-ev-hook-ai.png",
+     "frame_sha256": "32600fdcaf3fc03c6b905de87c97590ea4d5483743b2b9371c2ffbe08eee6a92",
+     "captured_at_sec": 6.67,
+     "promised_subject": "the 'victim' card",
+     "promised_view": "pushing in on the person being scammed",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/100ca360f77c/011-ev-fleet.png",
+     "frame_sha256": "923d797678f25e0bf569dbc67b21112eae876b3c63dea7e8f96f235b86a852b5",
+     "captured_at_sec": 7.71,
+     "promised_subject": "Apate's fleet of bot handsets",
+     "promised_view": "pulling back over the fleet",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/100ca360f77c/026-ev-cba-name.png",
+     "frame_sha256": "a05165858cfd240cbfe04f3093cc6ef4064cae1ac08f8db9ff646e0f2eb03ac0",
+     "captured_at_sec": 15.95,
+     "promised_subject": "the whole fleet and the CommBank mark",
+     "promised_view": "rising above the field",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/100ca360f77c/032-ev-ai-tactics.png",
+     "frame_sha256": "69d1b38108fc07acd2fe7d51bf6408aeb9b33c1dac65918e7525578ae298d9e8",
+     "captured_at_sec": 22.19,
+     "promised_subject": "a real person on a phone call",
+     "promised_view": "close on someone taking a call",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/100ca360f77c/038-ev-hangup-away.png",
+     "frame_sha256": "a8666f70b09d6eae58a67f0a3eececd8467f6427677f32ca02a044e6a27ff544",
+     "captured_at_sec": 25.79,
+     "promised_subject": "the call bar and hang-up button",
+     "promised_view": "pushing in on the call controls",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/100ca360f77c/053-ev-picnic-44.png",
+     "frame_sha256": "f8f469c0b0af18e77c10e61da4472906500c902c9d18edb7f04e04ab700cd7e0",
+     "captured_at_sec": 34.78,
+     "promised_subject": "Professor Dali Kaafar and the picnic call",
+     "promised_view": "beside him, then into the memory",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/100ca360f77c/059-ev-scale-grid.png",
+     "frame_sha256": "e39fef81182b9eb1c7644665ee128bbb0469650ad3dd09c273b1a2bfbe8b8187",
+     "captured_at_sec": 38.35,
+     "promised_subject": "the picnic phone becoming many",
+     "promised_view": "pulling back as one phone becomes many",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/100ca360f77c/070-ev-persona-slang.png",
+     "frame_sha256": "95b20db4b9373b967d1db7cbe5ff922ebe1b4c7c3f536a40658386a1570b660c",
+     "captured_at_sec": 44.67,
+     "promised_subject": "persona cards for three bots",
+     "promised_view": "close on the bots' faces-as-cards",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S10",
+     "frame": "qa/frames/100ca360f77c/082-ev-divert.png",
+     "frame_sha256": "5804538d23806aad35684a3260e69f700b207d4820b857ef73d1b43a84e21d21",
+     "captured_at_sec": 48.67,
+     "promised_subject": "scam calls at a network junction",
+     "promised_view": "looking down on the junction",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S11",
+     "frame": "qa/frames/100ca360f77c/099-ev-account-flag.png",
+     "frame_sha256": "4002f7fdeed3db7f4eb78293bfc05c497f7808df6ff65d79b76d6983268df02c",
+     "captured_at_sec": 59.15,
+     "promised_subject": "inside one bot conversation",
+     "promised_view": "reading over the bot's shoulder",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S12",
+     "frame": "qa/frames/100ca360f77c/117-ev-blocked.png",
+     "frame_sha256": "9070e7d20d41df60a19e93abfc16ba21df5a68075ab882f3ab9e90d7e4165b50",
+     "captured_at_sec": 68.99,
+     "promised_subject": "the evidence travelling into the bank and out to a customer",
+     "promised_view": "riding the wire down into the bank",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S13",
+     "frame": "qa/frames/100ca360f77c/123-ev-evidence-stamp.png",
+     "frame_sha256": "b4e7f10f6e71a1d414fc10eeaeb452208218a5c8a0cb8e3a1726f696ff5aefea",
+     "captured_at_sec": 75.23,
+     "promised_subject": "the opening call, reframed",
+     "promised_view": "back on the line, close",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S14",
+     "frame": "qa/frames/100ca360f77c/135-ev-acts.png",
+     "frame_sha256": "08f0328798847ad24e9df3476df4ce15bf077d33725c842ef4270b9de5757074",
+     "captured_at_sec": 84.11,
+     "promised_subject": "a loop: conversation, learn, act",
+     "promised_view": "facing the loop",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S15",
+     "frame": "qa/frames/100ca360f77c/139-end-card.png",
+     "frame_sha256": "54a691dc121af8294717123c410634941fbf1021437d75ae8c38da8fb256b342",
+     "captured_at_sec": 91.41,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field after the story resolves",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    }
+   ]
+  },
+  {
+   "frames_inputs_sha256": "5796a32fff637c31f091cdb35d12f3754210ddb0bd68d2f390608363611fa045",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/5796a32fff63/002-ev-open.png",
+     "frame_sha256": "876d125cc9ec1cb924044f4b1a96ab925aaa424930e2a6e07dee0974bda45f35",
+     "captured_at_sec": 0.6,
+     "promised_subject": "a live scam call: the scammer's side and the 'victim' card",
+     "promised_view": "listening in on the line, close",
+     "verdict": "delivered",
+     "image_shows": "Close frontal view of the reconstructed call panel: LIVE CALL, timer 2:11:57, red headset silhouette with waveform labelled SCAMMER, dotted line to the 'Bev, 72 · Geelong, VIC' card.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/5796a32fff63/008-ev-hook-ai.png",
+     "frame_sha256": "32600fdcaf3fc03c6b905de87c97590ea4d5483743b2b9371c2ffbe08eee6a92",
+     "captured_at_sec": 6.67,
+     "promised_subject": "the 'victim' card",
+     "promised_view": "pushing in on the person being scammed",
+     "verdict": "delivered",
+     "image_shows": "Pushed in on the card side: timer 2:12:00, the card now reads 'AI · BOT ID 48213' in green; scammer still visible at left.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/5796a32fff63/011-ev-fleet.png",
+     "frame_sha256": "923d797678f25e0bf569dbc67b21112eae876b3c63dea7e8f96f235b86a852b5",
+     "captured_at_sec": 7.71,
+     "promised_subject": "Apate's fleet of bot handsets",
+     "promised_view": "facing one bot handset under Apate's logo",
+     "verdict": "delivered",
+     "image_shows": "A single green bot handset centred under the white Apate logo; no fleet yet.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/5796a32fff63/026-ev-cba-name.png",
+     "frame_sha256": "a05165858cfd240cbfe04f3093cc6ef4064cae1ac08f8db9ff646e0f2eb03ac0",
+     "captured_at_sec": 15.95,
+     "promised_subject": "the whole fleet and the CommBank mark",
+     "promised_view": "rising above the field",
+     "verdict": "delivered",
+     "image_shows": "Pulled back above a field of hundreds of handsets in rings; '200,000+ bots', 'APATE · SYDNEY' and the CommBank mark with 'CommBank · FIRST CUSTOMER'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/5796a32fff63/032-ev-ai-tactics.png",
+     "frame_sha256": "69d1b38108fc07acd2fe7d51bf6408aeb9b33c1dac65918e7525578ae298d9e8",
+     "captured_at_sec": 22.19,
+     "promised_subject": "a real person on a phone call",
+     "promised_view": "close on someone taking a call",
+     "verdict": "delivered",
+     "image_shows": "Stock photo of a person on a phone with a red ring over the handset; plates 'Phone calls: the biggest scam losses (NASC data, 2024 via CommBank)' and 'Scammers use AI to refine their tactics'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/5796a32fff63/038-ev-hangup-away.png",
+     "frame_sha256": "a8666f70b09d6eae58a67f0a3eececd8467f6427677f32ca02a044e6a27ff544",
+     "captured_at_sec": 25.79,
+     "promised_subject": "the call bar and hang-up button",
+     "promised_view": "pushing in on the call controls",
+     "verdict": "delivered",
+     "image_shows": "Pushed in on the call controls: CALL TIME 0:47:27, the bar stretching, 'Hang up?' dimmed with the red button gone, 'STILL TALKING'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/5796a32fff63/053-ev-picnic-44.png",
+     "frame_sha256": "f8f469c0b0af18e77c10e61da4472906500c902c9d18edb7f04e04ab700cd7e0",
+     "captured_at_sec": 34.78,
+     "promised_subject": "Professor Dali Kaafar and the picnic call",
+     "promised_view": "beside him, then into the memory",
+     "verdict": "delivered",
+     "image_shows": "Kaafar's press photo beside the picnic card: 'FAMILY PICNIC', 44:00 timer, blanket with phone; name strip 'Prof. Dali Kaafar · Founder, Apate', 'PHOTO: COMMBANK'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/5796a32fff63/059-ev-scale-grid.png",
+     "frame_sha256": "e39fef81182b9eb1c7644665ee128bbb0469650ad3dd09c273b1a2bfbe8b8187",
+     "captured_at_sec": 38.35,
+     "promised_subject": "the picnic phone becoming many",
+     "promised_view": "pulling back as one phone becomes many",
+     "verdict": "delivered",
+     "image_shows": "Pulled back: photo and picnic card smaller, three rows of handsets copied out below them.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/5796a32fff63/070-ev-persona-slang.png",
+     "frame_sha256": "95b20db4b9373b967d1db7cbe5ff922ebe1b4c7c3f536a40658386a1570b660c",
+     "captured_at_sec": 44.67,
+     "promised_subject": "persona cards for three bots",
+     "promised_view": "facing three persona cards above the network",
+     "verdict": "delivered",
+     "image_shows": "Three persona cards (Bev 72, Dave 45, Priya 33) with masked numbers, personalities and slang, above the scam-call junction.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S10",
+     "frame": "qa/frames/5796a32fff63/082-ev-divert.png",
+     "frame_sha256": "5804538d23806aad35684a3260e69f700b207d4820b857ef73d1b43a84e21d21",
+     "captured_at_sec": 48.67,
+     "promised_subject": "scam calls at a network junction",
+     "promised_view": "looking down on the junction",
+     "verdict": "delivered",
+     "image_shows": "Overhead schematic of the junction: red pulses on the bots branch, switch flipped, 'APATE BOTS' lit green, tag 'Hundreds of thousands diverted · CommBank, June 2025'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S11",
+     "frame": "qa/frames/5796a32fff63/099-ev-account-flag.png",
+     "frame_sha256": "4002f7fdeed3db7f4eb78293bfc05c497f7808df6ff65d79b76d6983268df02c",
+     "captured_at_sec": 59.15,
+     "promised_subject": "inside one bot conversation",
+     "promised_view": "reading over the bot's shoulder",
+     "verdict": "delivered",
+     "image_shows": "The bot conversation panel with RECORDING, the scammer's two payment messages, 'FAKE LINK' and 'MONEY LANDS' flags, EVIDENCE label.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S12",
+     "frame": "qa/frames/5796a32fff63/117-ev-blocked.png",
+     "frame_sha256": "9070e7d20d41df60a19e93abfc16ba21df5a68075ab882f3ab9e90d7e4165b50",
+     "captured_at_sec": 68.99,
+     "promised_subject": "the evidence travelling into the bank and out to a customer",
+     "promised_view": "riding the wire down into the bank",
+     "verdict": "delivered",
+     "image_shows": "Below the wire: 'CommBank scam systems · NEAR REAL TIME · NEW PATTERN ADDED' over a customer's phone showing the scam text, an amber 'Likely scam' warning and a red BLOCKED stamp.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S13",
+     "frame": "qa/frames/5796a32fff63/123-ev-evidence-stamp.png",
+     "frame_sha256": "b4e7f10f6e71a1d414fc10eeaeb452208218a5c8a0cb8e3a1726f696ff5aefea",
+     "captured_at_sec": 75.23,
+     "promised_subject": "the opening call, reframed",
+     "promised_view": "back on the line, close",
+     "verdict": "delivered",
+     "image_shows": "Back on the opening call: timer 2:12:00, scammer at left, AI card at right, an EVIDENCE · 1 LINK · 1 ACCOUNT stamp across the call.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S14",
+     "frame": "qa/frames/5796a32fff63/135-ev-acts.png",
+     "frame_sha256": "08f0328798847ad24e9df3476df4ce15bf077d33725c842ef4270b9de5757074",
+     "captured_at_sec": 84.11,
+     "promised_subject": "a loop: conversation, learn, act",
+     "promised_view": "facing the loop",
+     "verdict": "delivered",
+     "image_shows": "The loop: CONVERSATION pill at top, arcs down to LEARN and ACT, ACT joined back up.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S15",
+     "frame": "qa/frames/5796a32fff63/139-end-card.png",
+     "frame_sha256": "54a691dc121af8294717123c410634941fbf1021437d75ae8c38da8fb256b342",
+     "captured_at_sec": 91.41,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field after the story resolves",
+     "verdict": "delivered",
+     "image_shows": "End card: hourglass ai wordmark, 'Would you keep a scammer talking? Tell us below.', sources, photo/logo note and music credit.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    }
+   ]
+  },
+  {
+   "frames_inputs_sha256": "e63ac240b89177634639ebcf031922453e4800ad62c9edf9da1ecd1803e23805",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/e63ac240b891/002-ev-open.png",
+     "frame_sha256": "876d125cc9ec1cb924044f4b1a96ab925aaa424930e2a6e07dee0974bda45f35",
+     "captured_at_sec": 0.6,
+     "promised_subject": "a live scam call: the scammer's side and the 'victim' card",
+     "promised_view": "listening in on the line, close",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/e63ac240b891/008-ev-hook-ai.png",
+     "frame_sha256": "32600fdcaf3fc03c6b905de87c97590ea4d5483743b2b9371c2ffbe08eee6a92",
+     "captured_at_sec": 6.67,
+     "promised_subject": "the 'victim' card",
+     "promised_view": "pushing in on the person being scammed",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/e63ac240b891/011-ev-fleet.png",
+     "frame_sha256": "923d797678f25e0bf569dbc67b21112eae876b3c63dea7e8f96f235b86a852b5",
+     "captured_at_sec": 7.71,
+     "promised_subject": "Apate's fleet of bot handsets",
+     "promised_view": "facing one bot handset under Apate's logo",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/e63ac240b891/026-ev-cba-name.png",
+     "frame_sha256": "a05165858cfd240cbfe04f3093cc6ef4064cae1ac08f8db9ff646e0f2eb03ac0",
+     "captured_at_sec": 15.95,
+     "promised_subject": "the whole fleet and the CommBank mark",
+     "promised_view": "rising above the field",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/e63ac240b891/032-ev-ai-tactics.png",
+     "frame_sha256": "69d1b38108fc07acd2fe7d51bf6408aeb9b33c1dac65918e7525578ae298d9e8",
+     "captured_at_sec": 22.19,
+     "promised_subject": "a real person on a phone call",
+     "promised_view": "close on someone taking a call",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/e63ac240b891/038-ev-hangup-away.png",
+     "frame_sha256": "a8666f70b09d6eae58a67f0a3eececd8467f6427677f32ca02a044e6a27ff544",
+     "captured_at_sec": 25.79,
+     "promised_subject": "the call bar and hang-up button",
+     "promised_view": "pushing in on the call controls",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/e63ac240b891/053-ev-picnic-44.png",
+     "frame_sha256": "f8f469c0b0af18e77c10e61da4472906500c902c9d18edb7f04e04ab700cd7e0",
+     "captured_at_sec": 34.78,
+     "promised_subject": "Professor Dali Kaafar and the picnic call",
+     "promised_view": "beside him, then into the memory",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/e63ac240b891/059-ev-scale-grid.png",
+     "frame_sha256": "e39fef81182b9eb1c7644665ee128bbb0469650ad3dd09c273b1a2bfbe8b8187",
+     "captured_at_sec": 38.35,
+     "promised_subject": "the picnic phone becoming many",
+     "promised_view": "pulling back as one phone becomes many",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/e63ac240b891/070-ev-persona-slang.png",
+     "frame_sha256": "daa0616ebf7d82723f7e562d6874182b41245f2fe6476e128ea61fa137d26821",
+     "captured_at_sec": 44.67,
+     "promised_subject": "persona cards for three bots",
+     "promised_view": "facing three persona cards above the network",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S10",
+     "frame": "qa/frames/e63ac240b891/082-ev-divert.png",
+     "frame_sha256": "5804538d23806aad35684a3260e69f700b207d4820b857ef73d1b43a84e21d21",
+     "captured_at_sec": 48.67,
+     "promised_subject": "scam calls at a network junction",
+     "promised_view": "looking down on the junction",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S11",
+     "frame": "qa/frames/e63ac240b891/099-ev-account-flag.png",
+     "frame_sha256": "4002f7fdeed3db7f4eb78293bfc05c497f7808df6ff65d79b76d6983268df02c",
+     "captured_at_sec": 59.15,
+     "promised_subject": "inside one bot conversation",
+     "promised_view": "reading over the bot's shoulder",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S12",
+     "frame": "qa/frames/e63ac240b891/117-ev-blocked.png",
+     "frame_sha256": "9070e7d20d41df60a19e93abfc16ba21df5a68075ab882f3ab9e90d7e4165b50",
+     "captured_at_sec": 68.99,
+     "promised_subject": "the evidence travelling into the bank and out to a customer",
+     "promised_view": "riding the wire down into the bank",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S13",
+     "frame": "qa/frames/e63ac240b891/123-ev-evidence-stamp.png",
+     "frame_sha256": "b4e7f10f6e71a1d414fc10eeaeb452208218a5c8a0cb8e3a1726f696ff5aefea",
+     "captured_at_sec": 75.23,
+     "promised_subject": "the opening call, reframed",
+     "promised_view": "back on the line, close",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S14",
+     "frame": "qa/frames/e63ac240b891/135-ev-acts.png",
+     "frame_sha256": "08f0328798847ad24e9df3476df4ce15bf077d33725c842ef4270b9de5757074",
+     "captured_at_sec": 84.11,
+     "promised_subject": "a loop: conversation, learn, act",
+     "promised_view": "facing the loop",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S15",
+     "frame": "qa/frames/e63ac240b891/139-end-card.png",
+     "frame_sha256": "54a691dc121af8294717123c410634941fbf1021437d75ae8c38da8fb256b342",
+     "captured_at_sec": 91.41,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field after the story resolves",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    }
+   ]
+  },
+  {
+   "frames_inputs_sha256": "a207bc738dc58f232f3eaf436b225d01c394b6843b99ea538e7af5ecb631b175",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/a207bc738dc5/002-ev-open.png",
+     "frame_sha256": "876d125cc9ec1cb924044f4b1a96ab925aaa424930e2a6e07dee0974bda45f35",
+     "captured_at_sec": 0.6,
+     "promised_subject": "a live scam call: the scammer's side and the 'victim' card",
+     "promised_view": "listening in on the line, close",
+     "verdict": "delivered",
+     "image_shows": "Close frontal view of the reconstructed call panel: LIVE CALL, timer 2:11:57, red headset silhouette with waveform labelled SCAMMER, dotted line to the 'Bev, 72 · Geelong, VIC' card.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/a207bc738dc5/008-ev-hook-ai.png",
+     "frame_sha256": "32600fdcaf3fc03c6b905de87c97590ea4d5483743b2b9371c2ffbe08eee6a92",
+     "captured_at_sec": 6.67,
+     "promised_subject": "the 'victim' card",
+     "promised_view": "pushing in on the person being scammed",
+     "verdict": "delivered",
+     "image_shows": "Pushed in on the card side: timer 2:12:00, the card now reads 'AI · BOT ID 48213' in green; scammer still visible at left.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/a207bc738dc5/011-ev-fleet.png",
+     "frame_sha256": "923d797678f25e0bf569dbc67b21112eae876b3c63dea7e8f96f235b86a852b5",
+     "captured_at_sec": 7.71,
+     "promised_subject": "Apate's fleet of bot handsets",
+     "promised_view": "facing one bot handset under Apate's logo",
+     "verdict": "delivered",
+     "image_shows": "A single green bot handset centred under the white Apate logo; no fleet yet.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/a207bc738dc5/026-ev-cba-name.png",
+     "frame_sha256": "a05165858cfd240cbfe04f3093cc6ef4064cae1ac08f8db9ff646e0f2eb03ac0",
+     "captured_at_sec": 15.95,
+     "promised_subject": "the whole fleet and the CommBank mark",
+     "promised_view": "rising above the field",
+     "verdict": "delivered",
+     "image_shows": "Pulled back above a field of hundreds of handsets in rings; '200,000+ bots', 'APATE · SYDNEY' and the CommBank mark with 'CommBank · FIRST CUSTOMER'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/a207bc738dc5/032-ev-ai-tactics.png",
+     "frame_sha256": "69d1b38108fc07acd2fe7d51bf6408aeb9b33c1dac65918e7525578ae298d9e8",
+     "captured_at_sec": 22.19,
+     "promised_subject": "a real person on a phone call",
+     "promised_view": "close on someone taking a call",
+     "verdict": "delivered",
+     "image_shows": "Stock photo of a person on a phone with a red ring over the handset; plates 'Phone calls: the biggest scam losses (NASC data, 2024 via CommBank)' and 'Scammers use AI to refine their tactics'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/a207bc738dc5/038-ev-hangup-away.png",
+     "frame_sha256": "a8666f70b09d6eae58a67f0a3eececd8467f6427677f32ca02a044e6a27ff544",
+     "captured_at_sec": 25.79,
+     "promised_subject": "the call bar and hang-up button",
+     "promised_view": "pushing in on the call controls",
+     "verdict": "delivered",
+     "image_shows": "Pushed in on the call controls: CALL TIME 0:47:27, the bar stretching, 'Hang up?' dimmed with the red button gone, 'STILL TALKING'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/a207bc738dc5/053-ev-picnic-44.png",
+     "frame_sha256": "f8f469c0b0af18e77c10e61da4472906500c902c9d18edb7f04e04ab700cd7e0",
+     "captured_at_sec": 34.78,
+     "promised_subject": "Professor Dali Kaafar and the picnic call",
+     "promised_view": "beside him, then into the memory",
+     "verdict": "delivered",
+     "image_shows": "Kaafar's press photo beside the picnic card: 'FAMILY PICNIC', 44:00 timer, blanket with phone; name strip 'Prof. Dali Kaafar · Founder, Apate', 'PHOTO: COMMBANK'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/a207bc738dc5/059-ev-scale-grid.png",
+     "frame_sha256": "e39fef81182b9eb1c7644665ee128bbb0469650ad3dd09c273b1a2bfbe8b8187",
+     "captured_at_sec": 38.35,
+     "promised_subject": "the picnic phone becoming many",
+     "promised_view": "pulling back as one phone becomes many",
+     "verdict": "delivered",
+     "image_shows": "Pulled back: photo and picnic card smaller, three rows of handsets copied out below them.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/a207bc738dc5/070-ev-persona-slang.png",
+     "frame_sha256": "daa0616ebf7d82723f7e562d6874182b41245f2fe6476e128ea61fa137d26821",
+     "captured_at_sec": 44.67,
+     "promised_subject": "persona cards for three bots",
+     "promised_view": "facing three persona cards",
+     "verdict": "delivered",
+     "image_shows": "Three persona cards (Bev 72, Dave 45, Priya 33) with masked numbers, personalities and slang lines; the junction below is not yet shown.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S10",
+     "frame": "qa/frames/a207bc738dc5/082-ev-divert.png",
+     "frame_sha256": "5804538d23806aad35684a3260e69f700b207d4820b857ef73d1b43a84e21d21",
+     "captured_at_sec": 48.67,
+     "promised_subject": "scam calls at a network junction",
+     "promised_view": "looking down on the junction",
+     "verdict": "delivered",
+     "image_shows": "Overhead schematic of the junction: red pulses on the bots branch, switch flipped, 'APATE BOTS' lit green, tag 'Hundreds of thousands diverted · CommBank, June 2025'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S11",
+     "frame": "qa/frames/a207bc738dc5/099-ev-account-flag.png",
+     "frame_sha256": "4002f7fdeed3db7f4eb78293bfc05c497f7808df6ff65d79b76d6983268df02c",
+     "captured_at_sec": 59.15,
+     "promised_subject": "inside one bot conversation",
+     "promised_view": "reading over the bot's shoulder",
+     "verdict": "delivered",
+     "image_shows": "The bot conversation panel with RECORDING, the scammer's two payment messages, 'FAKE LINK' and 'MONEY LANDS' flags, EVIDENCE label.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S12",
+     "frame": "qa/frames/a207bc738dc5/117-ev-blocked.png",
+     "frame_sha256": "9070e7d20d41df60a19e93abfc16ba21df5a68075ab882f3ab9e90d7e4165b50",
+     "captured_at_sec": 68.99,
+     "promised_subject": "the evidence travelling into the bank and out to a customer",
+     "promised_view": "riding the wire down into the bank",
+     "verdict": "delivered",
+     "image_shows": "Below the wire: 'CommBank scam systems · NEAR REAL TIME · NEW PATTERN ADDED' over a customer's phone showing the scam text, an amber 'Likely scam' warning and a red BLOCKED stamp.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S13",
+     "frame": "qa/frames/a207bc738dc5/123-ev-evidence-stamp.png",
+     "frame_sha256": "b4e7f10f6e71a1d414fc10eeaeb452208218a5c8a0cb8e3a1726f696ff5aefea",
+     "captured_at_sec": 75.23,
+     "promised_subject": "the opening call, reframed",
+     "promised_view": "back on the line, close",
+     "verdict": "delivered",
+     "image_shows": "Back on the opening call: timer 2:12:00, scammer at left, AI card at right, an EVIDENCE · 1 LINK · 1 ACCOUNT stamp across the call.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S14",
+     "frame": "qa/frames/a207bc738dc5/135-ev-acts.png",
+     "frame_sha256": "08f0328798847ad24e9df3476df4ce15bf077d33725c842ef4270b9de5757074",
+     "captured_at_sec": 84.11,
+     "promised_subject": "a loop: conversation, learn, act",
+     "promised_view": "facing the loop",
+     "verdict": "delivered",
+     "image_shows": "The loop: CONVERSATION pill at top, arcs down to LEARN and ACT, ACT joined back up.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S15",
+     "frame": "qa/frames/a207bc738dc5/139-end-card.png",
+     "frame_sha256": "54a691dc121af8294717123c410634941fbf1021437d75ae8c38da8fb256b342",
+     "captured_at_sec": 91.41,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field after the story resolves",
+     "verdict": "delivered",
+     "image_shows": "End card: hourglass ai wordmark, 'Would you keep a scammer talking? Tell us below.', sources, photo/logo note and music credit.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    }
+   ]
+  },
+  {
+   "frames_inputs_sha256": "7ea68444bca71573cd680fa3e05a718c0956c53d4320fe9af41cb0364e64da68",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/7ea68444bca7/002-ev-open.png",
+     "frame_sha256": "c8c61afebc6ce9419e584bbef94e09454c00edcbe09279b90eec7caa30717706",
+     "captured_at_sec": 0.6,
+     "promised_subject": "a live scam call: the scammer's side and the 'victim' card",
+     "promised_view": "listening in on the line, close",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/7ea68444bca7/008-ev-hook-ai.png",
+     "frame_sha256": "19c9b578015253c91d20ff450f4025987fef35edab2ee350ba4e79fd4b493e37",
+     "captured_at_sec": 6.67,
+     "promised_subject": "the 'victim' card",
+     "promised_view": "pushing in on the person being scammed",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/7ea68444bca7/011-ev-fleet.png",
+     "frame_sha256": "ae72e9464d908c24bb2d8d421a8a5bba00811f31668ed6c9f299fabdff763b8f",
+     "captured_at_sec": 7.71,
+     "promised_subject": "Apate's fleet of bot handsets",
+     "promised_view": "facing one bot handset under Apate's logo",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/7ea68444bca7/026-ev-cba-name.png",
+     "frame_sha256": "fe280d3e3a67788108239ce5218a9938a8b705d3f6a3e5b80ac2409877ba8772",
+     "captured_at_sec": 15.95,
+     "promised_subject": "the whole fleet and the CommBank mark",
+     "promised_view": "rising above the field",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/7ea68444bca7/032-ev-ai-tactics.png",
+     "frame_sha256": "c7588d8d6bf3e64bef6bd663494b138a146eb55ce4ac6615e927fa0851e7d9a6",
+     "captured_at_sec": 22.19,
+     "promised_subject": "a real person on a phone call",
+     "promised_view": "close on someone taking a call",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/7ea68444bca7/039-ev-hangup-away.png",
+     "frame_sha256": "75c2245b81485a57119a4ac7545b4d34a22ddc0fe39f656e88f9ac85da8c1265",
+     "captured_at_sec": 25.79,
+     "promised_subject": "the call bar and hang-up button",
+     "promised_view": "pushing in on the call controls",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/7ea68444bca7/054-ev-picnic-44.png",
+     "frame_sha256": "600aa16778f18cebdb944acfa31e82e6aa6611e60ff083c2c7551db198932cd7",
+     "captured_at_sec": 34.78,
+     "promised_subject": "Professor Dali Kaafar and the picnic call",
+     "promised_view": "beside him, then into the memory",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/7ea68444bca7/060-ev-scale-grid.png",
+     "frame_sha256": "fb3e9e4342ed760c201470b2a8891425684c14b738ec7ff7bf2f2681a37144a5",
+     "captured_at_sec": 38.35,
+     "promised_subject": "the picnic phone becoming many",
+     "promised_view": "pulling back as one phone becomes many",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/7ea68444bca7/071-ev-persona-slang.png",
+     "frame_sha256": "34d1fe77181825d7a4289d158f2a4493bb11ea54b93298bf2fc5f2ba7ad56635",
+     "captured_at_sec": 44.67,
+     "promised_subject": "persona cards for three bots",
+     "promised_view": "facing three persona cards",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S10",
+     "frame": "qa/frames/7ea68444bca7/083-ev-divert.png",
+     "frame_sha256": "171d3c3d8f497e70221a98e261e9ce43debddfc3772d6ddd49d3d0263a7f2e9c",
+     "captured_at_sec": 48.67,
+     "promised_subject": "scam calls at a network junction",
+     "promised_view": "looking down on the junction",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S11",
+     "frame": "qa/frames/7ea68444bca7/103-ev-account-flag.png",
+     "frame_sha256": "0e01231eabc70bb882ed516fb55e44e858868bff9f27b99b437622be1e392413",
+     "captured_at_sec": 59.15,
+     "promised_subject": "inside one bot conversation",
+     "promised_view": "reading over the bot's shoulder",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S12",
+     "frame": "qa/frames/7ea68444bca7/121-ev-blocked.png",
+     "frame_sha256": "a009f2a3968dbc6f44ac22c13eb74482a5b745f6e4b458b7a98488e3abdec309",
+     "captured_at_sec": 68.99,
+     "promised_subject": "the evidence travelling into the bank and out to a customer",
+     "promised_view": "riding the wire down into the bank",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S13",
+     "frame": "qa/frames/7ea68444bca7/127-ev-evidence-stamp.png",
+     "frame_sha256": "aa6f94df88e417adc319099f3c07f6e5158f68e19651fe0e2f56fae865c8dc3b",
+     "captured_at_sec": 75.23,
+     "promised_subject": "the opening call, reframed",
+     "promised_view": "back on the line, close",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S14",
+     "frame": "qa/frames/7ea68444bca7/139-ev-acts.png",
+     "frame_sha256": "08f0328798847ad24e9df3476df4ce15bf077d33725c842ef4270b9de5757074",
+     "captured_at_sec": 84.11,
+     "promised_subject": "a loop: conversation, learn, act",
+     "promised_view": "facing the loop",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S15",
+     "frame": "qa/frames/7ea68444bca7/143-end-card.png",
+     "frame_sha256": "bf459e1e7a762a4c31b117fffc418b07916484dc5a51d3a053c684ea28959d8e",
+     "captured_at_sec": 91.41,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field after the story resolves",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    }
+   ]
+  },
+  {
+   "frames_inputs_sha256": "ef8d5878e0b217cdefb19e16a1378a7341b4ca3a50e064aa5b210a5c76d68e07",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/ef8d5878e0b2/002-ev-open.png",
+     "frame_sha256": "c8c61afebc6ce9419e584bbef94e09454c00edcbe09279b90eec7caa30717706",
+     "captured_at_sec": 0.6,
+     "promised_subject": "a live scam call: the scammer's side and the 'victim' card",
+     "promised_view": "listening in on the line, close",
+     "verdict": "delivered",
+     "image_shows": "Close, centred view of the reconstructed call panel: LIVE CALL, timer 2:11:57, red headset silhouette with waveform labelled SCAMMER, dotted line to the 'Bev, 72 · Geelong, VIC' card.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/ef8d5878e0b2/008-ev-hook-ai.png",
+     "frame_sha256": "19c9b578015253c91d20ff450f4025987fef35edab2ee350ba4e79fd4b493e37",
+     "captured_at_sec": 6.67,
+     "promised_subject": "the 'victim' card",
+     "promised_view": "pushing in on the person being scammed",
+     "verdict": "delivered",
+     "image_shows": "Pushed in on the card side: timer 2:12:00, the card now reads 'AI · BOT ID 48213' in green; scammer still visible at left.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/ef8d5878e0b2/011-ev-fleet.png",
+     "frame_sha256": "ae72e9464d908c24bb2d8d421a8a5bba00811f31668ed6c9f299fabdff763b8f",
+     "captured_at_sec": 7.71,
+     "promised_subject": "Apate's fleet of bot handsets",
+     "promised_view": "facing one bot handset under Apate's logo",
+     "verdict": "delivered",
+     "image_shows": "A single green bot handset centred under the white Apate logo; no fleet yet.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/ef8d5878e0b2/026-ev-cba-name.png",
+     "frame_sha256": "fe280d3e3a67788108239ce5218a9938a8b705d3f6a3e5b80ac2409877ba8772",
+     "captured_at_sec": 15.95,
+     "promised_subject": "the whole fleet and the CommBank mark",
+     "promised_view": "rising above the field",
+     "verdict": "delivered",
+     "image_shows": "Pulled back above a field of hundreds of handsets in rings; '200,000+ bots', 'APATE · SYDNEY' and the CommBank mark with 'CommBank · FIRST CUSTOMER'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/ef8d5878e0b2/032-ev-ai-tactics.png",
+     "frame_sha256": "c7588d8d6bf3e64bef6bd663494b138a146eb55ce4ac6615e927fa0851e7d9a6",
+     "captured_at_sec": 22.19,
+     "promised_subject": "a real person on a phone call",
+     "promised_view": "close on someone taking a call",
+     "verdict": "delivered",
+     "image_shows": "Stock photo of a person on a phone with a red ring over the handset; plates 'Phone calls: the biggest scam losses (NASC data, 2024 via CommBank)' and 'Scammers use AI to refine their tactics'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/ef8d5878e0b2/039-ev-hangup-away.png",
+     "frame_sha256": "75c2245b81485a57119a4ac7545b4d34a22ddc0fe39f656e88f9ac85da8c1265",
+     "captured_at_sec": 25.79,
+     "promised_subject": "the call bar and hang-up button",
+     "promised_view": "pushing in on the call controls",
+     "verdict": "delivered",
+     "image_shows": "Pushed in on the call controls: CALL TIME 0:47:27, the bar stretching, 'Hang up?' dimmed with the red button gone, 'STILL TALKING'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/ef8d5878e0b2/054-ev-picnic-44.png",
+     "frame_sha256": "600aa16778f18cebdb944acfa31e82e6aa6611e60ff083c2c7551db198932cd7",
+     "captured_at_sec": 34.78,
+     "promised_subject": "Professor Dali Kaafar and the picnic call",
+     "promised_view": "beside him, then into the memory",
+     "verdict": "delivered",
+     "image_shows": "Kaafar's press photo beside the picnic card: 'FAMILY PICNIC', 44:00 timer, blanket with phone; name strip 'Prof. Dali Kaafar · Founder, Apate', 'PHOTO: COMMBANK'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/ef8d5878e0b2/060-ev-scale-grid.png",
+     "frame_sha256": "fb3e9e4342ed760c201470b2a8891425684c14b738ec7ff7bf2f2681a37144a5",
+     "captured_at_sec": 38.35,
+     "promised_subject": "the picnic phone becoming many",
+     "promised_view": "pulling back as one phone becomes many",
+     "verdict": "delivered",
+     "image_shows": "Pulled back: photo and picnic card smaller, three rows of handsets copied out below them.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/ef8d5878e0b2/071-ev-persona-slang.png",
+     "frame_sha256": "34d1fe77181825d7a4289d158f2a4493bb11ea54b93298bf2fc5f2ba7ad56635",
+     "captured_at_sec": 44.67,
+     "promised_subject": "persona cards for three bots",
+     "promised_view": "facing three persona cards",
+     "verdict": "delivered",
+     "image_shows": "Three persona cards (Bev 72, Dave 45, Priya 33) with masked numbers, personalities and slang lines; the junction below is not yet shown.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S10",
+     "frame": "qa/frames/ef8d5878e0b2/083-ev-divert.png",
+     "frame_sha256": "171d3c3d8f497e70221a98e261e9ce43debddfc3772d6ddd49d3d0263a7f2e9c",
+     "captured_at_sec": 48.67,
+     "promised_subject": "scam calls at a network junction",
+     "promised_view": "looking down on the junction",
+     "verdict": "delivered",
+     "image_shows": "Overhead schematic of the junction: red pulses on the bots branch, switch flipped, 'APATE BOTS' lit green, tag 'Hundreds of thousands diverted · CommBank, June 2025'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S11",
+     "frame": "qa/frames/ef8d5878e0b2/103-ev-account-flag.png",
+     "frame_sha256": "0e01231eabc70bb882ed516fb55e44e858868bff9f27b99b437622be1e392413",
+     "captured_at_sec": 59.15,
+     "promised_subject": "inside one bot conversation",
+     "promised_view": "reading over the bot's shoulder",
+     "verdict": "delivered",
+     "image_shows": "The bot conversation panel with RECORDING; bubbles sized to their text; the scammer's two payment messages with 'FAKE LINK' and 'MONEY LANDS' flags; EVIDENCE label.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S12",
+     "frame": "qa/frames/ef8d5878e0b2/121-ev-blocked.png",
+     "frame_sha256": "00b1ca90a4290c9bc2966704fa51ef30bfb50fddc27d5ce3b9245bbb7a3361d0",
+     "captured_at_sec": 68.99,
+     "promised_subject": "the evidence travelling into the bank and out to a customer",
+     "promised_view": "riding the wire down into the bank",
+     "verdict": "delivered",
+     "image_shows": "Below the wire: 'CommBank scam systems · NEAR REAL TIME · NEW PATTERN ADDED' over a customer's phone showing 'Account locked. Verify: verify-acct[.]help', an amber 'Likely scam' warning and a red BLOCKED stamp.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S13",
+     "frame": "qa/frames/ef8d5878e0b2/127-ev-evidence-stamp.png",
+     "frame_sha256": "d660a28ffba471a4c00dc0454ea88deeb861e6516103eb922ce46b6ad3627da8",
+     "captured_at_sec": 75.23,
+     "promised_subject": "the opening call, reframed",
+     "promised_view": "back on the line, close",
+     "verdict": "delivered",
+     "image_shows": "Back on the opening call: timer 2:12:00, scammer at left, AI card at right, an EVIDENCE · 1 LINK · 1 ACCOUNT stamp across the call.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S14",
+     "frame": "qa/frames/ef8d5878e0b2/139-ev-acts.png",
+     "frame_sha256": "08f0328798847ad24e9df3476df4ce15bf077d33725c842ef4270b9de5757074",
+     "captured_at_sec": 84.11,
+     "promised_subject": "a loop: conversation, learn, act",
+     "promised_view": "facing the loop",
+     "verdict": "delivered",
+     "image_shows": "The loop: CONVERSATION pill at top, arcs down to LEARN and ACT, ACT joined back up.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S15",
+     "frame": "qa/frames/ef8d5878e0b2/143-end-card.png",
+     "frame_sha256": "bf459e1e7a762a4c31b117fffc418b07916484dc5a51d3a053c684ea28959d8e",
+     "captured_at_sec": 91.41,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field after the story resolves",
+     "verdict": "delivered",
+     "image_shows": "End card: hourglass ai wordmark, 'Would you keep a scammer talking? Tell us below.', sources, photo/logo note and music credit.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    }
+   ]
+  },
+  {
+   "frames_inputs_sha256": "e0e0a4a3f4735b2d4aec6c521b68ac2e320fde3f9c06296cc256bfdfe568712c",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/e0e0a4a3f473/002-ev-open.png",
+     "frame_sha256": "c8c61afebc6ce9419e584bbef94e09454c00edcbe09279b90eec7caa30717706",
+     "captured_at_sec": 0.6,
+     "promised_subject": "a live scam call: the scammer's side and the 'victim' card",
+     "promised_view": "listening in on the line, close",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/e0e0a4a3f473/008-ev-hook-ai.png",
+     "frame_sha256": "d6bae7dfe71de250ed4b7c77e0bfeed68e15f73c3643e62fce4e2d0605017b58",
+     "captured_at_sec": 6.67,
+     "promised_subject": "the 'victim' card",
+     "promised_view": "pushing in on the person being scammed",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/e0e0a4a3f473/011-ev-fleet.png",
+     "frame_sha256": "ae72e9464d908c24bb2d8d421a8a5bba00811f31668ed6c9f299fabdff763b8f",
+     "captured_at_sec": 7.71,
+     "promised_subject": "Apate's fleet of bot handsets",
+     "promised_view": "facing one bot handset under Apate's logo",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/e0e0a4a3f473/026-ev-cba-name.png",
+     "frame_sha256": "fe280d3e3a67788108239ce5218a9938a8b705d3f6a3e5b80ac2409877ba8772",
+     "captured_at_sec": 15.95,
+     "promised_subject": "the whole fleet and the CommBank mark",
+     "promised_view": "rising above the field",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/e0e0a4a3f473/032-ev-ai-tactics.png",
+     "frame_sha256": "c7588d8d6bf3e64bef6bd663494b138a146eb55ce4ac6615e927fa0851e7d9a6",
+     "captured_at_sec": 22.19,
+     "promised_subject": "a real person on a phone call",
+     "promised_view": "close on someone taking a call",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/e0e0a4a3f473/039-ev-hangup-away.png",
+     "frame_sha256": "75c2245b81485a57119a4ac7545b4d34a22ddc0fe39f656e88f9ac85da8c1265",
+     "captured_at_sec": 25.79,
+     "promised_subject": "the call bar and hang-up button",
+     "promised_view": "pushing in on the call controls",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/e0e0a4a3f473/054-ev-picnic-44.png",
+     "frame_sha256": "b736315efa2d4eccaca0e6d33b2cedb3215adb74db0dbc88798419fb926b3770",
+     "captured_at_sec": 34.78,
+     "promised_subject": "Professor Dali Kaafar and the picnic call",
+     "promised_view": "beside him, then into the memory",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/e0e0a4a3f473/060-ev-scale-grid.png",
+     "frame_sha256": "fb3e9e4342ed760c201470b2a8891425684c14b738ec7ff7bf2f2681a37144a5",
+     "captured_at_sec": 38.35,
+     "promised_subject": "the picnic phone becoming many",
+     "promised_view": "pulling back as one phone becomes many",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/e0e0a4a3f473/071-ev-persona-slang.png",
+     "frame_sha256": "5bb3ce9a0a43c21e6788644f6164484a9c4b554247a8314212252b40a4ebdde8",
+     "captured_at_sec": 44.67,
+     "promised_subject": "persona cards for three bots",
+     "promised_view": "facing three persona cards",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S10",
+     "frame": "qa/frames/e0e0a4a3f473/083-ev-divert.png",
+     "frame_sha256": "1701651261df90db9892653efb063eb15b4eefb11d304960f2113cb7d896db11",
+     "captured_at_sec": 48.67,
+     "promised_subject": "scam calls at a network junction",
+     "promised_view": "looking down on the junction",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S11",
+     "frame": "qa/frames/e0e0a4a3f473/103-ev-account-flag.png",
+     "frame_sha256": "0e01231eabc70bb882ed516fb55e44e858868bff9f27b99b437622be1e392413",
+     "captured_at_sec": 59.15,
+     "promised_subject": "inside one bot conversation",
+     "promised_view": "reading over the bot's shoulder",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S12",
+     "frame": "qa/frames/e0e0a4a3f473/121-ev-blocked.png",
+     "frame_sha256": "00b1ca90a4290c9bc2966704fa51ef30bfb50fddc27d5ce3b9245bbb7a3361d0",
+     "captured_at_sec": 68.99,
+     "promised_subject": "the evidence travelling into the bank and out to a customer",
+     "promised_view": "riding the wire down into the bank",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S13",
+     "frame": "qa/frames/e0e0a4a3f473/127-ev-evidence-stamp.png",
+     "frame_sha256": "d660a28ffba471a4c00dc0454ea88deeb861e6516103eb922ce46b6ad3627da8",
+     "captured_at_sec": 75.23,
+     "promised_subject": "the opening call, reframed",
+     "promised_view": "back on the line, close",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S14",
+     "frame": "qa/frames/e0e0a4a3f473/139-ev-acts.png",
+     "frame_sha256": "e501d61136e2f71cfa947124a8fbbe4384ea0c5ec7b14d041a9409c0916c9e02",
+     "captured_at_sec": 84.11,
+     "promised_subject": "a loop: conversation, learn, act",
+     "promised_view": "facing the loop",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S15",
+     "frame": "qa/frames/e0e0a4a3f473/143-end-card.png",
+     "frame_sha256": "43551b1e777d9ef6933af28482922e228919899cb0cf3bb2c7515874a7bedf77",
+     "captured_at_sec": 91.41,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field after the story resolves",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    }
+   ]
+  },
+  {
+   "frames_inputs_sha256": "b1febf3ab2e8b1a4343aff81d1a61be3da9b92db85dd07a1dd12e4ecb5b20b03",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/b1febf3ab2e8/002-ev-open.png",
+     "frame_sha256": "c8c61afebc6ce9419e584bbef94e09454c00edcbe09279b90eec7caa30717706",
+     "captured_at_sec": 0.6,
+     "promised_subject": "a live scam call: the scammer's side and the 'victim' card",
+     "promised_view": "listening in on the line, close",
+     "verdict": "delivered",
+     "image_shows": "Close, centred view of the reconstructed call panel: LIVE CALL, timer 2:11:57, red headset silhouette with waveform labelled SCAMMER, dotted line to the 'Bev, 72 · Geelong, VIC' card.",
+     "reviewed_by": "operator agent (Claude), 2026-11-15; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/b1febf3ab2e8/008-ev-hook-ai.png",
+     "frame_sha256": "d6bae7dfe71de250ed4b7c77e0bfeed68e15f73c3643e62fce4e2d0605017b58",
+     "captured_at_sec": 6.67,
+     "promised_subject": "the 'victim' card",
+     "promised_view": "pushing in on the person being scammed",
+     "verdict": "delivered",
+     "image_shows": "Pushed in on the card side: timer 2:12:00, the card now reads 'AI · BOT ID 48213' in green; scammer still visible at left.",
+     "reviewed_by": "operator agent (Claude), 2026-11-15; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/b1febf3ab2e8/011-ev-fleet.png",
+     "frame_sha256": "ae72e9464d908c24bb2d8d421a8a5bba00811f31668ed6c9f299fabdff763b8f",
+     "captured_at_sec": 7.71,
+     "promised_subject": "Apate's fleet of bot handsets",
+     "promised_view": "facing one bot handset under Apate's logo",
+     "verdict": "delivered",
+     "image_shows": "A single green bot handset centred under the white Apate logo; no fleet yet.",
+     "reviewed_by": "operator agent (Claude), 2026-11-15; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/b1febf3ab2e8/026-ev-cba-name.png",
+     "frame_sha256": "fe280d3e3a67788108239ce5218a9938a8b705d3f6a3e5b80ac2409877ba8772",
+     "captured_at_sec": 15.95,
+     "promised_subject": "the whole fleet and the CommBank mark",
+     "promised_view": "rising above the field",
+     "verdict": "delivered",
+     "image_shows": "Pulled back above a field of hundreds of handsets in rings; '200,000+ bots', 'APATE · SYDNEY' and the CommBank mark with 'CommBank · FIRST CUSTOMER'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-15; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/b1febf3ab2e8/032-ev-ai-tactics.png",
+     "frame_sha256": "c7588d8d6bf3e64bef6bd663494b138a146eb55ce4ac6615e927fa0851e7d9a6",
+     "captured_at_sec": 22.19,
+     "promised_subject": "a real person on a phone call",
+     "promised_view": "close on someone taking a call",
+     "verdict": "delivered",
+     "image_shows": "Stock photo of a person on a phone with a red ring over the handset; plates 'Phone calls: the biggest scam losses (NASC data, 2024 via CommBank)' and 'Scammers use AI to refine their tactics'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-15; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/b1febf3ab2e8/039-ev-hangup-away.png",
+     "frame_sha256": "75c2245b81485a57119a4ac7545b4d34a22ddc0fe39f656e88f9ac85da8c1265",
+     "captured_at_sec": 25.79,
+     "promised_subject": "the call bar and hang-up button",
+     "promised_view": "pushing in on the call controls",
+     "verdict": "delivered",
+     "image_shows": "Pushed in on the call controls: CALL TIME 0:47:27, the bar stretching, 'Hang up?' dimmed with the red button gone, 'STILL TALKING'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-15; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/b1febf3ab2e8/054-ev-picnic-44.png",
+     "frame_sha256": "b736315efa2d4eccaca0e6d33b2cedb3215adb74db0dbc88798419fb926b3770",
+     "captured_at_sec": 34.78,
+     "promised_subject": "Professor Dali Kaafar and the picnic call",
+     "promised_view": "beside him, then into the memory",
+     "verdict": "delivered",
+     "image_shows": "Kaafar's press photo beside the picnic card: 'FAMILY PICNIC', 44:00 timer, chequered blanket with a phone; name strip 'Prof. Dali Kaafar · Founder, Apate'. Photo credit is on the end card.",
+     "reviewed_by": "operator agent (Claude), 2026-11-15; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/b1febf3ab2e8/060-ev-scale-grid.png",
+     "frame_sha256": "fb3e9e4342ed760c201470b2a8891425684c14b738ec7ff7bf2f2681a37144a5",
+     "captured_at_sec": 38.35,
+     "promised_subject": "the picnic phone becoming many",
+     "promised_view": "pulling back as one phone becomes many",
+     "verdict": "delivered",
+     "image_shows": "Pulled back: photo and picnic card smaller, three rows of handsets copied out below them.",
+     "reviewed_by": "operator agent (Claude), 2026-11-15; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/b1febf3ab2e8/071-ev-persona-slang.png",
+     "frame_sha256": "5bb3ce9a0a43c21e6788644f6164484a9c4b554247a8314212252b40a4ebdde8",
+     "captured_at_sec": 44.67,
+     "promised_subject": "persona cards for three bots",
+     "promised_view": "facing three persona cards",
+     "verdict": "delivered",
+     "image_shows": "Three persona cards (Bev 72, Dave 45, Priya 33) with masked numbers, personalities and slang lines; the junction below is not yet shown.",
+     "reviewed_by": "operator agent (Claude), 2026-11-15; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S10",
+     "frame": "qa/frames/b1febf3ab2e8/083-ev-divert.png",
+     "frame_sha256": "1701651261df90db9892653efb063eb15b4eefb11d304960f2113cb7d896db11",
+     "captured_at_sec": 48.67,
+     "promised_subject": "scam calls at a network junction",
+     "promised_view": "looking down on the junction",
+     "verdict": "delivered",
+     "image_shows": "Overhead schematic of the junction: red pulses on the bots branch, switch flipped, 'APATE BOTS' lit green, tag 'Hundreds of thousands diverted · CommBank, June 2025'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-15; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S11",
+     "frame": "qa/frames/b1febf3ab2e8/103-ev-account-flag.png",
+     "frame_sha256": "0e01231eabc70bb882ed516fb55e44e858868bff9f27b99b437622be1e392413",
+     "captured_at_sec": 59.15,
+     "promised_subject": "inside one bot conversation",
+     "promised_view": "reading over the bot's shoulder",
+     "verdict": "delivered",
+     "image_shows": "The bot conversation panel with RECORDING; bubbles sized to their text; the scammer's two payment messages with 'FAKE LINK' and 'MONEY LANDS' flags; EVIDENCE label.",
+     "reviewed_by": "operator agent (Claude), 2026-11-15; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S12",
+     "frame": "qa/frames/b1febf3ab2e8/121-ev-blocked.png",
+     "frame_sha256": "00b1ca90a4290c9bc2966704fa51ef30bfb50fddc27d5ce3b9245bbb7a3361d0",
+     "captured_at_sec": 68.99,
+     "promised_subject": "the evidence travelling into the bank and out to a customer",
+     "promised_view": "riding the wire down into the bank",
+     "verdict": "delivered",
+     "image_shows": "Below the wire: 'CommBank scam systems · NEAR REAL TIME · NEW PATTERN ADDED' over a customer's phone showing 'Account locked. Verify: verify-acct[.]help', an amber 'Likely scam' warning and a red BLOCKED stamp.",
+     "reviewed_by": "operator agent (Claude), 2026-11-15; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S13",
+     "frame": "qa/frames/b1febf3ab2e8/127-ev-evidence-stamp.png",
+     "frame_sha256": "d660a28ffba471a4c00dc0454ea88deeb861e6516103eb922ce46b6ad3627da8",
+     "captured_at_sec": 75.23,
+     "promised_subject": "the opening call, reframed",
+     "promised_view": "back on the line, close",
+     "verdict": "delivered",
+     "image_shows": "Back on the opening call: timer 2:12:00, scammer at left, AI card at right, an EVIDENCE · 1 LINK · 1 ACCOUNT stamp across the call.",
+     "reviewed_by": "operator agent (Claude), 2026-11-15; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S14",
+     "frame": "qa/frames/b1febf3ab2e8/139-ev-acts.png",
+     "frame_sha256": "e501d61136e2f71cfa947124a8fbbe4384ea0c5ec7b14d041a9409c0916c9e02",
+     "captured_at_sec": 84.11,
+     "promised_subject": "a loop: conversation, learn, act",
+     "promised_view": "facing the loop",
+     "verdict": "delivered",
+     "image_shows": "The loop: CONVERSATION pill at top, arcs down to ACT (left) and LEARN (right), with ACT and LEARN joined.",
+     "reviewed_by": "operator agent (Claude), 2026-11-15; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S15",
+     "frame": "qa/frames/b1febf3ab2e8/143-end-card.png",
+     "frame_sha256": "43551b1e777d9ef6933af28482922e228919899cb0cf3bb2c7515874a7bedf77",
+     "captured_at_sec": 91.41,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field after the story resolves",
+     "verdict": "delivered",
+     "image_shows": "End card: hourglass ai wordmark, 'Would you keep a scammer talking? Tell us below.', sources, photo/logo note and music credit.",
+     "reviewed_by": "operator agent (Claude), 2026-11-15; agent verdict from the landing frame, not human approval"
+    }
+   ]
+  },
+  {
+   "frames_inputs_sha256": "f18431e9226c26eabc5cd0427e65a105d576ac2461b7c29b010936ffa6f535d1",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/f18431e9226c/002-ev-open.png",
+     "frame_sha256": "236dc3710c37764d95dc2b110ed1f7de8c2dfabf6a3e43e7997db5b373d86f8d",
+     "captured_at_sec": 0.6,
+     "promised_subject": "a live scam call: the scammer's side and the 'victim' card",
+     "promised_view": "listening in on the line, close",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/f18431e9226c/008-ev-hook-ai.png",
+     "frame_sha256": "0f864d3f1d90259c4df72e004ae6c232532eb562144a45b5046296efdb5ac83b",
+     "captured_at_sec": 6.67,
+     "promised_subject": "the 'victim' card",
+     "promised_view": "pushing in on the person being scammed",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/f18431e9226c/011-ev-fleet.png",
+     "frame_sha256": "dff6edb467bf2ed1feea62e587ecca81cb05a2eaedcddaf004f8cf5f765d44f2",
+     "captured_at_sec": 7.71,
+     "promised_subject": "Apate's fleet of bot handsets",
+     "promised_view": "facing one bot handset under Apate's logo",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/f18431e9226c/026-ev-cba-name.png",
+     "frame_sha256": "7e50057f0906c867995dffeaa260ebb3651e5def52a4caf75c7573cdbc2ba268",
+     "captured_at_sec": 15.95,
+     "promised_subject": "the whole fleet and the CommBank mark",
+     "promised_view": "rising above the field",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/f18431e9226c/032-ev-ai-tactics.png",
+     "frame_sha256": "f56a4a9a89f1ee006e9425bd1fe26be6e8f5e7c07ac98b35ce00762efd90b907",
+     "captured_at_sec": 22.19,
+     "promised_subject": "a real person on a phone call",
+     "promised_view": "close on someone taking a call",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/f18431e9226c/039-ev-hangup-away.png",
+     "frame_sha256": "08dca57e2642564dc53d3cef5856e7dc099640bd426361784679831093c4451c",
+     "captured_at_sec": 25.79,
+     "promised_subject": "the call bar and hang-up button",
+     "promised_view": "pushing in on the call controls",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/f18431e9226c/054-ev-picnic-44.png",
+     "frame_sha256": "c28e8d2fd64a14f939cc54b34554e6e2caf823dcd08f3fee97c4fdfb982de2d3",
+     "captured_at_sec": 34.78,
+     "promised_subject": "Professor Dali Kaafar and the picnic call",
+     "promised_view": "beside him, then into the memory",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/f18431e9226c/060-ev-scale-grid.png",
+     "frame_sha256": "f0babb17688dcf97a4add32d45eef163f439cfe0201d29d7d736728ad31c6516",
+     "captured_at_sec": 38.35,
+     "promised_subject": "the picnic phone becoming many",
+     "promised_view": "pulling back as one phone becomes many",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/f18431e9226c/071-ev-persona-slang.png",
+     "frame_sha256": "73b77f0bca28e0b1327c874ead93761d7303b5b87a7fcf74723c5b1b8f31fac1",
+     "captured_at_sec": 44.67,
+     "promised_subject": "persona cards for three bots",
+     "promised_view": "facing three persona cards",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S10",
+     "frame": "qa/frames/f18431e9226c/083-ev-divert.png",
+     "frame_sha256": "8e4d34ccf4ee3f68d23dbb2edf9aed458f899e5875ef8dbeed177055955a6afe",
+     "captured_at_sec": 48.67,
+     "promised_subject": "scam calls at a network junction",
+     "promised_view": "looking down on the junction",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S11",
+     "frame": "qa/frames/f18431e9226c/103-ev-account-flag.png",
+     "frame_sha256": "220a97df35f57189665013f1a80813f9f2f6ce9dc77854046b869eb713a6e467",
+     "captured_at_sec": 59.15,
+     "promised_subject": "inside one bot conversation",
+     "promised_view": "reading over the bot's shoulder",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S12",
+     "frame": "qa/frames/f18431e9226c/121-ev-blocked.png",
+     "frame_sha256": "599a25a55da2ea0f75d0b2867b68f2d0ec5c896c975fab857a3c9a4e2d6c8122",
+     "captured_at_sec": 68.99,
+     "promised_subject": "the evidence travelling into the bank and out to a customer",
+     "promised_view": "riding the wire down into the bank",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S13",
+     "frame": "qa/frames/f18431e9226c/127-ev-evidence-stamp.png",
+     "frame_sha256": "5a642d1992420d8465f4455f25cdb2b949b1763f4e9296ad2dfb2889b53b8492",
+     "captured_at_sec": 75.23,
+     "promised_subject": "the opening call, reframed",
+     "promised_view": "back on the line, close",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S14",
+     "frame": "qa/frames/f18431e9226c/139-ev-acts.png",
+     "frame_sha256": "ba8517a3499b83288395ab36a23feb819ca3268035f0033470bd459150522d68",
+     "captured_at_sec": 84.11,
+     "promised_subject": "a loop: conversation, learn, act",
+     "promised_view": "facing the loop",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S15",
+     "frame": "qa/frames/f18431e9226c/143-end-card.png",
+     "frame_sha256": "f2a2aecc698bb85e478cd8f233fd15eda5ef6b27d3e8be3591a32d79e34bddb5",
+     "captured_at_sec": 91.41,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field after the story resolves",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    }
+   ]
+  },
+  {
+   "frames_inputs_sha256": "264895e7cedcec7cf6fde357db41056376a25af9fe75cb5ea2cfcea48bd63b52",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/264895e7cedc/002-ev-open.png",
+     "frame_sha256": "236dc3710c37764d95dc2b110ed1f7de8c2dfabf6a3e43e7997db5b373d86f8d",
+     "captured_at_sec": 0.6,
+     "promised_subject": "a live scam call: the scammer's side and the 'victim' card",
+     "promised_view": "listening in on the line, close",
+     "verdict": "delivered",
+     "image_shows": "A reconstructed LIVE CALL card: the red scammer headset on the left, a dotted line to the 'Bev, 72 · Geelong, VIC' card with a voice waveform, timer 2:11:57.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/264895e7cedc/008-ev-hook-ai.png",
+     "frame_sha256": "0f864d3f1d90259c4df72e004ae6c232532eb562144a45b5046296efdb5ac83b",
+     "captured_at_sec": 6.67,
+     "promised_subject": "the 'victim' card",
+     "promised_view": "pushing in on the person being scammed",
+     "verdict": "delivered",
+     "image_shows": "Pushed in on the call: the victim card has flipped to a green 'AI · BOT · ID 48213' card, the timer reads 2:12:00.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/264895e7cedc/011-ev-fleet.png",
+     "frame_sha256": "dff6edb467bf2ed1feea62e587ecca81cb05a2eaedcddaf004f8cf5f765d44f2",
+     "captured_at_sec": 7.71,
+     "promised_subject": "Apate's fleet of bot handsets",
+     "promised_view": "facing one bot handset under Apate's logo",
+     "verdict": "delivered",
+     "image_shows": "The Apate logo above a single bot handset in a green ring, alone on the dark field.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/264895e7cedc/026-ev-cba-name.png",
+     "frame_sha256": "7e50057f0906c867995dffeaa260ebb3651e5def52a4caf75c7573cdbc2ba268",
+     "captured_at_sec": 15.95,
+     "promised_subject": "the whole fleet and the CommBank mark",
+     "promised_view": "rising above the field",
+     "verdict": "delivered",
+     "image_shows": "Pulled back over the field of bot handsets around the Apate logo, '200,000+ bots', 'APATE · SYDNEY', and a centred box 'FIRST CUSTOMER' with the CommBank mark and name beneath.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/264895e7cedc/032-ev-ai-tactics.png",
+     "frame_sha256": "f56a4a9a89f1ee006e9425bd1fe26be6e8f5e7c07ac98b35ce00762efd90b907",
+     "captured_at_sec": 22.19,
+     "promised_subject": "a real person on a phone call",
+     "promised_view": "close on someone taking a call",
+     "verdict": "delivered",
+     "image_shows": "Close photo of a person holding a phone to their face, captioned 'Phone calls: the biggest scam losses · NASC data, 2024 · via CommBank' and a red 'Scammers use AI to refine their tactics' tag.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/264895e7cedc/039-ev-hangup-away.png",
+     "frame_sha256": "08dca57e2642564dc53d3cef5856e7dc099640bd426361784679831093c4451c",
+     "captured_at_sec": 25.79,
+     "promised_subject": "the call bar and hang-up button",
+     "promised_view": "pushing in on the call controls",
+     "verdict": "delivered",
+     "image_shows": "Pushed in on the call controls under the photo: CALL TIME 0:47:27 with an amber progress bar, 'Hang up?' dimmed and 'STILL TALKING'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/264895e7cedc/054-ev-picnic-44.png",
+     "frame_sha256": "c28e8d2fd64a14f939cc54b34554e6e2caf823dcd08f3fee97c4fdfb982de2d3",
+     "captured_at_sec": 34.78,
+     "promised_subject": "Professor Dali Kaafar and the picnic call",
+     "promised_view": "beside him, then into the memory",
+     "verdict": "delivered",
+     "image_shows": "Press photo of Prof. Dali Kaafar (Founder, Apate) beside a 'FAMILY PICNIC' card with timer 44:00 and a phone on a picnic blanket.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/264895e7cedc/060-ev-scale-grid.png",
+     "frame_sha256": "f0babb17688dcf97a4add32d45eef163f439cfe0201d29d7d736728ad31c6516",
+     "captured_at_sec": 38.35,
+     "promised_subject": "the picnic phone becoming many",
+     "promised_view": "pulling back as one phone becomes many",
+     "verdict": "delivered",
+     "image_shows": "Pulled back: the Kaafar photo and picnic card above three rows of bot handsets, one phone becoming many.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/264895e7cedc/071-ev-persona-slang.png",
+     "frame_sha256": "73b77f0bca28e0b1327c874ead93761d7303b5b87a7fcf74723c5b1b8f31fac1",
+     "captured_at_sec": 44.67,
+     "promised_subject": "persona cards for three bots",
+     "promised_view": "facing three persona cards",
+     "verdict": "delivered",
+     "image_shows": "Three persona cards: 'Bev, 72 · Chatty, retired · No worries, love', 'Dave, 45 · Tradie, busy · Hang on, mate', 'Priya, 33 · Nurse, on break · Too easy', each with a masked number.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S10",
+     "frame": "qa/frames/264895e7cedc/083-ev-divert.png",
+     "frame_sha256": "8e4d34ccf4ee3f68d23dbb2edf9aed458f899e5875ef8dbeed177055955a6afe",
+     "captured_at_sec": 48.67,
+     "promised_subject": "scam calls at a network junction",
+     "promised_view": "looking down on the junction",
+     "verdict": "delivered",
+     "image_shows": "Looking down on the junction under the persona cards: red SCAM CALLS pulses switched from CUSTOMERS to APATE BOTS, tagged 'Hundreds of thousands diverted · CommBank, June 2025'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S11",
+     "frame": "qa/frames/264895e7cedc/103-ev-account-flag.png",
+     "frame_sha256": "220a97df35f57189665013f1a80813f9f2f6ce9dc77854046b869eb713a6e467",
+     "captured_at_sec": 59.15,
+     "promised_subject": "inside one bot conversation",
+     "promised_view": "reading over the bot's shoulder",
+     "verdict": "delivered",
+     "image_shows": "Inside the BOT CONVERSATION (RECORDING): the scammer's messages, the bot's 'Oh no. What do I do, love?', a masked link tagged FAKE LINK and an account tagged MONEY LANDS, with an EVIDENCE label below.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S12",
+     "frame": "qa/frames/264895e7cedc/121-ev-blocked.png",
+     "frame_sha256": "599a25a55da2ea0f75d0b2867b68f2d0ec5c896c975fab857a3c9a4e2d6c8122",
+     "captured_at_sec": 68.99,
+     "promised_subject": "the evidence travelling into the bank and out to a customer",
+     "promised_view": "riding the wire down into the bank",
+     "verdict": "delivered",
+     "image_shows": "Down the wire into 'CommBank scam systems · NEAR REAL TIME · NEW PATTERN ADDED', then a customer's phone showing a 'Likely scam' warning and a BLOCKED stamp on the payment.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S13",
+     "frame": "qa/frames/264895e7cedc/127-ev-evidence-stamp.png",
+     "frame_sha256": "5a642d1992420d8465f4455f25cdb2b949b1763f4e9296ad2dfb2889b53b8492",
+     "captured_at_sec": 75.23,
+     "promised_subject": "the opening call, reframed",
+     "promised_view": "back on the line, close",
+     "verdict": "delivered",
+     "image_shows": "Back on the opening call at 2:12:00, the bot card stamped 'EVIDENCE · 1 LINK · 1 ACCOUNT' across the call.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S14",
+     "frame": "qa/frames/264895e7cedc/139-ev-acts.png",
+     "frame_sha256": "ba8517a3499b83288395ab36a23feb819ca3268035f0033470bd459150522d68",
+     "captured_at_sec": 84.11,
+     "promised_subject": "a loop: conversation, learn, act",
+     "promised_view": "facing the loop",
+     "verdict": "delivered",
+     "image_shows": "A loop: CONVERSATION at the top, arcs down to ACT and LEARN joined beneath.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S15",
+     "frame": "qa/frames/264895e7cedc/143-end-card.png",
+     "frame_sha256": "f2a2aecc698bb85e478cd8f233fd15eda5ef6b27d3e8be3591a32d79e34bddb5",
+     "captured_at_sec": 91.41,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field after the story resolves",
+     "verdict": "delivered",
+     "image_shows": "End card: 'hourglass ai', 'Would you keep a scammer talking? Tell us below.' and the source, photo, logo, music and reconstruction credits.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    }
+   ]
+  },
+  {
+   "frames_inputs_sha256": "aa0603e4c028959fb1bab3c233f168e2301b99e4b5c4fe54e7ca142cf466279a",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/aa0603e4c028/002-ev-open.png",
+     "frame_sha256": "236dc3710c37764d95dc2b110ed1f7de8c2dfabf6a3e43e7997db5b373d86f8d",
+     "captured_at_sec": 0.6,
+     "promised_subject": "a live scam call: the scammer's side and the 'victim' card",
+     "promised_view": "listening in on the line, close",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/aa0603e4c028/008-ev-hook-ai.png",
+     "frame_sha256": "0f864d3f1d90259c4df72e004ae6c232532eb562144a45b5046296efdb5ac83b",
+     "captured_at_sec": 6.67,
+     "promised_subject": "the 'victim' card",
+     "promised_view": "pushing in on the person being scammed",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/aa0603e4c028/011-ev-fleet.png",
+     "frame_sha256": "b803204f228aa77a517253c9f4c9d8c47d37c799d3b38fbdfdc8fa76c99db95d",
+     "captured_at_sec": 7.71,
+     "promised_subject": "Apate's fleet of bot handsets",
+     "promised_view": "facing one bot handset under Apate's logo",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/aa0603e4c028/026-ev-cba-name.png",
+     "frame_sha256": "74d1e04bbbcaffa523f9e3f82514fd6fdcd61127e1c04241908f3fce955e2f4c",
+     "captured_at_sec": 15.95,
+     "promised_subject": "the whole fleet and the CommBank mark",
+     "promised_view": "rising above the field",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/aa0603e4c028/032-ev-ai-tactics.png",
+     "frame_sha256": "f56a4a9a89f1ee006e9425bd1fe26be6e8f5e7c07ac98b35ce00762efd90b907",
+     "captured_at_sec": 22.19,
+     "promised_subject": "a real person on a phone call",
+     "promised_view": "close on someone taking a call",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/aa0603e4c028/039-ev-hangup-away.png",
+     "frame_sha256": "08dca57e2642564dc53d3cef5856e7dc099640bd426361784679831093c4451c",
+     "captured_at_sec": 25.79,
+     "promised_subject": "the call bar and hang-up button",
+     "promised_view": "pushing in on the call controls",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/aa0603e4c028/054-ev-picnic-44.png",
+     "frame_sha256": "c28e8d2fd64a14f939cc54b34554e6e2caf823dcd08f3fee97c4fdfb982de2d3",
+     "captured_at_sec": 34.78,
+     "promised_subject": "Professor Dali Kaafar and the picnic call",
+     "promised_view": "beside him, then into the memory",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/aa0603e4c028/060-ev-scale-grid.png",
+     "frame_sha256": "f0babb17688dcf97a4add32d45eef163f439cfe0201d29d7d736728ad31c6516",
+     "captured_at_sec": 38.35,
+     "promised_subject": "the picnic phone becoming many",
+     "promised_view": "pulling back as one phone becomes many",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/aa0603e4c028/071-ev-persona-slang.png",
+     "frame_sha256": "73b77f0bca28e0b1327c874ead93761d7303b5b87a7fcf74723c5b1b8f31fac1",
+     "captured_at_sec": 44.67,
+     "promised_subject": "persona cards for three bots",
+     "promised_view": "facing three persona cards",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S10",
+     "frame": "qa/frames/aa0603e4c028/083-ev-divert.png",
+     "frame_sha256": "8e4d34ccf4ee3f68d23dbb2edf9aed458f899e5875ef8dbeed177055955a6afe",
+     "captured_at_sec": 48.67,
+     "promised_subject": "scam calls at a network junction",
+     "promised_view": "looking down on the junction",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S11",
+     "frame": "qa/frames/aa0603e4c028/103-ev-account-flag.png",
+     "frame_sha256": "220a97df35f57189665013f1a80813f9f2f6ce9dc77854046b869eb713a6e467",
+     "captured_at_sec": 59.15,
+     "promised_subject": "inside one bot conversation",
+     "promised_view": "reading over the bot's shoulder",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S12",
+     "frame": "qa/frames/aa0603e4c028/121-ev-blocked.png",
+     "frame_sha256": "599a25a55da2ea0f75d0b2867b68f2d0ec5c896c975fab857a3c9a4e2d6c8122",
+     "captured_at_sec": 68.99,
+     "promised_subject": "the evidence travelling into the bank and out to a customer",
+     "promised_view": "riding the wire down into the bank",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S13",
+     "frame": "qa/frames/aa0603e4c028/127-ev-evidence-stamp.png",
+     "frame_sha256": "5a642d1992420d8465f4455f25cdb2b949b1763f4e9296ad2dfb2889b53b8492",
+     "captured_at_sec": 75.23,
+     "promised_subject": "the opening call, reframed",
+     "promised_view": "back on the line, close",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S14",
+     "frame": "qa/frames/aa0603e4c028/139-ev-acts.png",
+     "frame_sha256": "ba8517a3499b83288395ab36a23feb819ca3268035f0033470bd459150522d68",
+     "captured_at_sec": 84.11,
+     "promised_subject": "a loop: conversation, learn, act",
+     "promised_view": "facing the loop",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S15",
+     "frame": "qa/frames/aa0603e4c028/143-end-card.png",
+     "frame_sha256": "f2a2aecc698bb85e478cd8f233fd15eda5ef6b27d3e8be3591a32d79e34bddb5",
+     "captured_at_sec": 91.41,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field after the story resolves",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    }
+   ]
+  }
+ ]
+}

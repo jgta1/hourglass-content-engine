@@ -1,0 +1,15 @@
+A scammer spent two hours and twelve minutes on this call. The person they were trying to scam was an AI.
+
+It's one of more than two hundred thousand bots run by Apate, a Sydney company. And its first customer was Australia's biggest bank, CommBank.
+
+Phone calls are where scams cost Australians the most, and scammers are increasingly using AI to refine their tactics. So why would a bank want scammers on the phone for longer?
+
+The idea began at a family picnic. Professor Dali Kaafar got a scam call, kept the scammer talking for forty-four minutes, then asked: what if AI could do that, at scale?
+
+So each bot plays a different Australian, with its own number, personality and local slang. CommBank says hundreds of thousands of scam calls have been diverted to them.
+
+But for the bank, wasting their time isn't the prize. While the scammer talks, the bot records how the scam works: the fake links, and the bank accounts the money is meant to land in. CommBank feeds that into its scam systems in near real time. So as tactics change, the bank can warn customers and block those scams before they reach them.
+
+The scammer thinks they're running a con. They're actually handing the bank the evidence it needs to stop them.
+
+That's the shift worth noticing: AI that doesn't just answer, but learns from every conversation, and acts on it. What could your conversations teach you? Talk to Hourglass.

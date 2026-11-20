@@ -1,0 +1,325 @@
+{
+  "schema_version": 2,
+  "purpose": "Describe the central explanation and the spatial shot plan before animating. Agent working fields reviewed inside the story-direction review; not a new human form or proof of comprehension.",
+  "camera": {
+    "world": "#world",
+    "frame": [
+      540,
+      640
+    ]
+  },
+  "beats": [
+    {
+      "id": "four-steps",
+      "role": "central_proof",
+      "kind": "state_change",
+      "source_claims": [
+        "C02",
+        "C03",
+        "C07",
+        "C09",
+        "C10",
+        "C11"
+      ],
+      "viewer_understanding": "Hourglass's order of work (one careful job, shared foundations, shared skills, teaching) turned an office of AI search-box users into people building their own tools.",
+      "original_meaning": "Five lit desks and a search box: AI used as a glorified Google.",
+      "changed_meaning": "Four numbered steps light up in order: inbox, brain, skills, training.",
+      "consequence": "Desks across the office light up and gain tools the team built themselves.",
+      "factual_limit": "Illustrated office; adoption and outcomes as published by Hourglass; estimates attributed.",
+      "states": [
+        {
+          "role": "evidence",
+          "visible_state": "36 desks with only five lit",
+          "event_id": "ev-five-lit",
+          "visible_label": "5 of 36 using AI"
+        },
+        {
+          "role": "interpretation",
+          "visible_state": "the four steps land one after another",
+          "event_id": "ev-step4",
+          "visible_label": "1 · 2 · 3 · 4"
+        },
+        {
+          "role": "consequence",
+          "visible_state": "a finance site, a self-building deal and faster presentations",
+          "event_id": "ev-team",
+          "visible_label": "The team builds"
+        }
+      ]
+    },
+    {
+      "id": "inbox-first",
+      "role": "context",
+      "kind": "state_change",
+      "source_claims": [
+        "C07",
+        "C08"
+      ],
+      "viewer_understanding": "Step 1 earned trust: labels only until right, then drafts, never sending.",
+      "original_meaning": "Emails arriving into an assistant's inbox.",
+      "changed_meaning": "Labels land wrongly, then correctly; drafts appear with 'a person sends'.",
+      "consequence": "3,686 emails in one week.",
+      "factual_limit": "Illustrative emails; figure from the results page.",
+      "states": [
+        {
+          "role": "before",
+          "visible_state": "labels misfiled",
+          "event_id": "ev-step1"
+        },
+        {
+          "role": "after",
+          "visible_state": "labels right, drafts waiting, a lock: never sends or deletes",
+          "event_id": "ev-lock"
+        }
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "S1",
+      "subject": "a property pipeline running off the frame",
+      "viewer_relationship": "alongside the pipeline",
+      "action": "property tiles slide past; $1bn stamps",
+      "visible_state": "a billion-dollar pipeline",
+      "visible_label": "$1bn pipeline",
+      "camera": {
+        "type": "cut",
+        "focus": [
+          1100,
+          540
+        ],
+        "scale": 1.3,
+        "reason": "open on the scale of the business",
+        "at_sec": 0
+      },
+      "handoff": "move to Cadence's office: a two-storey office-warehouse with a sawtooth roof, then a side-on cut-away of the 36 people working inside"
+    },
+    {
+      "id": "S2",
+      "subject": "Cadence's office: a two-storey office-warehouse with a sawtooth roof, then a side-on cut-away of the 36 people working inside",
+      "viewer_relationship": "coming down from the street to the brick front, which lifts away into a side-on cut-away with depth (back benches by the windows, desk pods, a standing desk, a meeting table)",
+      "action": "the building rises; its brick front lifts away; five screens light and those faces catch the glow, then most of the office; lit people type; tool badges pop; four steps appear above the roof",
+      "visible_state": "5 of 36 people using AI → most of the office, building tools",
+      "visible_label": "36 people · 5 using AI",
+      "camera": {
+        "type": "move",
+        "focus": [
+          1055,
+          960
+        ],
+        "scale": 0.9,
+        "reason": "the owner asked for a modern office seen side-on, not rows of identical stalls",
+        "event_id": "ev-office",
+        "duration_sec": 1.6
+      },
+      "handoff": "cut to one Cadence worker (the same person icon as the office, close up) at a normal desk and monitor"
+    },
+    {
+      "id": "S3",
+      "subject": "one Cadence worker (the same person icon as the office, close up) at a normal desk and monitor",
+      "viewer_relationship": "side-on beside the worker at their desk; the monitor faces us",
+      "action": "the worker types; reporting books, a compliance pile and presentations land on and under the desk",
+      "visible_state": "buried in work",
+      "visible_label": "REPORTING · COMPLIANCE · PRESENTATIONS",
+      "camera": {
+        "type": "cut",
+        "focus": [
+          3290,
+          820
+        ],
+        "scale": 1.0,
+        "reason": "the obstacle, shown on a person the viewer just met in the office",
+        "event_id": "ev-before"
+      },
+      "handoff": "move to the worker's screen: a search-style question, a list of links, then tab after tab"
+    },
+    {
+      "id": "S3b",
+      "subject": "the worker's screen: a search-style question, a list of links, then tab after tab",
+      "viewer_relationship": "pushed in close on the monitor",
+      "action": "they type 'drawdown notice template'; the AI answers with links; six tabs and four windows pop open over it",
+      "visible_state": "AI used like a search engine",
+      "visible_label": "drawdown notice template → Here are some links:",
+      "camera": {
+        "type": "move",
+        "focus": [
+          3380,
+          862
+        ],
+        "scale": 3.0,
+        "reason": "show on screen how they used AI: as a search box",
+        "event_id": "ev-push",
+        "duration_sec": 1.1
+      },
+      "handoff": "move to the worker buried: books stacked over the screen"
+    },
+    {
+      "id": "S3c",
+      "subject": "the worker buried: books stacked over the screen",
+      "viewer_relationship": "pulled back out to the desk, beside the worker",
+      "action": "more books land in front of the monitor until it is covered; the worker slumps; the team's words, then the operations manager's",
+      "visible_state": "a glorified Google search engine; we're not software engineers",
+      "visible_label": "“a glorified Google search engine” / “We're not software engineers.”",
+      "camera": {
+        "type": "move",
+        "focus": [
+          3290,
+          820
+        ],
+        "scale": 1.0,
+        "reason": "the cost of using AI as a search box, in their own words",
+        "event_id": "ev-pullback",
+        "duration_sec": 0.7
+      },
+      "handoff": "cut to step 1: the assistants' inbox"
+    },
+    {
+      "id": "S4",
+      "subject": "step 1: the assistants' inbox",
+      "viewer_relationship": "looking over the assistant's inbox",
+      "action": "emails slide into the inbox; labels land wrong, then flip right; the inbox gives way to one reply being drafted, tagged DRAFTED BY AI; a person's pointer clicks Send; badge: a person sends, nothing deleted; then 3,686 emails sorted in one week",
+      "visible_state": "one job done carefully",
+      "visible_label": "1 · One job first",
+      "camera": {
+        "type": "cut",
+        "focus": [
+          1085,
+          2720
+        ],
+        "scale": 1.0,
+        "reason": "the first step earns trust",
+        "event_id": "ev-step1"
+      },
+      "handoff": "cut to step 2: the company brain"
+    },
+    {
+      "id": "S5",
+      "subject": "step 2: the company brain",
+      "viewer_relationship": "facing the brain as it connects",
+      "action": "lines draw to SharePoint and email; a backup copy goes to Cadence's GitHub",
+      "visible_state": "a brain Cadence keeps",
+      "visible_label": "2 · A company brain",
+      "camera": {
+        "type": "cut",
+        "focus": [
+          3300,
+          2720
+        ],
+        "scale": 1.0,
+        "reason": "foundations",
+        "event_id": "ev-step2"
+      },
+      "handoff": "cut to step 3: shared skills at work"
+    },
+    {
+      "id": "S6",
+      "subject": "step 3: shared skills at work",
+      "viewer_relationship": "facing two skills as they run",
+      "action": "a sign-off sheet fills and ticks; a drawdown notice drafts itself",
+      "visible_state": "skills anyone can use",
+      "visible_label": "3 · Shared skills",
+      "camera": {
+        "type": "cut",
+        "focus": [
+          1090,
+          4620
+        ],
+        "scale": 1.0,
+        "reason": "skills shown doing real jobs",
+        "event_id": "ev-step3"
+      },
+      "handoff": "cut to step 4: the fortnightly sessions"
+    },
+    {
+      "id": "S7",
+      "subject": "step 4: the fortnightly sessions",
+      "viewer_relationship": "facing the team calendar",
+      "action": "fortnightly sessions mark across the calendar; team avatars pick up tools",
+      "visible_state": "a team taught to build",
+      "visible_label": "4 · Teach the team to build",
+      "camera": {
+        "type": "cut",
+        "focus": [
+          3250,
+          4620
+        ],
+        "scale": 1.0,
+        "reason": "teaching is the step that changes who builds",
+        "event_id": "ev-step4"
+      },
+      "handoff": "cut to what the team built"
+    },
+    {
+      "id": "S8",
+      "subject": "what the team built",
+      "viewer_relationship": "facing the team's own tools",
+      "action": "a finance site assembles; an email is dragged in and a deal with folders appears; a presentation's time halves (quoted)",
+      "visible_state": "the team builds for itself",
+      "visible_label": "Built by the team",
+      "camera": {
+        "type": "cut",
+        "focus": [
+          1085,
+          6520
+        ],
+        "scale": 1.0,
+        "reason": "the payoff of step 4",
+        "event_id": "ev-team"
+      },
+      "handoff": "cut to the operations manager's quote"
+    },
+    {
+      "id": "S9",
+      "subject": "the operations manager's quote",
+      "viewer_relationship": "facing the quote",
+      "action": "the quote writes on",
+      "visible_state": "you need to have someone in your corner",
+      "camera": {
+        "type": "cut",
+        "focus": [
+          3300,
+          6520
+        ],
+        "scale": 1.0,
+        "reason": "the client's own words carry the meaning",
+        "event_id": "ev-quote"
+      },
+      "handoff": "cut to a search box"
+    },
+    {
+      "id": "S10",
+      "subject": "a search box",
+      "viewer_relationship": "facing a search box as it becomes the Hourglass offer",
+      "action": "a plain AI search box turns green and becomes Talk to Hourglass",
+      "visible_state": "still using AI as a search box?",
+      "camera": {
+        "type": "cut",
+        "focus": [
+          5470,
+          2700
+        ],
+        "scale": 1.0,
+        "reason": "the ask calls back to the before-state",
+        "event_id": "ev-callback"
+      },
+      "handoff": "cut to the Hourglass end card"
+    },
+    {
+      "id": "S11",
+      "subject": "the Hourglass end card",
+      "viewer_relationship": "clean field",
+      "action": "wordmark, call offer and credits settle",
+      "visible_state": "30-minute call offer",
+      "camera": {
+        "type": "cut",
+        "focus": [
+          5470,
+          800
+        ],
+        "scale": 1.0,
+        "reason": "brand field clear of the guards",
+        "event_id": "ev-endcard"
+      }
+    }
+  ]
+}

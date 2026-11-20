@@ -1,0 +1,58 @@
+{
+  "schema_version": 3,
+  "project_id": null,
+  "candidate": "draft-01",
+  "music_decision": {
+    "status": "unselected",
+    "criteria": {
+      "story_emotion": null,
+      "energy_arc": null,
+      "genre_and_texture": null,
+      "reference_tracks": [],
+      "recognisability": "low | medium | high (high means consider a platform sound at posting)",
+      "must_avoid": []
+    },
+    "route": "catalogue | newly_registered (npm run music:register) | platform_at_posting (plus a licensed fallback for the master)",
+    "candidates_considered": [],
+    "story_emotion": null,
+    "musical_character": null,
+    "track_id": null,
+    "fit_reason": null,
+    "recent_projects_checked": [],
+    "reuse_reason_if_applicable": null,
+    "approval_scope": "pending; a reference sample does not approve the whole mix",
+    "history_note": null,
+    "track_offset_sec": 0,
+    "platform_sound": {
+      "wanted": false,
+      "reference": null,
+      "search_terms": [],
+      "placement": null,
+      "base_render": "renders/musicless.mp4",
+      "clearance": "Only from the platform's commercial/licensed library for the Hourglass business account; selected and posted by a person.",
+      "fallback_master_track_id": null
+    }
+  },
+  "sound_design": {
+    "principle": "Match visible material/action with selected micro-details; no cue quota or universal sound set",
+    "families_chosen": [],
+    "silent_actions": [],
+    "no_sfx_reason": null
+  },
+  "stems": [],
+  "sfx": [],
+  "cue_fields": {
+    "id": "unique audio tag ID",
+    "visible_action_id": "matching sync-map.json events[].id",
+    "material": "specific visible material or interface action",
+    "sync_point": "named contact, movement onset or landing; not a generic emphasis",
+    "start": "actual composition seconds; fill after narration timing",
+    "duration": "audible span in seconds",
+    "file": "frozen project-relative audio path",
+    "reason": "what this detail clarifies",
+    "recipe": "optional procedural recipe; run npm run sfx -- PROJECT",
+    "seed": "integer for deterministic procedural variants",
+    "peak_dbfs": "source peak; place and listen in the full mix"
+  },
+  "mix_status": "not_built_or_listened"
+}

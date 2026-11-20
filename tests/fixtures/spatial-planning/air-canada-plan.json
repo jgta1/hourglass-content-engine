@@ -1,0 +1,138 @@
+{
+  "status": "PLANNING TEST ONLY: written to test the contract-4 shot-plan method on a different outline. Not built, not rendered, not reviewed, not an accepted film. Facts come from the frozen example's own script/claims; no new research.",
+  "source_outline": "examples/air-canada/SCRIPT.md (frozen; unchanged)",
+  "camera": {
+    "world": "#world",
+    "frame": [
+      540,
+      640
+    ]
+  },
+  "beats": [
+    {
+      "id": "promise-to-liability",
+      "role": "central_proof",
+      "kind": "reclassification",
+      "same_object_id": "the_chatbot_reply",
+      "source_claims": [
+        "see examples/air-canada/claims.json"
+      ],
+      "viewer_understanding": "The same chatbot reply that promised a later refund is first disowned by the airline as a separate entity, then put back on the airline's own website by the tribunal.",
+      "original_meaning": "A reply on Air Canada's website: claim the bereavement fare within 90 days.",
+      "changed_meaning": "Air Canada argues the chatbot is responsible for itself.",
+      "consequence": "The tribunal treats the reply as Air Canada's own; Air Canada pays C$812.02.",
+      "factual_limit": "One small-claims decision in one province; not a general legal rule.",
+      "states": [
+        {
+          "role": "evidence",
+          "visible_state": "the reply bubble on the website, its 90-day line under the traveller's thumb",
+          "event_id": "ev-reply"
+        },
+        {
+          "role": "interpretation",
+          "visible_state": "the same bubble is pulled out of the website frame and stands alone",
+          "event_id": "ev-separate"
+        },
+        {
+          "role": "consequence",
+          "visible_state": "the tribunal pushes the same bubble back into the website frame; the award slides across",
+          "visible_label": "C$812.02",
+          "event_id": "ev-award"
+        }
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "S1",
+      "subject": "the chatbot reply on a phone in a traveller's hands (hands only, no face)",
+      "viewer_relationship": "over the shoulder, reading the reply as it arrives",
+      "action": "the reply types in; the thumb stops on \"within 90 days\"",
+      "visible_state": "the 90-day promise is under the thumb",
+      "handoff": "the thumb tapping Buy",
+      "camera": {
+        "type": "cut",
+        "at_sec": 0,
+        "focus": [
+          600,
+          700
+        ],
+        "scale": 1.6,
+        "reason": "establish the promise exactly where it was read"
+      }
+    },
+    {
+      "id": "S2",
+      "subject": "two full-fare tickets",
+      "viewer_relationship": "following the tickets as they print and slide into a jacket pocket",
+      "action": "tickets are bought at full price",
+      "visible_state": "two tickets, full fare",
+      "handoff": "an envelope (refund claim) leaving the pocket",
+      "camera": {
+        "type": "cut",
+        "at_sec": 5,
+        "focus": [
+          2000,
+          700
+        ],
+        "scale": 1.0,
+        "reason": "match cut on the tap: follow what the promise caused"
+      }
+    },
+    {
+      "id": "S3",
+      "subject": "the refund claim arriving at Air Canada",
+      "viewer_relationship": "at the airline's desk as the claim lands next to its own policy page",
+      "action": "the claim is stamped refused beside a policy line: not after travel",
+      "visible_state": "refused claim beside the policy page",
+      "handoff": "a hand reaching for the website frame",
+      "camera": {
+        "type": "move",
+        "at_sec": 10,
+        "duration_sec": 1.0,
+        "focus": [
+          3300,
+          800
+        ],
+        "scale": 1.0,
+        "reason": "follow the claim to the decision-maker"
+      }
+    },
+    {
+      "id": "S4",
+      "subject": "the same chatbot reply",
+      "viewer_relationship": "inside the website frame as the reply is pulled out of it",
+      "action": "the reply is lifted out of the website and set apart: \"separate legal entity\"",
+      "visible_state": "the bubble standing alone outside the frame",
+      "handoff": "the tribunal's hand on the bubble",
+      "camera": {
+        "type": "cut",
+        "at_sec": 16,
+        "focus": [
+          1200,
+          2600
+        ],
+        "scale": 1.3,
+        "reason": "meet the object the dispute is about"
+      }
+    },
+    {
+      "id": "S5",
+      "subject": "the same reply going back into the website",
+      "viewer_relationship": "pulled back to see the whole website, chatbot and policy page together",
+      "action": "the tribunal pushes the bubble back inside the frame; C$812.02 slides to the traveller",
+      "visible_state": "one website: chatbot part of it; award paid",
+      "camera": {
+        "type": "move",
+        "at_sec": 22,
+        "duration_sec": 1.2,
+        "focus": [
+          1200,
+          2700
+        ],
+        "scale": 0.8,
+        "reason": "reveal that the chatbot was always part of the website"
+      }
+    }
+  ]
+}

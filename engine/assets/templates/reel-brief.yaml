@@ -1,0 +1,112 @@
+contract_version: 4
+project_id: null
+topic: null
+audience: "Curious operators and business leaders at 20–100-person Australian companies; wider technology viewers are welcome"
+desired_response: save
+content_job: reach
+viewer_value: null
+cta_required: false
+cta_naturalness_notes: null
+engagement_trigger: null
+commentable_proposition: null
+credible_counterposition: null
+caption_mode: editorial_expansion
+caption_require_new_information: true
+caption_first_line_must_differ_from_hook: true
+caption_pinned_comment_default: null
+caption_outputs:
+  - CAPTIONS.md
+  - captions.json
+media_sourcing:
+  primary_source_search_required: true
+  generated_fallback_allowed: true
+  media_source_ledger: media-ledger.json
+  visual_credits_required: true
+cover:
+  output: COVER-SPEC.md
+  visual_asset_ids: []
+  source_credit_ids: []
+  brand_lock: hourglass_official_wordmark
+engagement_risk_limit: "Do not manufacture outrage or overstate a disputed factual claim."
+platforms:
+  - instagram
+  - tiktok
+  - linkedin
+target_duration_sec: 58
+directing:
+  poster_frame: null
+  first_complete_idea_by_sec: 2
+  hardest_comprehension_shot: null
+  continuity_object: null
+  motion_route: hybrid
+  peak_moment: null
+  planned_stop: null
+  energy_curve: []
+  sync_points: []
+  normal_speed_director_notes: []
+tone:
+  - investigative
+  - intelligent
+  - conversational
+  - restrained
+story_family: null
+story_hypothesis: null
+story_clarity:
+  governing_question: null
+  plain_language_retelling: null
+  actors_and_stable_names: []
+  essential_context_before_action: []
+  terms_to_explain_before_use: []
+  likely_confusion_points: []
+  first_listen_review: pending
+  ending:
+    documented_outcome: null
+    higher_level_meaning: null
+    evidence_bridge: null
+    viewer_relevance: null
+    source_and_scope_limit: null
+    opening_payoff: null
+ending_cta:
+  # Story-specific: grows out of this film's hook, stake or question; never copied between films.
+  kind: null            # comment_prompt | contact | resource | follow | none
+  spoken_line: null
+  on_screen_line: null
+  connects_to: null     # which hook, stake or question in this film the ask answers
+  none_reason: null     # required only when kind is none
+must_include: []
+must_avoid: []
+platform_strategy:
+  instagram:
+    primary_action: null
+    cta_mode: no_cta_unless_earned
+  tiktok:
+    primary_action: null
+    cta_mode: no_cta_unless_earned
+  linkedin:
+    primary_action: null
+    cta_mode: no_cta_unless_earned
+  x:
+    enabled: false
+    primary_action: null
+    cta_mode: no_cta_unless_earned
+value_asset:
+  enabled: false
+  name: null
+  resource_family: topic_case_file
+  promise: null
+  format: null
+  delivery_platform: null
+  keyword: null
+  destination: null
+music:
+  mode: story_selected
+  recognition_priority: medium
+  reference_attributes: []
+  licensed_asset_id: null
+voice:
+  route: house_preset
+  consent_or_licence_id: null
+review_groups:
+  idea: [idea, viewer_value]
+  story_direction: [script, platform_plan, storyboard, narrator_preset, character_and_spend_plan, music_direction]
+  finished_preview: [picture, narration_performance, mix, ending, cover, captions, render_authorisation]

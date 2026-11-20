@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "project_id": "commbank-scam-bots-r2",
+  "checked_at": "2026-11-11",
+  "status": "story_direction_approved",
+  "claims": [
+    {
+      "id": "C01",
+      "script_line": 1,
+      "wording": "Apate's voice bots often keep scammers on the line for more than two hours; the record at the time of the interview was two hours and 12 minutes.",
+      "source": "S01",
+      "source_url": "https://www.forbes.com.au/covers/magazine/how-a-sydney-professor-built-an-ai-army-to-scam-the-scammers/",
+      "exact_source_text": "It's not unusual for Apate.ai voice bots to keep scammers on the line for more than two hours, with the record at two hours and 12 minutes",
+      "verification": "attributed",
+      "confidence": "attributed_to_source",
+      "event_status": "not_applicable",
+      "script_condition": "The opening call is a labelled reconstruction of a record-length call."
+    },
+    {
+      "id": "C02",
+      "script_line": 2,
+      "wording": "Apate runs more than 200,000 bots.",
+      "source": "S01",
+      "source_url": "https://www.forbes.com.au/covers/magazine/how-a-sydney-professor-built-an-ai-army-to-scam-the-scammers/",
+      "exact_source_text": "as we evolved to more than 200,000 bots, now they just have ID numbers",
+      "verification": "attributed",
+      "confidence": "attributed_to_source",
+      "event_status": "not_applicable"
+    },
+    {
+      "id": "C03",
+      "script_line": 2,
+      "wording": "Apate is a Sydney company founded by Macquarie University professor Dali Kaafar.",
+      "source": "S01",
+      "source_url": "https://www.forbes.com.au/covers/magazine/how-a-sydney-professor-built-an-ai-army-to-scam-the-scammers/",
+      "exact_source_text": "How a Sydney professor built an AI army to scam the scammers",
+      "verification": "attributed",
+      "confidence": "attributed_to_source",
+      "event_status": "not_applicable"
+    },
+    {
+      "id": "C04",
+      "script_line": 2,
+      "wording": "Commonwealth Bank is Australia's biggest bank.",
+      "source": "S03",
+      "source_url": "https://www.indailyqld.com.au/news/business/2026/02/11/australias-biggest-bank-posts-5-billion-half-year-profit",
+      "exact_source_text": "Australia's biggest bank posts $5 billion half-year profit",
+      "verification": "supported",
+      "confidence": "confirmed",
+      "event_status": "not_applicable"
+    },
+    {
+      "id": "C05",
+      "script_line": 2,
+      "wording": "Commonwealth Bank was Apate's first customer.",
+      "source": "S01",
+      "source_url": "https://www.forbes.com.au/covers/magazine/how-a-sydney-professor-built-an-ai-army-to-scam-the-scammers/",
+      "exact_source_text": "Commonwealth Bank was the company's first customer",
+      "verification": "attributed",
+      "confidence": "attributed_to_source",
+      "event_status": "not_applicable"
+    },
+    {
+      "id": "C06",
+      "script_line": 3,
+      "wording": "In 2024, phone scams accounted for the highest overall financial losses, according to National Anti-Scam Centre data cited by CommBank.",
+      "source": "S02",
+      "source_url": "https://www.commbank.com.au/articles/newsroom/2025/06/apate-ai.html",
+      "exact_source_text": "In 2024, phone scams accounted for the highest overall financial losses",
+      "verification": "attributed",
+      "confidence": "attributed_to_source",
+      "event_status": "not_applicable"
+    },
+    {
+      "id": "C07",
+      "script_line": 3,
+      "wording": "Scammers are increasingly using AI to refine their tactics.",
+      "source": "S02",
+      "source_url": "https://www.commbank.com.au/articles/newsroom/2025/06/apate-ai.html",
+      "exact_source_text": "As cybercriminals increasingly leverage AI to refine their tactics",
+      "verification": "attributed",
+      "confidence": "attributed_to_source",
+      "event_status": "not_applicable"
+    },
+    {
+      "id": "C08",
+      "script_line": 4,
+      "wording": "Kaafar took a scam call at a family picnic and kept the scammer talking for 44 minutes, then set out to build a fleet of AI agents to do it.",
+      "source": "S01",
+      "source_url": "https://www.forbes.com.au/covers/magazine/how-a-sydney-professor-built-an-ai-army-to-scam-the-scammers/",
+      "exact_source_text": "those are 44 minutes of your own life that you will never get back",
+      "verification": "attributed",
+      "confidence": "attributed_to_source",
+      "event_status": "not_applicable"
+    },
+    {
+      "id": "C09",
+      "script_line": 5,
+      "wording": "Apate's bots have their own phone numbers, personalities and pet peeves, and some use Australian slang.",
+      "source": "S01",
+      "source_url": "https://www.forbes.com.au/covers/magazine/how-a-sydney-professor-built-an-ai-army-to-scam-the-scammers/",
+      "exact_source_text": "they have personalities, PayIDs and pet peeves",
+      "verification": "attributed",
+      "confidence": "attributed_to_source",
+      "event_status": "not_applicable"
+    },
+    {
+      "id": "C10",
+      "script_line": 5,
+      "wording": "CommBank says hundreds of thousands of scam calls have been diverted to the bots.",
+      "source": "S02",
+      "source_url": "https://www.commbank.com.au/articles/newsroom/2025/06/apate-ai.html",
+      "exact_source_text": "This has seen hundreds of thousands of scam calls diverted to bots",
+      "verification": "attributed",
+      "confidence": "attributed_to_source",
+      "event_status": "not_applicable",
+      "script_condition": "Say 'says'; June 2025 figure."
+    },
+    {
+      "id": "C11",
+      "script_line": 6,
+      "wording": "Bot conversations yield scammer tactics, phishing links and mule bank accounts.",
+      "source": "S01",
+      "source_url": "https://www.forbes.com.au/covers/magazine/how-a-sydney-professor-built-an-ai-army-to-scam-the-scammers/",
+      "exact_source_text": "gathering details of scammer impersonation tactics, phishing URLs, mule bank accounts and crypto wallets",
+      "verification": "attributed",
+      "confidence": "attributed_to_source",
+      "event_status": "not_applicable"
+    },
+    {
+      "id": "C12",
+      "script_line": 6,
+      "wording": "CommBank feeds the intelligence into its scam systems in near real time to generate alerts and blocks for customers.",
+      "source": "S02",
+      "source_url": "https://www.commbank.com.au/articles/newsroom/2025/06/apate-ai.html",
+      "exact_source_text": "intelligence gathered helping to generate near real-time alerts and blocks to protect CommBank customers",
+      "verification": "attributed",
+      "confidence": "attributed_to_source",
+      "event_status": "not_applicable"
+    },
+    {
+      "id": "C13",
+      "script_line": 7,
+      "wording": "The scammer's own conversation becomes the evidence the bank uses (Hourglass's reading of C11–C12).",
+      "source": "editorial",
+      "source_url": "editorial",
+      "exact_source_text": "Hourglass interpretation",
+      "verification": "interpretation",
+      "confidence": "editorial",
+      "event_status": "not_applicable"
+    },
+    {
+      "id": "C14",
+      "script_line": 8,
+      "wording": "Useful AI learns from every conversation and acts on it (Hourglass's view).",
+      "source": "editorial",
+      "source_url": "editorial",
+      "exact_source_text": "Hourglass interpretation",
+      "verification": "interpretation",
+      "confidence": "editorial",
+      "event_status": "not_applicable"
+    }
+  ]
+}

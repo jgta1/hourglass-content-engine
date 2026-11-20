@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "project_id": "commbank-scam-bots-r2",
+  "candidate": "draft-01",
+  "checks": {
+    "facts": {
+      "status": "pending"
+    },
+    "story_comprehension": {
+      "status": "pending"
+    },
+    "storyboard": {
+      "status": "pending"
+    },
+    "picture": {
+      "status": "pending"
+    },
+    "narration": {
+      "status": "pending"
+    },
+    "mix": {
+      "status": "pending"
+    },
+    "technical": {
+      "status": "pending"
+    },
+    "delivery": {
+      "status": "pending"
+    },
+    "portable_setup": {
+      "status": "pending"
+    },
+    "provider_route": {
+      "status": "pending"
+    },
+    "fresh_context": {
+      "status": "pending"
+    }
+  },
+  "feedback": [],
+  "rule_trials": []
+}

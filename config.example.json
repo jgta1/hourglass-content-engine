@@ -1,0 +1,44 @@
+{
+  "brand": {
+    "name": "Hourglass AI",
+    "website": "https://thehourglass.ai/",
+    "canvas": [
+      1080,
+      1920
+    ],
+    "palette": {
+      "ink": "#0A1412",
+      "paper": "#F7F6F2",
+      "signal": "#10A37F"
+    },
+    "guards": {
+      "top": 150,
+      "right": 150,
+      "bottom": 500
+    }
+  },
+  "voice": {
+    "preset": "runtime/house-voice.json",
+    "delivery": "Natural contemporary Australian investigative delivery; exact approved narrator"
+  },
+  "production": {
+    "renderer": "hyperframes@0.8.137",
+    "review_groups": [
+      "idea",
+      "story_direction",
+      "finished_preview"
+    ],
+    "default_music": "story_selected",
+    "max_narration_characters_per_call": 1200,
+    "automatic_paid_retries": false,
+    "sound_selection": "story_specific_music_and_material_specific_sfx",
+    "universal_music_track": null,
+    "sound_quality_reference": "runtime/music-candidates.json#quality_reference"
+  },
+  "status": {
+    "release": "test_candidate",
+    "fresh_unseen_story_test": "pending",
+    "narration_acceptance": "pending",
+    "automatic_publishing": false
+  }
+}

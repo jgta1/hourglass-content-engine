@@ -1,0 +1,1152 @@
+{
+ "source": "provider_character_alignment",
+ "offset_sec": 0.15,
+ "note": "Take B provider alignment (original take, plus the ending pickup's own provider alignment from 81.34 s) shifted by the narration placement offset; cue on word starts.",
+ "words": [
+  {
+   "word": "A",
+   "start": 0.15,
+   "end": 0.23
+  },
+  {
+   "word": "billion-dollar",
+   "start": 0.39,
+   "end": 0.95
+  },
+  {
+   "word": "property",
+   "start": 1.03,
+   "end": 1.43
+  },
+  {
+   "word": "pipeline,",
+   "start": 1.51,
+   "end": 2.23
+  },
+  {
+   "word": "run",
+   "start": 2.35,
+   "end": 2.47
+  },
+  {
+   "word": "by",
+   "start": 2.55,
+   "end": 2.71
+  },
+  {
+   "word": "thirty-six",
+   "start": 2.87,
+   "end": 3.43
+  },
+  {
+   "word": "people.",
+   "start": 3.51,
+   "end": 4.47
+  },
+  {
+   "word": "At",
+   "start": 4.51,
+   "end": 4.55
+  },
+  {
+   "word": "kickoff,",
+   "start": 4.63,
+   "end": 5.35
+  },
+  {
+   "word": "five",
+   "start": 5.47,
+   "end": 5.59
+  },
+  {
+   "word": "of",
+   "start": 5.67,
+   "end": 5.75
+  },
+  {
+   "word": "them",
+   "start": 5.83,
+   "end": 5.91
+  },
+  {
+   "word": "used",
+   "start": 5.99,
+   "end": 6.23
+  },
+  {
+   "word": "AI.",
+   "start": 6.31,
+   "end": 7.27
+  },
+  {
+   "word": "Seven",
+   "start": 7.39,
+   "end": 7.51
+  },
+  {
+   "word": "weeks",
+   "start": 7.59,
+   "end": 7.75
+  },
+  {
+   "word": "later,",
+   "start": 7.83,
+   "end": 8.39
+  },
+  {
+   "word": "most",
+   "start": 8.47,
+   "end": 8.63
+  },
+  {
+   "word": "of",
+   "start": 8.71,
+   "end": 8.79
+  },
+  {
+   "word": "the",
+   "start": 8.83,
+   "end": 8.87
+  },
+  {
+   "word": "office",
+   "start": 9.03,
+   "end": 9.19
+  },
+  {
+   "word": "did,",
+   "start": 9.27,
+   "end": 9.75
+  },
+  {
+   "word": "and",
+   "start": 9.83,
+   "end": 9.91
+  },
+  {
+   "word": "people",
+   "start": 10.03,
+   "end": 10.15
+  },
+  {
+   "word": "who'd",
+   "start": 10.23,
+   "end": 10.47
+  },
+  {
+   "word": "never",
+   "start": 10.63,
+   "end": 10.79
+  },
+  {
+   "word": "coded",
+   "start": 10.99,
+   "end": 11.19
+  },
+  {
+   "word": "were",
+   "start": 11.27,
+   "end": 11.35
+  },
+  {
+   "word": "building",
+   "start": 11.51,
+   "end": 11.67
+  },
+  {
+   "word": "their",
+   "start": 11.75,
+   "end": 11.83
+  },
+  {
+   "word": "own",
+   "start": 11.95,
+   "end": 12.07
+  },
+  {
+   "word": "tools.",
+   "start": 12.31,
+   "end": 13.19
+  },
+  {
+   "word": "Here's",
+   "start": 13.27,
+   "end": 13.43
+  },
+  {
+   "word": "exactly",
+   "start": 13.51,
+   "end": 13.99
+  },
+  {
+   "word": "what",
+   "start": 14.07,
+   "end": 14.23
+  },
+  {
+   "word": "Hourglass",
+   "start": 14.35,
+   "end": 14.71
+  },
+  {
+   "word": "did.",
+   "start": 14.79,
+   "end": 15.67
+  },
+  {
+   "word": "Cadence",
+   "start": 15.75,
+   "end": 16.07
+  },
+  {
+   "word": "Property",
+   "start": 16.15,
+   "end": 16.47
+  },
+  {
+   "word": "Group,",
+   "start": 16.55,
+   "end": 16.91
+  },
+  {
+   "word": "in",
+   "start": 16.95,
+   "end": 17.03
+  },
+  {
+   "word": "Melbourne,",
+   "start": 17.11,
+   "end": 17.67
+  },
+  {
+   "word": "was",
+   "start": 17.79,
+   "end": 17.91
+  },
+  {
+   "word": "buried",
+   "start": 18.03,
+   "end": 18.31
+  },
+  {
+   "word": "in",
+   "start": 18.35,
+   "end": 18.39
+  },
+  {
+   "word": "reporting,",
+   "start": 18.63,
+   "end": 19.19
+  },
+  {
+   "word": "compliance",
+   "start": 19.31,
+   "end": 19.83
+  },
+  {
+   "word": "and",
+   "start": 19.91,
+   "end": 20.07
+  },
+  {
+   "word": "presentations.",
+   "start": 20.27,
+   "end": 21.35
+  },
+  {
+   "word": "Its",
+   "start": 21.47,
+   "end": 21.59
+  },
+  {
+   "word": "team",
+   "start": 21.67,
+   "end": 21.91
+  },
+  {
+   "word": "used",
+   "start": 21.99,
+   "end": 22.23
+  },
+  {
+   "word": "AI",
+   "start": 22.31,
+   "end": 22.71
+  },
+  {
+   "word": "like,",
+   "start": 22.95,
+   "end": 23.43
+  },
+  {
+   "word": "in",
+   "start": 23.51,
+   "end": 23.59
+  },
+  {
+   "word": "their",
+   "start": 23.67,
+   "end": 23.75
+  },
+  {
+   "word": "words,",
+   "start": 23.83,
+   "end": 24.39
+  },
+  {
+   "word": "\"a",
+   "start": 24.47,
+   "end": 24.55
+  },
+  {
+   "word": "glorified",
+   "start": 24.63,
+   "end": 25.27
+  },
+  {
+   "word": "Google",
+   "start": 25.35,
+   "end": 25.59
+  },
+  {
+   "word": "search",
+   "start": 25.75,
+   "end": 25.99
+  },
+  {
+   "word": "engine\".",
+   "start": 26.07,
+   "end": 26.95
+  },
+  {
+   "word": "As",
+   "start": 27.03,
+   "end": 27.11
+  },
+  {
+   "word": "their",
+   "start": 27.19,
+   "end": 27.27
+  },
+  {
+   "word": "operations",
+   "start": 27.35,
+   "end": 27.83
+  },
+  {
+   "word": "manager",
+   "start": 27.91,
+   "end": 28.23
+  },
+  {
+   "word": "put",
+   "start": 28.31,
+   "end": 28.39
+  },
+  {
+   "word": "it:",
+   "start": 28.47,
+   "end": 28.95
+  },
+  {
+   "word": "\"We're",
+   "start": 29.03,
+   "end": 29.27
+  },
+  {
+   "word": "not",
+   "start": 29.39,
+   "end": 29.51
+  },
+  {
+   "word": "software",
+   "start": 29.59,
+   "end": 29.99
+  },
+  {
+   "word": "engineers.\"",
+   "start": 30.15,
+   "end": 31.27
+  },
+  {
+   "word": "First,",
+   "start": 31.35,
+   "end": 31.99
+  },
+  {
+   "word": "Hourglass",
+   "start": 32.11,
+   "end": 32.55
+  },
+  {
+   "word": "took",
+   "start": 32.63,
+   "end": 32.71
+  },
+  {
+   "word": "one",
+   "start": 32.87,
+   "end": 33.03
+  },
+  {
+   "word": "job:",
+   "start": 33.11,
+   "end": 33.75
+  },
+  {
+   "word": "the",
+   "start": 33.83,
+   "end": 33.87
+  },
+  {
+   "word": "executive",
+   "start": 33.91,
+   "end": 34.39
+  },
+  {
+   "word": "assistants'",
+   "start": 34.55,
+   "end": 34.99
+  },
+  {
+   "word": "inboxes.",
+   "start": 35.03,
+   "end": 36.23
+  },
+  {
+   "word": "The",
+   "start": 36.31,
+   "end": 36.39
+  },
+  {
+   "word": "AI",
+   "start": 36.47,
+   "end": 36.87
+  },
+  {
+   "word": "only",
+   "start": 36.95,
+   "end": 37.11
+  },
+  {
+   "word": "labelled",
+   "start": 37.27,
+   "end": 37.59
+  },
+  {
+   "word": "mail",
+   "start": 37.67,
+   "end": 37.91
+  },
+  {
+   "word": "at",
+   "start": 37.99,
+   "end": 38.07
+  },
+  {
+   "word": "first,",
+   "start": 38.15,
+   "end": 38.71
+  },
+  {
+   "word": "until",
+   "start": 38.83,
+   "end": 38.95
+  },
+  {
+   "word": "it",
+   "start": 38.99,
+   "end": 39.03
+  },
+  {
+   "word": "sorted",
+   "start": 39.11,
+   "end": 39.43
+  },
+  {
+   "word": "it",
+   "start": 39.51,
+   "end": 39.59
+  },
+  {
+   "word": "the",
+   "start": 39.63,
+   "end": 39.67
+  },
+  {
+   "word": "way",
+   "start": 39.75,
+   "end": 39.83
+  },
+  {
+   "word": "the",
+   "start": 39.91,
+   "end": 40.043
+  },
+  {
+   "word": "assistants",
+   "start": 40.177,
+   "end": 40.47
+  },
+  {
+   "word": "would.",
+   "start": 40.59,
+   "end": 41.27
+  },
+  {
+   "word": "Then",
+   "start": 41.43,
+   "end": 41.59
+  },
+  {
+   "word": "it",
+   "start": 41.67,
+   "end": 41.83
+  },
+  {
+   "word": "drafted",
+   "start": 41.95,
+   "end": 42.23
+  },
+  {
+   "word": "replies,",
+   "start": 42.27,
+   "end": 43.11
+  },
+  {
+   "word": "but",
+   "start": 43.15,
+   "end": 43.19
+  },
+  {
+   "word": "it",
+   "start": 43.27,
+   "end": 43.35
+  },
+  {
+   "word": "never",
+   "start": 43.43,
+   "end": 43.67
+  },
+  {
+   "word": "sends",
+   "start": 43.75,
+   "end": 44.15
+  },
+  {
+   "word": "or",
+   "start": 44.23,
+   "end": 44.39
+  },
+  {
+   "word": "deletes.",
+   "start": 44.47,
+   "end": 45.23
+  },
+  {
+   "word": "In",
+   "start": 45.51,
+   "end": 45.67
+  },
+  {
+   "word": "one",
+   "start": 45.75,
+   "end": 45.83
+  },
+  {
+   "word": "week,",
+   "start": 45.91,
+   "end": 46.31
+  },
+  {
+   "word": "it",
+   "start": 46.39,
+   "end": 46.47
+  },
+  {
+   "word": "sorted",
+   "start": 46.55,
+   "end": 46.87
+  },
+  {
+   "word": "more",
+   "start": 46.95,
+   "end": 47.03
+  },
+  {
+   "word": "than",
+   "start": 47.15,
+   "end": 47.27
+  },
+  {
+   "word": "three",
+   "start": 47.35,
+   "end": 47.51
+  },
+  {
+   "word": "and",
+   "start": 47.59,
+   "end": 47.63
+  },
+  {
+   "word": "a",
+   "start": 47.67,
+   "end": 47.75
+  },
+  {
+   "word": "half",
+   "start": 47.87,
+   "end": 47.99
+  },
+  {
+   "word": "thousand",
+   "start": 48.15,
+   "end": 48.55
+  },
+  {
+   "word": "emails.",
+   "start": 48.71,
+   "end": 49.63
+  },
+  {
+   "word": "Second,",
+   "start": 50.07,
+   "end": 50.79
+  },
+  {
+   "word": "a",
+   "start": 50.83,
+   "end": 50.87
+  },
+  {
+   "word": "company",
+   "start": 50.95,
+   "end": 51.27
+  },
+  {
+   "word": "brain.",
+   "start": 51.35,
+   "end": 51.95
+  },
+  {
+   "word": "It",
+   "start": 52.23,
+   "end": 52.31
+  },
+  {
+   "word": "reads",
+   "start": 52.39,
+   "end": 52.63
+  },
+  {
+   "word": "Cadence's",
+   "start": 52.75,
+   "end": 53.19
+  },
+  {
+   "word": "SharePoint",
+   "start": 53.27,
+   "end": 53.75
+  },
+  {
+   "word": "and",
+   "start": 53.83,
+   "end": 53.91
+  },
+  {
+   "word": "email,",
+   "start": 53.99,
+   "end": 54.63
+  },
+  {
+   "word": "and",
+   "start": 54.67,
+   "end": 54.71
+  },
+  {
+   "word": "it's",
+   "start": 54.75,
+   "end": 54.95
+  },
+  {
+   "word": "backed",
+   "start": 55.03,
+   "end": 55.19
+  },
+  {
+   "word": "up",
+   "start": 55.27,
+   "end": 55.35
+  },
+  {
+   "word": "to",
+   "start": 55.43,
+   "end": 55.51
+  },
+  {
+   "word": "Cadence's",
+   "start": 55.63,
+   "end": 56.07
+  },
+  {
+   "word": "own",
+   "start": 56.15,
+   "end": 56.31
+  },
+  {
+   "word": "GitHub.",
+   "start": 56.39,
+   "end": 57.23
+  },
+  {
+   "word": "Third,",
+   "start": 57.67,
+   "end": 58.39
+  },
+  {
+   "word": "shared",
+   "start": 58.47,
+   "end": 58.79
+  },
+  {
+   "word": "skills",
+   "start": 58.87,
+   "end": 59.19
+  },
+  {
+   "word": "for",
+   "start": 59.23,
+   "end": 59.27
+  },
+  {
+   "word": "jobs",
+   "start": 59.43,
+   "end": 59.67
+  },
+  {
+   "word": "like",
+   "start": 59.75,
+   "end": 59.91
+  },
+  {
+   "word": "sign-off",
+   "start": 59.99,
+   "end": 60.39
+  },
+  {
+   "word": "sheets",
+   "start": 60.47,
+   "end": 60.79
+  },
+  {
+   "word": "and",
+   "start": 60.87,
+   "end": 60.95
+  },
+  {
+   "word": "drawdown",
+   "start": 61.11,
+   "end": 61.43
+  },
+  {
+   "word": "notices.",
+   "start": 61.51,
+   "end": 62.43
+  },
+  {
+   "word": "Fourth,",
+   "start": 62.87,
+   "end": 63.27
+  },
+  {
+   "word": "training,",
+   "start": 63.67,
+   "end": 64.39
+  },
+  {
+   "word": "and",
+   "start": 64.43,
+   "end": 64.47
+  },
+  {
+   "word": "a",
+   "start": 64.55,
+   "end": 64.59
+  },
+  {
+   "word": "working",
+   "start": 64.63,
+   "end": 64.95
+  },
+  {
+   "word": "session",
+   "start": 65.03,
+   "end": 65.35
+  },
+  {
+   "word": "every",
+   "start": 65.51,
+   "end": 65.75
+  },
+  {
+   "word": "fortnight,",
+   "start": 65.83,
+   "end": 66.47
+  },
+  {
+   "word": "so",
+   "start": 66.55,
+   "end": 66.63
+  },
+  {
+   "word": "the",
+   "start": 66.67,
+   "end": 66.71
+  },
+  {
+   "word": "team",
+   "start": 66.79,
+   "end": 66.95
+  },
+  {
+   "word": "could",
+   "start": 67.03,
+   "end": 67.19
+  },
+  {
+   "word": "build",
+   "start": 67.31,
+   "end": 67.43
+  },
+  {
+   "word": "on",
+   "start": 67.47,
+   "end": 67.51
+  },
+  {
+   "word": "top.",
+   "start": 67.67,
+   "end": 68.39
+  },
+  {
+   "word": "Then",
+   "start": 68.87,
+   "end": 69.19
+  },
+  {
+   "word": "the",
+   "start": 69.35,
+   "end": 69.39
+  },
+  {
+   "word": "team",
+   "start": 69.43,
+   "end": 69.67
+  },
+  {
+   "word": "started",
+   "start": 69.75,
+   "end": 70.07
+  },
+  {
+   "word": "building.",
+   "start": 70.27,
+   "end": 70.79
+  },
+  {
+   "word": "Someone",
+   "start": 71.11,
+   "end": 71.35
+  },
+  {
+   "word": "in",
+   "start": 71.43,
+   "end": 71.51
+  },
+  {
+   "word": "finance",
+   "start": 71.59,
+   "end": 71.99
+  },
+  {
+   "word": "who'd",
+   "start": 72.03,
+   "end": 72.23
+  },
+  {
+   "word": "never",
+   "start": 72.31,
+   "end": 72.55
+  },
+  {
+   "word": "coded",
+   "start": 72.79,
+   "end": 73.03
+  },
+  {
+   "word": "built",
+   "start": 73.11,
+   "end": 73.27
+  },
+  {
+   "word": "websites",
+   "start": 73.35,
+   "end": 73.83
+  },
+  {
+   "word": "for",
+   "start": 73.91,
+   "end": 73.95
+  },
+  {
+   "word": "the",
+   "start": 73.99,
+   "end": 74.07
+  },
+  {
+   "word": "team's",
+   "start": 74.19,
+   "end": 74.39
+  },
+  {
+   "word": "numbers.",
+   "start": 74.59,
+   "end": 75.35
+  },
+  {
+   "word": "A",
+   "start": 75.43,
+   "end": 75.51
+  },
+  {
+   "word": "new",
+   "start": 75.59,
+   "end": 75.67
+  },
+  {
+   "word": "deal",
+   "start": 75.75,
+   "end": 76.07
+  },
+  {
+   "word": "sets",
+   "start": 76.19,
+   "end": 76.31
+  },
+  {
+   "word": "itself",
+   "start": 76.39,
+   "end": 76.71
+  },
+  {
+   "word": "up",
+   "start": 76.79,
+   "end": 76.95
+  },
+  {
+   "word": "from",
+   "start": 77.07,
+   "end": 77.19
+  },
+  {
+   "word": "one",
+   "start": 77.27,
+   "end": 77.43
+  },
+  {
+   "word": "email.",
+   "start": 77.51,
+   "end": 78.47
+  },
+  {
+   "word": "Presentations",
+   "start": 78.67,
+   "end": 79.27
+  },
+  {
+   "word": "take",
+   "start": 79.39,
+   "end": 79.51
+  },
+  {
+   "word": "half",
+   "start": 79.67,
+   "end": 79.83
+  },
+  {
+   "word": "the",
+   "start": 79.87,
+   "end": 79.91
+  },
+  {
+   "word": "time,",
+   "start": 79.99,
+   "end": 80.39
+  },
+  {
+   "word": "at",
+   "start": 80.47,
+   "end": 80.55
+  },
+  {
+   "word": "least.",
+   "start": 80.63,
+   "end": 81.51
+  },
+  {
+   "word": "As",
+   "start": 81.49,
+   "end": 81.65
+  },
+  {
+   "word": "their",
+   "start": 81.73,
+   "end": 81.81
+  },
+  {
+   "word": "operations",
+   "start": 81.89,
+   "end": 82.45
+  },
+  {
+   "word": "manager",
+   "start": 82.53,
+   "end": 82.85
+  },
+  {
+   "word": "says:",
+   "start": 83.05,
+   "end": 83.49
+  },
+  {
+   "word": "this",
+   "start": 83.73,
+   "end": 83.89
+  },
+  {
+   "word": "space",
+   "start": 84.05,
+   "end": 84.21
+  },
+  {
+   "word": "moves",
+   "start": 84.29,
+   "end": 84.53
+  },
+  {
+   "word": "so",
+   "start": 84.69,
+   "end": 84.85
+  },
+  {
+   "word": "fast,",
+   "start": 85.01,
+   "end": 85.57
+  },
+  {
+   "word": "you",
+   "start": 85.65,
+   "end": 85.73
+  },
+  {
+   "word": "need",
+   "start": 85.81,
+   "end": 85.97
+  },
+  {
+   "word": "to",
+   "start": 86.05,
+   "end": 86.09
+  },
+  {
+   "word": "have",
+   "start": 86.13,
+   "end": 86.29
+  },
+  {
+   "word": "someone",
+   "start": 86.37,
+   "end": 86.61
+  },
+  {
+   "word": "in",
+   "start": 86.65,
+   "end": 86.69
+  },
+  {
+   "word": "your",
+   "start": 86.77,
+   "end": 86.85
+  },
+  {
+   "word": "corner.",
+   "start": 86.93,
+   "end": 87.33
+  },
+  {
+   "word": "If",
+   "start": 87.81,
+   "end": 87.97
+  },
+  {
+   "word": "your",
+   "start": 88.05,
+   "end": 88.13
+  },
+  {
+   "word": "team",
+   "start": 88.25,
+   "end": 88.37
+  },
+  {
+   "word": "still",
+   "start": 88.45,
+   "end": 88.69
+  },
+  {
+   "word": "uses",
+   "start": 88.77,
+   "end": 89.09
+  },
+  {
+   "word": "AI",
+   "start": 89.17,
+   "end": 89.57
+  },
+  {
+   "word": "as",
+   "start": 89.61,
+   "end": 89.65
+  },
+  {
+   "word": "a",
+   "start": 89.73,
+   "end": 89.81
+  },
+  {
+   "word": "search",
+   "start": 89.89,
+   "end": 90.13
+  },
+  {
+   "word": "box,",
+   "start": 90.21,
+   "end": 90.85
+  },
+  {
+   "word": "talk",
+   "start": 90.97,
+   "end": 91.09
+  },
+  {
+   "word": "to",
+   "start": 91.13,
+   "end": 91.17
+  },
+  {
+   "word": "Hourglass.",
+   "start": 91.25,
+   "end": 92.13
+  }
+ ]
+}

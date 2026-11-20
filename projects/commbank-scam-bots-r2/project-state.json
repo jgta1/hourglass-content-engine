@@ -1,0 +1,39 @@
+{
+ "contract_version": 4,
+ "project_id": "commbank-scam-bots-r2",
+ "current_stage": "finished_preview_review",
+ "approved": {
+  "idea": true,
+  "script": true,
+  "storyboard": true,
+  "picture": true,
+  "voice": true,
+  "mix": true,
+  "render": true
+ },
+ "artifacts": {
+  "narration": "assets/audio/generated/narration-provider-original.mp3",
+  "word_timings": "word-timings.json (provider alignment + 0.15 s placement)",
+  "film": "index.html",
+  "cover": "cover.png, cover-4x5.png (source renders/cover/index.html)",
+  "captions": "CAPTIONS.md, captions.json",
+  "renders": {
+   "original-score": {
+    "file": "renders/original-score.mp4",
+    "sha256": "0b15e36df299762323218ac37d53de4287f892d7a5309028dd6930737f661ab0",
+    "size": "1080x1920",
+    "audio": true,
+    "rendered_on": "2026-11-19"
+   },
+   "musicless": {
+    "file": "renders/musicless.mp4",
+    "sha256": "00e46e2e7d494d2f5781911300d92e675fc8a8b9f472f99632102e85b5ab21be",
+    "size": "1080x1920",
+    "audio": true,
+    "rendered_on": "2026-11-19"
+   }
+  }
+ },
+ "story_type": "journalism",
+ "narration_chars": 1401
+}

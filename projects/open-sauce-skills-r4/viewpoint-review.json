@@ -1,0 +1,1532 @@
+{
+ "schema_version": 2,
+ "purpose": "Actual landing frame versus promised subject/viewpoint, per shot. Fill verdict (delivered | not_delivered), image_shows (what the frame actually shows) and reviewed_by after looking at the sheet. Not a taste or comprehension approval.",
+ "frames_inputs_sha256": "2dd2e04b3ec8c39876432e3e37afc3962eeaa9c2c5093c37adfbf1eae05d8e1f",
+ "sheet": "qa/viewpoint/2dd2e04b3ec8/viewpoint-sheet.png",
+ "sheets": [
+  "qa/viewpoint/2dd2e04b3ec8/viewpoint-sheet.png",
+  "qa/viewpoint/2dd2e04b3ec8/viewpoint-sheet-p02.png",
+  "qa/viewpoint/2dd2e04b3ec8/viewpoint-sheet-p03.png"
+ ],
+ "shots": [
+  {
+   "shot": "S1",
+   "frame": "qa/frames/2dd2e04b3ec8/014-ev-free-stamp.png",
+   "frame_sha256": "db1d10d2eb3237ca0030a251c62607b2662cbcf0d09c3c7ddd73a34b1efd7f3b",
+   "captured_at_sec": 7.15,
+   "promised_subject": "the AI skills the company runs on",
+   "promised_view": "close on the live stack of skill cards",
+   "verdict": "delivered",
+   "image_shows": "Close on six skill cards under 'THE AI SKILLS OUR COMPANY RUNS ON', all lit green; a large tilted FREE stamp across the middle rows (price tags already torn away) and 'AI Open Sauce' beneath.",
+   "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+  },
+  {
+   "shot": "S1b",
+   "frame": "qa/frames/2dd2e04b3ec8/026-ev-no-eng.png",
+   "frame_sha256": "5d1a07db480788595edb21bbfdc04cf55440f695ef12117b4740d0a7cd7f9cbe",
+   "captured_at_sec": 13.55,
+   "promised_subject": "what 20+ companies taught Hourglass",
+   "promised_view": "facing the stack as industries pour in",
+   "verdict": "delivered",
+   "image_shows": "'WHAT WE'VE LEARNED' over a large '20+' and 'COMPANIES, MANY INDUSTRIES'; below, the 'YOUR TEAM'S AI' window reading '✓ Skills added' with an amber 'NO ENGINEERS NEEDED' stamp. The industry chips have already poured into the stack by this landing.",
+   "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+  },
+  {
+   "shot": "S2",
+   "frame": "qa/frames/2dd2e04b3ec8/043-ev-every-time.png",
+   "frame_sha256": "76089fdb97559b79a20471d9647907d49f768df68bc2b9aa1ecc2ceec072b679",
+   "captured_at_sec": 24.99,
+   "promised_subject": "a new AI chat",
+   "promised_view": "facing the chat window",
+   "verdict": "delivered",
+   "image_shows": "A green 'SKILL · Client update · Your way, every time' card over the dimmed AI chat window (NEW CHAT, + New chat) and a dimmed 'STARTS FROM SCRATCH' tag.",
+   "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+  },
+  {
+   "shot": "S3",
+   "frame": "qa/frames/2dd2e04b3ec8/055-ev-three.png",
+   "frame_sha256": "a20ff0bc643306f592038012eb937c0f5219a7dc68caf0025fd8d2d6003a0cec",
+   "captured_at_sec": 30.829,
+   "promised_subject": "Hourglass's eleven skills",
+   "promised_view": "facing the grid of skill cards",
+   "verdict": "delivered",
+   "image_shows": "HOURGLASS pill over the two-column grid of eleven named skills; Sound less like AI, Funnel teardown and Skill maker outlined with badges 1, 2, 3 while the rest dim; '11 SKILLS · AS LISTED 10 NOV 2026', a playbooks row and dashed 'MORE ON THE WAY' slots.",
+   "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+  },
+  {
+   "shot": "S4",
+   "frame": "qa/frames/2dd2e04b3ec8/064-ev-human-version.png",
+   "frame_sha256": "1ea9ad393cdb4572ddf9aca26c9d359d30d417ea3f4178447b61d6ee933b4586",
+   "captured_at_sec": 39.55,
+   "promised_subject": "an AI-drafted email",
+   "promised_view": "reading the draft",
+   "verdict": "delivered",
+   "image_shows": "Header '1 · Sound less like AI · SKILL 1 OF 3 SHOWN'; an AI draft with four giveaway lines highlighted and struck through, and a paper card 'SOUNDS LIKE A PERSON: Quick update: the report lands Friday. Shout if you need it sooner.'",
+   "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+  },
+  {
+   "shot": "S5",
+   "frame": "qa/frames/2dd2e04b3ec8/082-ev-copy-tags.png",
+   "frame_sha256": "c5d5221b624d2e9e1666f3df347e1cc1c3d87cb1f671e6853458f55b3e423cd3",
+   "captured_at_sec": 52.35,
+   "promised_subject": "a competitor's path to a sale",
+   "promised_view": "looking down at the map",
+   "verdict": "delivered",
+   "image_shows": "Header '2 · Funnel teardown'; a competitor.com.au site card above an AD → PAGE → CALL → DEAL path, AD and CALL tagged WORTH COPYING with PAGE and DEAL dimmed.",
+   "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+  },
+  {
+   "shot": "S6",
+   "frame": "qa/frames/2dd2e04b3ec8/091-ev-three-runs.png",
+   "frame_sha256": "5863f3a57b5653f3b15a4814892b6fbe5192407a52574e7b87529a19fc9b542a",
+   "captured_at_sec": 62.03,
+   "promised_subject": "a weekly report folding into a skill",
+   "promised_view": "facing the skill card and the team",
+   "verdict": "delivered",
+   "image_shows": "Header '3 · Skill maker'; a green 'Weekly report · 5 steps · same every time' skill card, three teammates and three matching report sheets with 'SAME EVERY TIME'.",
+   "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+  },
+  {
+   "shot": "S7",
+   "frame": "qa/frames/2dd2e04b3ec8/099-ev-ai-native.png",
+   "frame_sha256": "6565188964e3df986e9747d160a04179cd27917eb5e92fe9c314047718f7f4ac",
+   "captured_at_sec": 68.68,
+   "promised_subject": "the team's skills building into a tower",
+   "promised_view": "facing the tower as it builds",
+   "verdict": "delivered",
+   "image_shows": "Six named skill blocks stacked into a tower on a shelf beside a full VALUE meter, topped by the 'AI-native' label.",
+   "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+  },
+  {
+   "shot": "S8",
+   "frame": "qa/frames/2dd2e04b3ec8/110-ev-fact2.png",
+   "frame_sha256": "dbbfb03dfa7e96d56eff4696f43aa6bf78280ba02ec1f7a4aa09d2056625cf91",
+   "captured_at_sec": 73.72,
+   "promised_subject": "how to get them",
+   "promised_view": "facing three setup facts",
+   "verdict": "delivered",
+   "image_shows": "Three setup facts: 'Claude or ChatGPT · ADD THEM ONCE' with both product marks, 'About 2 minutes · TO SET UP', 'Free with a work email · GOOGLE OR MICROSOFT'.",
+   "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+  },
+  {
+   "shot": "S9",
+   "frame": "qa/frames/2dd2e04b3ec8/114-end-card.png",
+   "frame_sha256": "366ca3a8243263228bf06b45139082850d4517a8518ad336f007e50542c3e131",
+   "captured_at_sec": 85.82,
+   "promised_subject": "the Hourglass end card",
+   "promised_view": "clean field",
+   "verdict": "delivered",
+   "image_shows": "End card: 'hourglass ai' wordmark, 'Which job would you turn into a skill first? Tell us below.', a green 'AI Open Sauce · free · THEHOURGLASS.AI/OPEN-SAUCE' panel and four credit lines.",
+   "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+  }
+ ],
+ "history": [
+  {
+   "frames_inputs_sha256": "31aa6b423def2019a1ce6c9275ec1149d3a38ac7feb84fb23aa056f51512d945",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/31aa6b423def/008-ev-free-stamp.png",
+     "frame_sha256": "5ee7f5c07259a71d8790052875ef472a488d8fd5cc7fb6a667d223221115aed6",
+     "captured_at_sec": 6.75,
+     "promised_subject": "an invoice line for AI skills setup",
+     "promised_view": "reading the invoice",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/31aa6b423def/020-ev-every-time.png",
+     "frame_sha256": "c37bba7925d78af9f9a86217e51b4131a11f5949c0e717ea63dd824dbc0170d9",
+     "captured_at_sec": 19.39,
+     "promised_subject": "AI chats on three days",
+     "promised_view": "watching over the keyboard",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/31aa6b423def/026-ev-twenty.png",
+     "frame_sha256": "308b9c23809259c126955dd404e8bc576428bee57f9b48fd73d54605b229b717",
+     "captured_at_sec": 24.63,
+     "promised_subject": "Hourglass's eleven skills",
+     "promised_view": "facing the fan of cards",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/31aa6b423def/035-ev-human-version.png",
+     "frame_sha256": "fa4ab497083cd94527309c0cd7c87877ea5c9342b0e7d296077d142cd6b72f51",
+     "captured_at_sec": 36.07,
+     "promised_subject": "an AI-drafted email",
+     "promised_view": "reading the draft",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/31aa6b423def/044-ev-copy-tags.png",
+     "frame_sha256": "d9c5fec790bbcb82f75daa3cf3faf25585b9584758096de9ba10233380e9781b",
+     "captured_at_sec": 48.75,
+     "promised_subject": "a competitor's path to a sale",
+     "promised_view": "looking down at the map",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/31aa6b423def/053-ev-three-runs.png",
+     "frame_sha256": "5a9852e09651ebb6ff82e8f33881e62940344a96f72a9bb3df04afce627a2e08",
+     "captured_at_sec": 58.03,
+     "promised_subject": "a weekly report folding into a skill",
+     "promised_view": "at the desk",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/31aa6b423def/061-ev-ai-native.png",
+     "frame_sha256": "0448b2ddc0141c42c2e59362d9ea7e4ad708e47eafda654a9d0cf00e8a1e05a9",
+     "captured_at_sec": 64.75,
+     "promised_subject": "the team's shelf of skills",
+     "promised_view": "facing the shelf",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/31aa6b423def/064-ev-setup.png",
+     "frame_sha256": "55cf9adc5284de334504191a98c148d38d08b9eb8c916765f8ba5624e9c9a9f5",
+     "captured_at_sec": 66.11,
+     "promised_subject": "how to get them",
+     "promised_view": "facing three facts",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/31aa6b423def/068-end-card.png",
+     "frame_sha256": "64d319ddbc62795f1be838115485c10fd561f19ebe1529bdb36260117bedc60e",
+     "captured_at_sec": 83.17,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    }
+   ]
+  },
+  {
+   "frames_inputs_sha256": "1d97584073cee0cadb2dfb83216b596cf277cc0b5857c9e42eca5bc6b5b5b7c8",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/1d97584073ce/008-ev-free-stamp.png",
+     "frame_sha256": "5ee7f5c07259a71d8790052875ef472a488d8fd5cc7fb6a667d223221115aed6",
+     "captured_at_sec": 6.75,
+     "promised_subject": "an invoice line for AI skills setup",
+     "promised_view": "reading the invoice",
+     "verdict": "delivered",
+     "image_shows": "The cream invoice from Hourglass AI with 'AI skills setup', playbooks, training and total lines (amounts blurred), stamped FREE in green.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/1d97584073ce/020-ev-every-time.png",
+     "frame_sha256": "c37bba7925d78af9f9a86217e51b4131a11f5949c0e717ea63dd824dbc0170d9",
+     "captured_at_sec": 19.39,
+     "promised_subject": "AI chats on three days",
+     "promised_view": "facing the chat windows",
+     "verdict": "delivered",
+     "image_shows": "Monday/Tuesday/Wednesday chats with the same instructions dimmed behind a green 'SKILL · Client update' card reading 'Your way, every time'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/1d97584073ce/026-ev-twenty.png",
+     "frame_sha256": "308b9c23809259c126955dd404e8bc576428bee57f9b48fd73d54605b229b717",
+     "captured_at_sec": 24.63,
+     "promised_subject": "Hourglass's eleven skills",
+     "promised_view": "facing the fan of cards",
+     "verdict": "delivered",
+     "image_shows": "HOURGLASS pill above eleven named skill cards (three highlighted: Funnel teardown, Sound less like AI, Skill maker), '11 SKILLS · AS LISTED 10 NOV 2026', 'Built from AI work at 20+ companies'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/1d97584073ce/035-ev-human-version.png",
+     "frame_sha256": "fa4ab497083cd94527309c0cd7c87877ea5c9342b0e7d296077d142cd6b72f51",
+     "captured_at_sec": 36.07,
+     "promised_subject": "an AI-drafted email",
+     "promised_view": "reading the draft",
+     "verdict": "delivered",
+     "image_shows": "An 'AI DRAFT' with four giveaway lines highlighted and struck through, and a paper card 'SOUNDS LIKE A PERSON: Quick update: the report lands Friday. Shout if you need it sooner.'",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/1d97584073ce/044-ev-copy-tags.png",
+     "frame_sha256": "d9c5fec790bbcb82f75daa3cf3faf25585b9584758096de9ba10233380e9781b",
+     "captured_at_sec": 48.75,
+     "promised_subject": "a competitor's path to a sale",
+     "promised_view": "looking down at the map",
+     "verdict": "delivered",
+     "image_shows": "A 'competitor.com.au' browser card above a vertical path AD → PAGE → CALL → DEAL with notes and two amber 'WORTH COPYING' tags.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/1d97584073ce/053-ev-three-runs.png",
+     "frame_sha256": "5a9852e09651ebb6ff82e8f33881e62940344a96f72a9bb3df04afce627a2e08",
+     "captured_at_sec": 58.03,
+     "promised_subject": "a weekly report folding into a skill",
+     "promised_view": "facing the skill card and the team",
+     "verdict": "delivered",
+     "image_shows": "Green 'SKILL · Weekly report · 5 steps · same every time' card above three teammates, each with a matching report.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/1d97584073ce/061-ev-ai-native.png",
+     "frame_sha256": "0448b2ddc0141c42c2e59362d9ea7e4ad708e47eafda654a9d0cf00e8a1e05a9",
+     "captured_at_sec": 64.75,
+     "promised_subject": "the team's shelf of skills",
+     "promised_view": "facing the shelf",
+     "verdict": "delivered",
+     "image_shows": "'YOUR TEAM'S SKILLS' shelves holding six skill cards and an 'AI-native' plaque.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/1d97584073ce/064-ev-setup.png",
+     "frame_sha256": "b054d308545157ef41e311c1200b93e05bcfdca033d5ce2530b5f4c21f976dab",
+     "captured_at_sec": 66.11,
+     "promised_subject": "how to get them",
+     "promised_view": "facing four setup facts",
+     "verdict": "delivered",
+     "image_shows": "Four setup facts stacked, dimmed on the cut and lighting in turn: 'Claude or ChatGPT · add them once', 'About 2 minutes · to set up', 'No code', 'Free with a work email · Google or Microsoft'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/1d97584073ce/068-end-card.png",
+     "frame_sha256": "64d319ddbc62795f1be838115485c10fd561f19ebe1529bdb36260117bedc60e",
+     "captured_at_sec": 83.17,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field",
+     "verdict": "delivered",
+     "image_shows": "End card: hourglass ai wordmark, 'Which job would you turn into a skill first? Tell us below.', '11 free AI skills · THEHOURGLASS.AI/OPEN-SAUCE', source and music credit.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    }
+   ]
+  },
+  {
+   "frames_inputs_sha256": "917e865b5514ba93b09f347f0be3dace83d10617a9561effb8834b9d958fe6ce",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/917e865b5514/008-ev-free-stamp.png",
+     "frame_sha256": "5ee7f5c07259a71d8790052875ef472a488d8fd5cc7fb6a667d223221115aed6",
+     "captured_at_sec": 6.75,
+     "promised_subject": "an invoice line for AI skills setup",
+     "promised_view": "reading the invoice",
+     "verdict": "delivered",
+     "image_shows": "The cream invoice from Hourglass AI with 'AI skills setup', playbooks, training and total lines (amounts blurred), stamped FREE in green.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/917e865b5514/020-ev-every-time.png",
+     "frame_sha256": "c37bba7925d78af9f9a86217e51b4131a11f5949c0e717ea63dd824dbc0170d9",
+     "captured_at_sec": 19.39,
+     "promised_subject": "AI chats on three days",
+     "promised_view": "facing the chat windows",
+     "verdict": "delivered",
+     "image_shows": "Monday/Tuesday/Wednesday chats with the same instructions dimmed behind a green 'SKILL · Client update' card reading 'Your way, every time'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/917e865b5514/026-ev-twenty.png",
+     "frame_sha256": "308b9c23809259c126955dd404e8bc576428bee57f9b48fd73d54605b229b717",
+     "captured_at_sec": 24.63,
+     "promised_subject": "Hourglass's eleven skills",
+     "promised_view": "facing the fan of cards",
+     "verdict": "delivered",
+     "image_shows": "HOURGLASS pill above eleven named skill cards (three highlighted: Funnel teardown, Sound less like AI, Skill maker), '11 SKILLS · AS LISTED 10 NOV 2026', 'Built from AI work at 20+ companies'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/917e865b5514/035-ev-human-version.png",
+     "frame_sha256": "fa4ab497083cd94527309c0cd7c87877ea5c9342b0e7d296077d142cd6b72f51",
+     "captured_at_sec": 36.07,
+     "promised_subject": "an AI-drafted email",
+     "promised_view": "reading the draft",
+     "verdict": "delivered",
+     "image_shows": "An 'AI DRAFT' with four giveaway lines highlighted and struck through, and a paper card 'SOUNDS LIKE A PERSON: Quick update: the report lands Friday. Shout if you need it sooner.'",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/917e865b5514/044-ev-copy-tags.png",
+     "frame_sha256": "d9c5fec790bbcb82f75daa3cf3faf25585b9584758096de9ba10233380e9781b",
+     "captured_at_sec": 48.75,
+     "promised_subject": "a competitor's path to a sale",
+     "promised_view": "looking down at the map",
+     "verdict": "delivered",
+     "image_shows": "A 'competitor.com.au' browser card above a vertical path AD → PAGE → CALL → DEAL with notes and two amber 'WORTH COPYING' tags.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/917e865b5514/053-ev-three-runs.png",
+     "frame_sha256": "5a9852e09651ebb6ff82e8f33881e62940344a96f72a9bb3df04afce627a2e08",
+     "captured_at_sec": 58.03,
+     "promised_subject": "a weekly report folding into a skill",
+     "promised_view": "facing the skill card and the team",
+     "verdict": "delivered",
+     "image_shows": "Green 'SKILL · Weekly report · 5 steps · same every time' card above three teammates, each with a matching report.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/917e865b5514/061-ev-ai-native.png",
+     "frame_sha256": "0448b2ddc0141c42c2e59362d9ea7e4ad708e47eafda654a9d0cf00e8a1e05a9",
+     "captured_at_sec": 64.75,
+     "promised_subject": "the team's shelf of skills",
+     "promised_view": "facing the shelf",
+     "verdict": "delivered",
+     "image_shows": "'YOUR TEAM'S SKILLS' shelves holding six skill cards and an 'AI-native' plaque.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/917e865b5514/064-ev-setup.png",
+     "frame_sha256": "b054d308545157ef41e311c1200b93e05bcfdca033d5ce2530b5f4c21f976dab",
+     "captured_at_sec": 66.11,
+     "promised_subject": "how to get them",
+     "promised_view": "facing four setup facts",
+     "verdict": "delivered",
+     "image_shows": "Four setup facts stacked, dimmed on the cut and lighting in turn: 'Claude or ChatGPT · add them once', 'About 2 minutes · to set up', 'No code', 'Free with a work email · Google or Microsoft'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/917e865b5514/068-end-card.png",
+     "frame_sha256": "64d319ddbc62795f1be838115485c10fd561f19ebe1529bdb36260117bedc60e",
+     "captured_at_sec": 83.17,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field",
+     "verdict": "delivered",
+     "image_shows": "End card: hourglass ai wordmark, 'Which job would you turn into a skill first? Tell us below.', '11 free AI skills · THEHOURGLASS.AI/OPEN-SAUCE', source and music credit.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    }
+   ]
+  },
+  {
+   "frames_inputs_sha256": "67b29fc21ee04527a2f0d4df3a1b3a280a2b2cfd04a746e0d7b79532f255b56b",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/67b29fc21ee0/010-ev-zero.png",
+     "frame_sha256": "aeb29d37f916267ec1ff40bdae49f806d44673c969bb7b9bf36a616a1766fdc3",
+     "captured_at_sec": 7.1,
+     "promised_subject": "an invoice line for AI skills setup",
+     "promised_view": "reading the invoice",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/67b29fc21ee0/024-ev-every-time.png",
+     "frame_sha256": "ed0ed7d6680b25e0f0154e8ed7e2f942860ae0090f9e5caa1cd3180cffc2d451",
+     "captured_at_sec": 19.39,
+     "promised_subject": "AI chats on three days",
+     "promised_view": "facing the chat windows",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/67b29fc21ee0/030-ev-twenty.png",
+     "frame_sha256": "e358be73893b8ee839534a13ce86171f7f274d87bcefe9c0891bac8ea9d7e6a4",
+     "captured_at_sec": 24.63,
+     "promised_subject": "Hourglass's eleven skills",
+     "promised_view": "facing the fan of cards",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/67b29fc21ee0/039-ev-human-version.png",
+     "frame_sha256": "b7a3f0afecd59bf51b57328712d21c1bebe9c80379b06f8a8ef58f59e9d01efe",
+     "captured_at_sec": 36.07,
+     "promised_subject": "an AI-drafted email",
+     "promised_view": "reading the draft",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/67b29fc21ee0/056-ev-copy-tags.png",
+     "frame_sha256": "0b09c69f7693ae1ab46230c690c141a3adc1416e79211bb943f92ee57a2c5c07",
+     "captured_at_sec": 48.75,
+     "promised_subject": "a competitor's path to a sale",
+     "promised_view": "looking down at the map",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/67b29fc21ee0/065-ev-three-runs.png",
+     "frame_sha256": "c7184a1faf2f81dfb7e7360fa36643268255b41a69caa38e915debd1ab6ef953",
+     "captured_at_sec": 58.03,
+     "promised_subject": "a weekly report folding into a skill",
+     "promised_view": "facing the skill card and the team",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/67b29fc21ee0/073-ev-ai-native.png",
+     "frame_sha256": "60049b535a22741deb48d183c9f13873cbc4ba68df15c7053507c6686bc84842",
+     "captured_at_sec": 64.75,
+     "promised_subject": "the team's skills building into a tower",
+     "promised_view": "facing the tower as it builds",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/67b29fc21ee0/087-ev-fact3.png",
+     "frame_sha256": "2b1edc9c9527828d320f2604373cfe4e24e797ff926edf0544060575ac88ad40",
+     "captured_at_sec": 71.11,
+     "promised_subject": "how to get them",
+     "promised_view": "facing four setup facts",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/67b29fc21ee0/091-end-card.png",
+     "frame_sha256": "89d769f3fe3d07617451d352460deb6c8d703a0041e08c52854ad5f5a9cab881",
+     "captured_at_sec": 83.17,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    }
+   ]
+  },
+  {
+   "frames_inputs_sha256": "c1cd9c7d9edd9c128800c722792bbbaa4def11654a53764e9d354878bd118191",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/c1cd9c7d9edd/010-ev-zero.png",
+     "frame_sha256": "aeb29d37f916267ec1ff40bdae49f806d44673c969bb7b9bf36a616a1766fdc3",
+     "captured_at_sec": 7.1,
+     "promised_subject": "an invoice line for AI skills setup",
+     "promised_view": "reading the invoice",
+     "verdict": "delivered",
+     "image_shows": "The invoice from Hourglass AI with 'AI skills setup', playbooks and training at $X,XXX and total $XX,XXX, all struck through, a green FREE stamp across it and '$0' under the total.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/c1cd9c7d9edd/024-ev-every-time.png",
+     "frame_sha256": "ed0ed7d6680b25e0f0154e8ed7e2f942860ae0090f9e5caa1cd3180cffc2d451",
+     "captured_at_sec": 19.39,
+     "promised_subject": "AI chats on three days",
+     "promised_view": "facing the chat windows",
+     "verdict": "delivered",
+     "image_shows": "Monday/Tuesday/Wednesday chats with the same instructions dimmed behind a green 'SKILL · Client update · Your way, every time' card.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/c1cd9c7d9edd/030-ev-twenty.png",
+     "frame_sha256": "e358be73893b8ee839534a13ce86171f7f274d87bcefe9c0891bac8ea9d7e6a4",
+     "captured_at_sec": 24.63,
+     "promised_subject": "Hourglass's eleven skills",
+     "promised_view": "facing the grid of skill cards",
+     "verdict": "delivered",
+     "image_shows": "HOURGLASS pill above an ordered two-column grid of eleven named skills (Funnel teardown, Sound less like AI and Skill maker highlighted), '11 SKILLS · AS LISTED 10 NOV 2026', 'Built from AI work at 20+ companies'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/c1cd9c7d9edd/039-ev-human-version.png",
+     "frame_sha256": "b7a3f0afecd59bf51b57328712d21c1bebe9c80379b06f8a8ef58f59e9d01efe",
+     "captured_at_sec": 36.07,
+     "promised_subject": "an AI-drafted email",
+     "promised_view": "reading the draft",
+     "verdict": "delivered",
+     "image_shows": "Header '1 · Sound less like AI · SKILL 1 OF 3 SHOWN'; an AI draft with four giveaway lines highlighted and struck through; a paper card 'Sounds like a person: Quick update: the report lands Friday. Shout if you need it sooner.'",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/c1cd9c7d9edd/056-ev-copy-tags.png",
+     "frame_sha256": "0b09c69f7693ae1ab46230c690c141a3adc1416e79211bb943f92ee57a2c5c07",
+     "captured_at_sec": 48.75,
+     "promised_subject": "a competitor's path to a sale",
+     "promised_view": "looking down at the map",
+     "verdict": "delivered",
+     "image_shows": "Header '2 · Funnel teardown'; competitor.com.au card above the path AD → PAGE → CALL → DEAL; AD and CALL lit with WORTH COPYING tags, PAGE and DEAL greyed out.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/c1cd9c7d9edd/065-ev-three-runs.png",
+     "frame_sha256": "c7184a1faf2f81dfb7e7360fa36643268255b41a69caa38e915debd1ab6ef953",
+     "captured_at_sec": 58.03,
+     "promised_subject": "a weekly report folding into a skill",
+     "promised_view": "facing the skill card and the team",
+     "verdict": "delivered",
+     "image_shows": "Header '3 · Skill maker'; green 'SKILL · Weekly report · 5 steps · same every time' card above three teammates, each with a matching report.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/c1cd9c7d9edd/073-ev-ai-native.png",
+     "frame_sha256": "60049b535a22741deb48d183c9f13873cbc4ba68df15c7053507c6686bc84842",
+     "captured_at_sec": 64.75,
+     "promised_subject": "the team's skills building into a tower",
+     "promised_view": "facing the tower as it builds",
+     "verdict": "delivered",
+     "image_shows": "Six skill blocks stacked into a tower on a base, a green VALUE bar risen beside it, an 'AI-native' plaque crowning the top.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/c1cd9c7d9edd/087-ev-fact3.png",
+     "frame_sha256": "2b1edc9c9527828d320f2604373cfe4e24e797ff926edf0544060575ac88ad40",
+     "captured_at_sec": 71.11,
+     "promised_subject": "how to get them",
+     "promised_view": "facing four setup facts",
+     "verdict": "delivered",
+     "image_shows": "Four setup facts lit: 'Claude or ChatGPT' with the Claude and ChatGPT marks, 'About 2 minutes', 'No code', 'Free with a work email'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/c1cd9c7d9edd/091-end-card.png",
+     "frame_sha256": "89d769f3fe3d07617451d352460deb6c8d703a0041e08c52854ad5f5a9cab881",
+     "captured_at_sec": 83.17,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field",
+     "verdict": "delivered",
+     "image_shows": "End card: hourglass ai wordmark, 'Which job would you turn into a skill first? Tell us below.', '11 free AI skills · THEHOURGLASS.AI/OPEN-SAUCE', sources, music and mark credits.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    }
+   ]
+  },
+  {
+   "frames_inputs_sha256": "b020be05fa9acbe75866a3a15592d93219a1cf69e9d8ec9c2b5b12ce649f300d",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/b020be05fa9a/010-ev-zero.png",
+     "frame_sha256": "aeb29d37f916267ec1ff40bdae49f806d44673c969bb7b9bf36a616a1766fdc3",
+     "captured_at_sec": 7.1,
+     "promised_subject": "an invoice line for AI skills setup",
+     "promised_view": "reading the invoice",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/b020be05fa9a/024-ev-every-time.png",
+     "frame_sha256": "ed0ed7d6680b25e0f0154e8ed7e2f942860ae0090f9e5caa1cd3180cffc2d451",
+     "captured_at_sec": 19.39,
+     "promised_subject": "AI chats on three days",
+     "promised_view": "facing the chat windows",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/b020be05fa9a/030-ev-twenty.png",
+     "frame_sha256": "06c3dafda1c510f583be9cac77c896daec97a9c40ea76fcc9e2e77cb5e3d785a",
+     "captured_at_sec": 24.63,
+     "promised_subject": "Hourglass's eleven skills",
+     "promised_view": "facing the grid of skill cards",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/b020be05fa9a/039-ev-human-version.png",
+     "frame_sha256": "b7a3f0afecd59bf51b57328712d21c1bebe9c80379b06f8a8ef58f59e9d01efe",
+     "captured_at_sec": 36.07,
+     "promised_subject": "an AI-drafted email",
+     "promised_view": "reading the draft",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/b020be05fa9a/056-ev-copy-tags.png",
+     "frame_sha256": "d3d23e8f25c2201b13e5fc5ab6ca8b6d1d053fc6291838b2be3d7458c7b989eb",
+     "captured_at_sec": 48.75,
+     "promised_subject": "a competitor's path to a sale",
+     "promised_view": "looking down at the map",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/b020be05fa9a/065-ev-three-runs.png",
+     "frame_sha256": "8a2727ee5fc46cb1c4db69c42b2d67f9078cab84bfce4c77f2fa1d601cf76043",
+     "captured_at_sec": 58.03,
+     "promised_subject": "a weekly report folding into a skill",
+     "promised_view": "facing the skill card and the team",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/b020be05fa9a/073-ev-ai-native.png",
+     "frame_sha256": "60049b535a22741deb48d183c9f13873cbc4ba68df15c7053507c6686bc84842",
+     "captured_at_sec": 64.75,
+     "promised_subject": "the team's skills building into a tower",
+     "promised_view": "facing the tower as it builds",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/b020be05fa9a/087-ev-fact3.png",
+     "frame_sha256": "2b1edc9c9527828d320f2604373cfe4e24e797ff926edf0544060575ac88ad40",
+     "captured_at_sec": 71.11,
+     "promised_subject": "how to get them",
+     "promised_view": "facing four setup facts",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/b020be05fa9a/091-end-card.png",
+     "frame_sha256": "0ef12f52eb84f19c51b094986503f948ad573898d5f9eaefabce96a4cbf78e95",
+     "captured_at_sec": 83.17,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    }
+   ]
+  },
+  {
+   "frames_inputs_sha256": "02bae9c6010b78a6693672510ac6e0a969d721939c038f512b4cfeb79367abbb",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/02bae9c6010b/010-ev-zero.png",
+     "frame_sha256": "c459d836b02cb2ff78930e2bd931a6dbe14e6d93e81dc704d9ddffada3a1e5c9",
+     "captured_at_sec": 6.83,
+     "promised_subject": "an invoice line for AI skills setup",
+     "promised_view": "reading the invoice",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/02bae9c6010b/023-ev-every-time.png",
+     "frame_sha256": "ed0ed7d6680b25e0f0154e8ed7e2f942860ae0090f9e5caa1cd3180cffc2d451",
+     "captured_at_sec": 18.83,
+     "promised_subject": "AI chats on three days",
+     "promised_view": "facing the chat windows",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/02bae9c6010b/029-ev-twenty.png",
+     "frame_sha256": "e01e231f7a7f522aab9c36841eef8ffce1efe83d854be06cdc2f28c29384a54b",
+     "captured_at_sec": 24.19,
+     "promised_subject": "Hourglass's eleven skills",
+     "promised_view": "facing the grid of skill cards",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/02bae9c6010b/038-ev-human-version.png",
+     "frame_sha256": "e35e28711dc9677c0b9ff40fe12bc07dc77a0ca0ee84e595dd5abc2c81484a30",
+     "captured_at_sec": 35.31,
+     "promised_subject": "an AI-drafted email",
+     "promised_view": "reading the draft",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/02bae9c6010b/055-ev-copy-tags.png",
+     "frame_sha256": "d3d23e8f25c2201b13e5fc5ab6ca8b6d1d053fc6291838b2be3d7458c7b989eb",
+     "captured_at_sec": 48.27,
+     "promised_subject": "a competitor's path to a sale",
+     "promised_view": "looking down at the map",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/02bae9c6010b/064-ev-three-runs.png",
+     "frame_sha256": "8a2727ee5fc46cb1c4db69c42b2d67f9078cab84bfce4c77f2fa1d601cf76043",
+     "captured_at_sec": 57.87,
+     "promised_subject": "a weekly report folding into a skill",
+     "promised_view": "facing the skill card and the team",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/02bae9c6010b/072-ev-ai-native.png",
+     "frame_sha256": "60049b535a22741deb48d183c9f13873cbc4ba68df15c7053507c6686bc84842",
+     "captured_at_sec": 64.83,
+     "promised_subject": "the team's skills building into a tower",
+     "promised_view": "facing the tower as it builds",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/02bae9c6010b/086-ev-fact3.png",
+     "frame_sha256": "2b1edc9c9527828d320f2604373cfe4e24e797ff926edf0544060575ac88ad40",
+     "captured_at_sec": 70.99,
+     "promised_subject": "how to get them",
+     "promised_view": "facing four setup facts",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/02bae9c6010b/090-end-card.png",
+     "frame_sha256": "0ef12f52eb84f19c51b094986503f948ad573898d5f9eaefabce96a4cbf78e95",
+     "captured_at_sec": 83.33,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    }
+   ]
+  },
+  {
+   "frames_inputs_sha256": "b83aa29e9610b24efb4b6691b5e8f53c9b5b134266b7f2b8d481e4b63799c248",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/b83aa29e9610/010-ev-zero.png",
+     "frame_sha256": "c459d836b02cb2ff78930e2bd931a6dbe14e6d93e81dc704d9ddffada3a1e5c9",
+     "captured_at_sec": 6.83,
+     "promised_subject": "an invoice line for AI skills setup",
+     "promised_view": "reading the invoice",
+     "verdict": "delivered",
+     "image_shows": "The invoice from Hourglass AI with 'AI skills setup', playbooks and training at $X,XXX and total $XX,XXX, all struck through, a green FREE stamp across it and '$0' under the total.",
+     "reviewed_by": "operator agent (Claude), 2026-11-15; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/b83aa29e9610/023-ev-every-time.png",
+     "frame_sha256": "ed0ed7d6680b25e0f0154e8ed7e2f942860ae0090f9e5caa1cd3180cffc2d451",
+     "captured_at_sec": 18.83,
+     "promised_subject": "AI chats on three days",
+     "promised_view": "facing the chat windows",
+     "verdict": "delivered",
+     "image_shows": "Monday/Tuesday/Wednesday chats with the same instructions dimmed behind a green 'SKILL · Client update · Your way, every time' card.",
+     "reviewed_by": "operator agent (Claude), 2026-11-15; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/b83aa29e9610/029-ev-twenty.png",
+     "frame_sha256": "e01e231f7a7f522aab9c36841eef8ffce1efe83d854be06cdc2f28c29384a54b",
+     "captured_at_sec": 24.19,
+     "promised_subject": "Hourglass's eleven skills",
+     "promised_view": "facing the grid of skill cards",
+     "verdict": "delivered",
+     "image_shows": "HOURGLASS pill above an ordered two-column grid of eleven named skills (Funnel teardown, Sound less like AI and Skill maker highlighted), '11 SKILLS · AS LISTED 10 NOV 2026', 'Built from AI work at 20+ companies'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-15; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/b83aa29e9610/038-ev-human-version.png",
+     "frame_sha256": "e35e28711dc9677c0b9ff40fe12bc07dc77a0ca0ee84e595dd5abc2c81484a30",
+     "captured_at_sec": 35.31,
+     "promised_subject": "an AI-drafted email",
+     "promised_view": "reading the draft",
+     "verdict": "delivered",
+     "image_shows": "Header '1 · Sound less like AI · SKILL 1 OF 3 SHOWN'; an AI draft with four giveaway lines highlighted and struck through; a paper card 'Sounds like a person: Quick update: the report lands Friday. Shout if you need it sooner.'",
+     "reviewed_by": "operator agent (Claude), 2026-11-15; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/b83aa29e9610/055-ev-copy-tags.png",
+     "frame_sha256": "d3d23e8f25c2201b13e5fc5ab6ca8b6d1d053fc6291838b2be3d7458c7b989eb",
+     "captured_at_sec": 48.27,
+     "promised_subject": "a competitor's path to a sale",
+     "promised_view": "looking down at the map",
+     "verdict": "delivered",
+     "image_shows": "Header '2 · Funnel teardown'; competitor.com.au card above the path AD → PAGE → CALL → DEAL; AD and CALL lit with WORTH COPYING tags, PAGE and DEAL greyed out.",
+     "reviewed_by": "operator agent (Claude), 2026-11-15; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/b83aa29e9610/064-ev-three-runs.png",
+     "frame_sha256": "8a2727ee5fc46cb1c4db69c42b2d67f9078cab84bfce4c77f2fa1d601cf76043",
+     "captured_at_sec": 57.87,
+     "promised_subject": "a weekly report folding into a skill",
+     "promised_view": "facing the skill card and the team",
+     "verdict": "delivered",
+     "image_shows": "Header '3 · Skill maker'; green 'SKILL · Weekly report · 5 steps · same every time' card above three teammates, each with a matching report.",
+     "reviewed_by": "operator agent (Claude), 2026-11-15; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/b83aa29e9610/072-ev-ai-native.png",
+     "frame_sha256": "60049b535a22741deb48d183c9f13873cbc4ba68df15c7053507c6686bc84842",
+     "captured_at_sec": 64.83,
+     "promised_subject": "the team's skills building into a tower",
+     "promised_view": "facing the tower as it builds",
+     "verdict": "delivered",
+     "image_shows": "Six skill blocks stacked into a tower on a base, a green VALUE bar risen beside it, an 'AI-native' plaque crowning the top.",
+     "reviewed_by": "operator agent (Claude), 2026-11-15; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/b83aa29e9610/086-ev-fact3.png",
+     "frame_sha256": "2b1edc9c9527828d320f2604373cfe4e24e797ff926edf0544060575ac88ad40",
+     "captured_at_sec": 70.99,
+     "promised_subject": "how to get them",
+     "promised_view": "facing four setup facts",
+     "verdict": "delivered",
+     "image_shows": "Four setup facts lit: 'Claude or ChatGPT' with the Claude and ChatGPT marks, 'About 2 minutes', 'No code', 'Free with a work email'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-15; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/b83aa29e9610/090-end-card.png",
+     "frame_sha256": "0ef12f52eb84f19c51b094986503f948ad573898d5f9eaefabce96a4cbf78e95",
+     "captured_at_sec": 83.33,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field",
+     "verdict": "delivered",
+     "image_shows": "End card: hourglass ai wordmark, 'Which job would you turn into a skill first? Tell us below.', '11 free AI skills · THEHOURGLASS.AI/OPEN-SAUCE', sources, music and mark credits.",
+     "reviewed_by": "operator agent (Claude), 2026-11-15; agent verdict from the landing frame, not human approval"
+    }
+   ]
+  },
+  {
+   "frames_inputs_sha256": "b818bfc607dfef451fbceadd2393c50ac3bbfb5202956d065a72c5dfc306c08e",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/b818bfc607df/014-ev-free-stamp.png",
+     "frame_sha256": "52dd641a622bd1f14a2e374dd0f72957ddc7cb62a3206baff9ed354678d851b6",
+     "captured_at_sec": 7.15,
+     "promised_subject": "the AI skills the company runs on",
+     "promised_view": "close on the live stack of skill cards",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S1b",
+     "frame": "qa/frames/b818bfc607df/026-ev-no-eng.png",
+     "frame_sha256": "1a3a4462019822c3039c3e96605d4e5fc20b6b50ee638f8719746ff1428d85f5",
+     "captured_at_sec": 13.55,
+     "promised_subject": "what 20+ companies taught Hourglass",
+     "promised_view": "facing the stack as industries pour in",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/b818bfc607df/043-ev-every-time.png",
+     "frame_sha256": "76089fdb97559b79a20471d9647907d49f768df68bc2b9aa1ecc2ceec072b679",
+     "captured_at_sec": 24.99,
+     "promised_subject": "a new AI chat",
+     "promised_view": "facing the chat window",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/b818bfc607df/055-ev-three.png",
+     "frame_sha256": "a20ff0bc643306f592038012eb937c0f5219a7dc68caf0025fd8d2d6003a0cec",
+     "captured_at_sec": 30.829,
+     "promised_subject": "Hourglass's eleven skills",
+     "promised_view": "facing the grid of skill cards",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/b818bfc607df/064-ev-human-version.png",
+     "frame_sha256": "1ea9ad393cdb4572ddf9aca26c9d359d30d417ea3f4178447b61d6ee933b4586",
+     "captured_at_sec": 39.55,
+     "promised_subject": "an AI-drafted email",
+     "promised_view": "reading the draft",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/b818bfc607df/082-ev-copy-tags.png",
+     "frame_sha256": "c5d5221b624d2e9e1666f3df347e1cc1c3d87cb1f671e6853458f55b3e423cd3",
+     "captured_at_sec": 52.35,
+     "promised_subject": "a competitor's path to a sale",
+     "promised_view": "looking down at the map",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/b818bfc607df/091-ev-three-runs.png",
+     "frame_sha256": "5863f3a57b5653f3b15a4814892b6fbe5192407a52574e7b87529a19fc9b542a",
+     "captured_at_sec": 62.03,
+     "promised_subject": "a weekly report folding into a skill",
+     "promised_view": "facing the skill card and the team",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/b818bfc607df/099-ev-ai-native.png",
+     "frame_sha256": "6565188964e3df986e9747d160a04179cd27917eb5e92fe9c314047718f7f4ac",
+     "captured_at_sec": 68.68,
+     "promised_subject": "the team's skills building into a tower",
+     "promised_view": "facing the tower as it builds",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/b818bfc607df/110-ev-fact2.png",
+     "frame_sha256": "dbbfb03dfa7e96d56eff4696f43aa6bf78280ba02ec1f7a4aa09d2056625cf91",
+     "captured_at_sec": 73.72,
+     "promised_subject": "how to get them",
+     "promised_view": "facing four setup facts",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/b818bfc607df/114-end-card.png",
+     "frame_sha256": "366ca3a8243263228bf06b45139082850d4517a8518ad336f007e50542c3e131",
+     "captured_at_sec": 85.82,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    }
+   ]
+  },
+  {
+   "frames_inputs_sha256": "4ff4f52d5bb2d50aa46c34b0163f11ceddd2c9cb0e4b3eb26b0a0f2aabf48291",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/4ff4f52d5bb2/014-ev-free-stamp.png",
+     "frame_sha256": "52dd641a622bd1f14a2e374dd0f72957ddc7cb62a3206baff9ed354678d851b6",
+     "captured_at_sec": 7.15,
+     "promised_subject": "the AI skills the company runs on",
+     "promised_view": "close on the live stack of skill cards",
+     "verdict": "delivered",
+     "image_shows": "Close on six skill cards under 'THE AI SKILLS OUR COMPANY RUNS ON', all lit green; a large tilted FREE stamp across the middle rows (price tags already torn away) and 'AI Open Sauce' beneath.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S1b",
+     "frame": "qa/frames/4ff4f52d5bb2/026-ev-no-eng.png",
+     "frame_sha256": "1a3a4462019822c3039c3e96605d4e5fc20b6b50ee638f8719746ff1428d85f5",
+     "captured_at_sec": 13.55,
+     "promised_subject": "what 20+ companies taught Hourglass",
+     "promised_view": "facing the stack as industries pour in",
+     "verdict": "delivered",
+     "image_shows": "'WHAT WE'VE LEARNED' over a large '20+' and 'COMPANIES, MANY INDUSTRIES'; below, the 'YOUR TEAM'S AI' window reading '✓ Skills added' with an amber 'NO ENGINEERS NEEDED' stamp. The industry chips have already poured into the stack by this landing.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/4ff4f52d5bb2/043-ev-every-time.png",
+     "frame_sha256": "76089fdb97559b79a20471d9647907d49f768df68bc2b9aa1ecc2ceec072b679",
+     "captured_at_sec": 24.99,
+     "promised_subject": "a new AI chat",
+     "promised_view": "facing the chat window",
+     "verdict": "delivered",
+     "image_shows": "A green 'SKILL · Client update · Your way, every time' card over the dimmed AI chat window (NEW CHAT, + New chat) and a dimmed 'STARTS FROM SCRATCH' tag.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/4ff4f52d5bb2/055-ev-three.png",
+     "frame_sha256": "a20ff0bc643306f592038012eb937c0f5219a7dc68caf0025fd8d2d6003a0cec",
+     "captured_at_sec": 30.829,
+     "promised_subject": "Hourglass's eleven skills",
+     "promised_view": "facing the grid of skill cards",
+     "verdict": "delivered",
+     "image_shows": "HOURGLASS pill over the two-column grid of eleven named skills; Sound less like AI, Funnel teardown and Skill maker outlined with badges 1, 2, 3 while the rest dim; '11 SKILLS · AS LISTED 10 NOV 2026', a playbooks row and dashed 'MORE ON THE WAY' slots.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/4ff4f52d5bb2/064-ev-human-version.png",
+     "frame_sha256": "1ea9ad393cdb4572ddf9aca26c9d359d30d417ea3f4178447b61d6ee933b4586",
+     "captured_at_sec": 39.55,
+     "promised_subject": "an AI-drafted email",
+     "promised_view": "reading the draft",
+     "verdict": "delivered",
+     "image_shows": "Header '1 · Sound less like AI · SKILL 1 OF 3 SHOWN'; an AI draft with four giveaway lines highlighted and struck through, and a paper card 'SOUNDS LIKE A PERSON: Quick update: the report lands Friday. Shout if you need it sooner.'",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/4ff4f52d5bb2/082-ev-copy-tags.png",
+     "frame_sha256": "c5d5221b624d2e9e1666f3df347e1cc1c3d87cb1f671e6853458f55b3e423cd3",
+     "captured_at_sec": 52.35,
+     "promised_subject": "a competitor's path to a sale",
+     "promised_view": "looking down at the map",
+     "verdict": "delivered",
+     "image_shows": "Header '2 · Funnel teardown'; a competitor.com.au site card above an AD → PAGE → CALL → DEAL path, AD and CALL tagged WORTH COPYING with PAGE and DEAL dimmed.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/4ff4f52d5bb2/091-ev-three-runs.png",
+     "frame_sha256": "5863f3a57b5653f3b15a4814892b6fbe5192407a52574e7b87529a19fc9b542a",
+     "captured_at_sec": 62.03,
+     "promised_subject": "a weekly report folding into a skill",
+     "promised_view": "facing the skill card and the team",
+     "verdict": "delivered",
+     "image_shows": "Header '3 · Skill maker'; a green 'Weekly report · 5 steps · same every time' skill card, three teammates and three matching report sheets with 'SAME EVERY TIME'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/4ff4f52d5bb2/099-ev-ai-native.png",
+     "frame_sha256": "6565188964e3df986e9747d160a04179cd27917eb5e92fe9c314047718f7f4ac",
+     "captured_at_sec": 68.68,
+     "promised_subject": "the team's skills building into a tower",
+     "promised_view": "facing the tower as it builds",
+     "verdict": "delivered",
+     "image_shows": "Six named skill blocks stacked into a tower on a shelf beside a full VALUE meter, topped by the 'AI-native' label.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/4ff4f52d5bb2/110-ev-fact2.png",
+     "frame_sha256": "dbbfb03dfa7e96d56eff4696f43aa6bf78280ba02ec1f7a4aa09d2056625cf91",
+     "captured_at_sec": 73.72,
+     "promised_subject": "how to get them",
+     "promised_view": "facing three setup facts",
+     "verdict": "delivered",
+     "image_shows": "Three setup facts: 'Claude or ChatGPT · ADD THEM ONCE' with both product marks, 'About 2 minutes · TO SET UP', 'Free with a work email · GOOGLE OR MICROSOFT'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/4ff4f52d5bb2/114-end-card.png",
+     "frame_sha256": "366ca3a8243263228bf06b45139082850d4517a8518ad336f007e50542c3e131",
+     "captured_at_sec": 85.82,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field",
+     "verdict": "delivered",
+     "image_shows": "End card: 'hourglass ai' wordmark, 'Which job would you turn into a skill first? Tell us below.', a green 'AI Open Sauce · free · THEHOURGLASS.AI/OPEN-SAUCE' panel and four credit lines.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    }
+   ]
+  },
+  {
+   "frames_inputs_sha256": "2fbef50183c6c1e0611a689871e43632adacb597e1685240f212260284091c01",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/2fbef50183c6/014-ev-free-stamp.png",
+     "frame_sha256": "f54bff734ecaa4eabb4164421059f7c258771502177afd3cc3b2cc8a9ff2f67d",
+     "captured_at_sec": 7.15,
+     "promised_subject": "the AI skills the company runs on",
+     "promised_view": "close on the live stack of skill cards",
+     "verdict": "delivered",
+     "image_shows": "Close on six skill cards under 'THE AI SKILLS OUR COMPANY RUNS ON', all lit green; a large tilted FREE stamp across the middle rows (price tags already torn away) and 'AI Open Sauce' beneath.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S1b",
+     "frame": "qa/frames/2fbef50183c6/026-ev-no-eng.png",
+     "frame_sha256": "5d1a07db480788595edb21bbfdc04cf55440f695ef12117b4740d0a7cd7f9cbe",
+     "captured_at_sec": 13.55,
+     "promised_subject": "what 20+ companies taught Hourglass",
+     "promised_view": "facing the stack as industries pour in",
+     "verdict": "delivered",
+     "image_shows": "'WHAT WE'VE LEARNED' over a large '20+' and 'COMPANIES, MANY INDUSTRIES'; below, the 'YOUR TEAM'S AI' window reading '✓ Skills added' with an amber 'NO ENGINEERS NEEDED' stamp. The industry chips have already poured into the stack by this landing.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/2fbef50183c6/043-ev-every-time.png",
+     "frame_sha256": "76089fdb97559b79a20471d9647907d49f768df68bc2b9aa1ecc2ceec072b679",
+     "captured_at_sec": 24.99,
+     "promised_subject": "a new AI chat",
+     "promised_view": "facing the chat window",
+     "verdict": "delivered",
+     "image_shows": "A green 'SKILL · Client update · Your way, every time' card over the dimmed AI chat window (NEW CHAT, + New chat) and a dimmed 'STARTS FROM SCRATCH' tag.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/2fbef50183c6/055-ev-three.png",
+     "frame_sha256": "a20ff0bc643306f592038012eb937c0f5219a7dc68caf0025fd8d2d6003a0cec",
+     "captured_at_sec": 30.829,
+     "promised_subject": "Hourglass's eleven skills",
+     "promised_view": "facing the grid of skill cards",
+     "verdict": "delivered",
+     "image_shows": "HOURGLASS pill over the two-column grid of eleven named skills; Sound less like AI, Funnel teardown and Skill maker outlined with badges 1, 2, 3 while the rest dim; '11 SKILLS · AS LISTED 10 NOV 2026', a playbooks row and dashed 'MORE ON THE WAY' slots.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/2fbef50183c6/064-ev-human-version.png",
+     "frame_sha256": "1ea9ad393cdb4572ddf9aca26c9d359d30d417ea3f4178447b61d6ee933b4586",
+     "captured_at_sec": 39.55,
+     "promised_subject": "an AI-drafted email",
+     "promised_view": "reading the draft",
+     "verdict": "delivered",
+     "image_shows": "Header '1 · Sound less like AI · SKILL 1 OF 3 SHOWN'; an AI draft with four giveaway lines highlighted and struck through, and a paper card 'SOUNDS LIKE A PERSON: Quick update: the report lands Friday. Shout if you need it sooner.'",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/2fbef50183c6/082-ev-copy-tags.png",
+     "frame_sha256": "c5d5221b624d2e9e1666f3df347e1cc1c3d87cb1f671e6853458f55b3e423cd3",
+     "captured_at_sec": 52.35,
+     "promised_subject": "a competitor's path to a sale",
+     "promised_view": "looking down at the map",
+     "verdict": "delivered",
+     "image_shows": "Header '2 · Funnel teardown'; a competitor.com.au site card above an AD → PAGE → CALL → DEAL path, AD and CALL tagged WORTH COPYING with PAGE and DEAL dimmed.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/2fbef50183c6/091-ev-three-runs.png",
+     "frame_sha256": "5863f3a57b5653f3b15a4814892b6fbe5192407a52574e7b87529a19fc9b542a",
+     "captured_at_sec": 62.03,
+     "promised_subject": "a weekly report folding into a skill",
+     "promised_view": "facing the skill card and the team",
+     "verdict": "delivered",
+     "image_shows": "Header '3 · Skill maker'; a green 'Weekly report · 5 steps · same every time' skill card, three teammates and three matching report sheets with 'SAME EVERY TIME'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/2fbef50183c6/099-ev-ai-native.png",
+     "frame_sha256": "6565188964e3df986e9747d160a04179cd27917eb5e92fe9c314047718f7f4ac",
+     "captured_at_sec": 68.68,
+     "promised_subject": "the team's skills building into a tower",
+     "promised_view": "facing the tower as it builds",
+     "verdict": "delivered",
+     "image_shows": "Six named skill blocks stacked into a tower on a shelf beside a full VALUE meter, topped by the 'AI-native' label.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/2fbef50183c6/110-ev-fact2.png",
+     "frame_sha256": "dbbfb03dfa7e96d56eff4696f43aa6bf78280ba02ec1f7a4aa09d2056625cf91",
+     "captured_at_sec": 73.72,
+     "promised_subject": "how to get them",
+     "promised_view": "facing three setup facts",
+     "verdict": "delivered",
+     "image_shows": "Three setup facts: 'Claude or ChatGPT · ADD THEM ONCE' with both product marks, 'About 2 minutes · TO SET UP', 'Free with a work email · GOOGLE OR MICROSOFT'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/2fbef50183c6/114-end-card.png",
+     "frame_sha256": "366ca3a8243263228bf06b45139082850d4517a8518ad336f007e50542c3e131",
+     "captured_at_sec": 85.82,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field",
+     "verdict": "delivered",
+     "image_shows": "End card: 'hourglass ai' wordmark, 'Which job would you turn into a skill first? Tell us below.', a green 'AI Open Sauce · free · THEHOURGLASS.AI/OPEN-SAUCE' panel and four credit lines.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    }
+   ]
+  },
+  {
+   "frames_inputs_sha256": "b6be1eef91e4444331a85121c782ed9ef1576018580d629989a506c9951347d6",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/b6be1eef91e4/014-ev-free-stamp.png",
+     "frame_sha256": "f54bff734ecaa4eabb4164421059f7c258771502177afd3cc3b2cc8a9ff2f67d",
+     "captured_at_sec": 7.15,
+     "promised_subject": "the AI skills the company runs on",
+     "promised_view": "close on the live stack of skill cards",
+     "verdict": "delivered",
+     "image_shows": "Close on six skill cards under 'THE AI SKILLS OUR COMPANY RUNS ON', all lit green; a large tilted FREE stamp across the middle rows (price tags already torn away) and 'AI Open Sauce' beneath.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S1b",
+     "frame": "qa/frames/b6be1eef91e4/026-ev-no-eng.png",
+     "frame_sha256": "5d1a07db480788595edb21bbfdc04cf55440f695ef12117b4740d0a7cd7f9cbe",
+     "captured_at_sec": 13.55,
+     "promised_subject": "what 20+ companies taught Hourglass",
+     "promised_view": "facing the stack as industries pour in",
+     "verdict": "delivered",
+     "image_shows": "'WHAT WE'VE LEARNED' over a large '20+' and 'COMPANIES, MANY INDUSTRIES'; below, the 'YOUR TEAM'S AI' window reading '✓ Skills added' with an amber 'NO ENGINEERS NEEDED' stamp. The industry chips have already poured into the stack by this landing.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/b6be1eef91e4/043-ev-every-time.png",
+     "frame_sha256": "76089fdb97559b79a20471d9647907d49f768df68bc2b9aa1ecc2ceec072b679",
+     "captured_at_sec": 24.99,
+     "promised_subject": "a new AI chat",
+     "promised_view": "facing the chat window",
+     "verdict": "delivered",
+     "image_shows": "A green 'SKILL · Client update · Your way, every time' card over the dimmed AI chat window (NEW CHAT, + New chat) and a dimmed 'STARTS FROM SCRATCH' tag.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/b6be1eef91e4/055-ev-three.png",
+     "frame_sha256": "a20ff0bc643306f592038012eb937c0f5219a7dc68caf0025fd8d2d6003a0cec",
+     "captured_at_sec": 30.829,
+     "promised_subject": "Hourglass's eleven skills",
+     "promised_view": "facing the grid of skill cards",
+     "verdict": "delivered",
+     "image_shows": "HOURGLASS pill over the two-column grid of eleven named skills; Sound less like AI, Funnel teardown and Skill maker outlined with badges 1, 2, 3 while the rest dim; '11 SKILLS · AS LISTED 10 NOV 2026', a playbooks row and dashed 'MORE ON THE WAY' slots.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/b6be1eef91e4/064-ev-human-version.png",
+     "frame_sha256": "1ea9ad393cdb4572ddf9aca26c9d359d30d417ea3f4178447b61d6ee933b4586",
+     "captured_at_sec": 39.55,
+     "promised_subject": "an AI-drafted email",
+     "promised_view": "reading the draft",
+     "verdict": "delivered",
+     "image_shows": "Header '1 · Sound less like AI · SKILL 1 OF 3 SHOWN'; an AI draft with four giveaway lines highlighted and struck through, and a paper card 'SOUNDS LIKE A PERSON: Quick update: the report lands Friday. Shout if you need it sooner.'",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/b6be1eef91e4/082-ev-copy-tags.png",
+     "frame_sha256": "c5d5221b624d2e9e1666f3df347e1cc1c3d87cb1f671e6853458f55b3e423cd3",
+     "captured_at_sec": 52.35,
+     "promised_subject": "a competitor's path to a sale",
+     "promised_view": "looking down at the map",
+     "verdict": "delivered",
+     "image_shows": "Header '2 · Funnel teardown'; a competitor.com.au site card above an AD → PAGE → CALL → DEAL path, AD and CALL tagged WORTH COPYING with PAGE and DEAL dimmed.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/b6be1eef91e4/091-ev-three-runs.png",
+     "frame_sha256": "5863f3a57b5653f3b15a4814892b6fbe5192407a52574e7b87529a19fc9b542a",
+     "captured_at_sec": 62.03,
+     "promised_subject": "a weekly report folding into a skill",
+     "promised_view": "facing the skill card and the team",
+     "verdict": "delivered",
+     "image_shows": "Header '3 · Skill maker'; a green 'Weekly report · 5 steps · same every time' skill card, three teammates and three matching report sheets with 'SAME EVERY TIME'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/b6be1eef91e4/099-ev-ai-native.png",
+     "frame_sha256": "6565188964e3df986e9747d160a04179cd27917eb5e92fe9c314047718f7f4ac",
+     "captured_at_sec": 68.68,
+     "promised_subject": "the team's skills building into a tower",
+     "promised_view": "facing the tower as it builds",
+     "verdict": "delivered",
+     "image_shows": "Six named skill blocks stacked into a tower on a shelf beside a full VALUE meter, topped by the 'AI-native' label.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/b6be1eef91e4/110-ev-fact2.png",
+     "frame_sha256": "dbbfb03dfa7e96d56eff4696f43aa6bf78280ba02ec1f7a4aa09d2056625cf91",
+     "captured_at_sec": 73.72,
+     "promised_subject": "how to get them",
+     "promised_view": "facing three setup facts",
+     "verdict": "delivered",
+     "image_shows": "Three setup facts: 'Claude or ChatGPT · ADD THEM ONCE' with both product marks, 'About 2 minutes · TO SET UP', 'Free with a work email · GOOGLE OR MICROSOFT'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/b6be1eef91e4/114-end-card.png",
+     "frame_sha256": "366ca3a8243263228bf06b45139082850d4517a8518ad336f007e50542c3e131",
+     "captured_at_sec": 85.82,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field",
+     "verdict": "delivered",
+     "image_shows": "End card: 'hourglass ai' wordmark, 'Which job would you turn into a skill first? Tell us below.', a green 'AI Open Sauce · free · THEHOURGLASS.AI/OPEN-SAUCE' panel and four credit lines.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    }
+   ]
+  },
+  {
+   "frames_inputs_sha256": "ed37a3285829c7e94a2d2a250de5c9058ad12d24cebea344e9d4230c9bd8d709",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/ed37a3285829/014-ev-free-stamp.png",
+     "frame_sha256": "18c2001b66ff3bb504eb0f3075a624ac5a89f5300ae1dc89643b5b9d355e0d0d",
+     "captured_at_sec": 7.15,
+     "promised_subject": "the AI skills the company runs on",
+     "promised_view": "close on the live stack of skill cards",
+     "verdict": "delivered",
+     "image_shows": "Close on six skill cards under 'THE AI SKILLS OUR COMPANY RUNS ON', all lit green; a large tilted FREE stamp across the middle rows (price tags already torn away) and 'AI Open Sauce' beneath.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S1b",
+     "frame": "qa/frames/ed37a3285829/026-ev-no-eng.png",
+     "frame_sha256": "5d1a07db480788595edb21bbfdc04cf55440f695ef12117b4740d0a7cd7f9cbe",
+     "captured_at_sec": 13.55,
+     "promised_subject": "what 20+ companies taught Hourglass",
+     "promised_view": "facing the stack as industries pour in",
+     "verdict": "delivered",
+     "image_shows": "'WHAT WE'VE LEARNED' over a large '20+' and 'COMPANIES, MANY INDUSTRIES'; below, the 'YOUR TEAM'S AI' window reading '✓ Skills added' with an amber 'NO ENGINEERS NEEDED' stamp. The industry chips have already poured into the stack by this landing.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/ed37a3285829/043-ev-every-time.png",
+     "frame_sha256": "76089fdb97559b79a20471d9647907d49f768df68bc2b9aa1ecc2ceec072b679",
+     "captured_at_sec": 24.99,
+     "promised_subject": "a new AI chat",
+     "promised_view": "facing the chat window",
+     "verdict": "delivered",
+     "image_shows": "A green 'SKILL · Client update · Your way, every time' card over the dimmed AI chat window (NEW CHAT, + New chat) and a dimmed 'STARTS FROM SCRATCH' tag.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/ed37a3285829/055-ev-three.png",
+     "frame_sha256": "a20ff0bc643306f592038012eb937c0f5219a7dc68caf0025fd8d2d6003a0cec",
+     "captured_at_sec": 30.829,
+     "promised_subject": "Hourglass's eleven skills",
+     "promised_view": "facing the grid of skill cards",
+     "verdict": "delivered",
+     "image_shows": "HOURGLASS pill over the two-column grid of eleven named skills; Sound less like AI, Funnel teardown and Skill maker outlined with badges 1, 2, 3 while the rest dim; '11 SKILLS · AS LISTED 10 NOV 2026', a playbooks row and dashed 'MORE ON THE WAY' slots.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/ed37a3285829/064-ev-human-version.png",
+     "frame_sha256": "1ea9ad393cdb4572ddf9aca26c9d359d30d417ea3f4178447b61d6ee933b4586",
+     "captured_at_sec": 39.55,
+     "promised_subject": "an AI-drafted email",
+     "promised_view": "reading the draft",
+     "verdict": "delivered",
+     "image_shows": "Header '1 · Sound less like AI · SKILL 1 OF 3 SHOWN'; an AI draft with four giveaway lines highlighted and struck through, and a paper card 'SOUNDS LIKE A PERSON: Quick update: the report lands Friday. Shout if you need it sooner.'",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/ed37a3285829/082-ev-copy-tags.png",
+     "frame_sha256": "c5d5221b624d2e9e1666f3df347e1cc1c3d87cb1f671e6853458f55b3e423cd3",
+     "captured_at_sec": 52.35,
+     "promised_subject": "a competitor's path to a sale",
+     "promised_view": "looking down at the map",
+     "verdict": "delivered",
+     "image_shows": "Header '2 · Funnel teardown'; a competitor.com.au site card above an AD → PAGE → CALL → DEAL path, AD and CALL tagged WORTH COPYING with PAGE and DEAL dimmed.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/ed37a3285829/091-ev-three-runs.png",
+     "frame_sha256": "5863f3a57b5653f3b15a4814892b6fbe5192407a52574e7b87529a19fc9b542a",
+     "captured_at_sec": 62.03,
+     "promised_subject": "a weekly report folding into a skill",
+     "promised_view": "facing the skill card and the team",
+     "verdict": "delivered",
+     "image_shows": "Header '3 · Skill maker'; a green 'Weekly report · 5 steps · same every time' skill card, three teammates and three matching report sheets with 'SAME EVERY TIME'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/ed37a3285829/099-ev-ai-native.png",
+     "frame_sha256": "6565188964e3df986e9747d160a04179cd27917eb5e92fe9c314047718f7f4ac",
+     "captured_at_sec": 68.68,
+     "promised_subject": "the team's skills building into a tower",
+     "promised_view": "facing the tower as it builds",
+     "verdict": "delivered",
+     "image_shows": "Six named skill blocks stacked into a tower on a shelf beside a full VALUE meter, topped by the 'AI-native' label.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/ed37a3285829/110-ev-fact2.png",
+     "frame_sha256": "dbbfb03dfa7e96d56eff4696f43aa6bf78280ba02ec1f7a4aa09d2056625cf91",
+     "captured_at_sec": 73.72,
+     "promised_subject": "how to get them",
+     "promised_view": "facing three setup facts",
+     "verdict": "delivered",
+     "image_shows": "Three setup facts: 'Claude or ChatGPT · ADD THEM ONCE' with both product marks, 'About 2 minutes · TO SET UP', 'Free with a work email · GOOGLE OR MICROSOFT'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/ed37a3285829/114-end-card.png",
+     "frame_sha256": "366ca3a8243263228bf06b45139082850d4517a8518ad336f007e50542c3e131",
+     "captured_at_sec": 85.82,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field",
+     "verdict": "delivered",
+     "image_shows": "End card: 'hourglass ai' wordmark, 'Which job would you turn into a skill first? Tell us below.', a green 'AI Open Sauce · free · THEHOURGLASS.AI/OPEN-SAUCE' panel and four credit lines.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    }
+   ]
+  }
+ ]
+}

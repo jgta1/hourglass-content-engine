@@ -1,0 +1,435 @@
+{
+ "project_id": "cadence-ai-native-r2",
+ "timing_source": "assets/audio/generated/word-timings-take-b-ending-pickup-01.json (Take B provider alignment (original take, plus the ending pickup's own provider alignment from 81.34 s)) + 0.15 s placement offset. Narration placed whole.",
+ "duration_sec": 95.53,
+ "narration_placement": {
+  "file": "assets/audio/generated/narration-take-b-ending-pickup-01.mp3",
+  "data_start": 0.15,
+  "data_media_start": 0,
+  "data_duration": 92.58
+ },
+ "captions": [
+  {
+   "text": "A billion-dollar / property pipeline,",
+   "start": 0.15,
+   "end": 2.35
+  },
+  {
+   "text": "run by thirty-six people.",
+   "start": 2.35,
+   "end": 4.51
+  },
+  {
+   "text": "At kickoff, five / of them used AI.",
+   "start": 4.51,
+   "end": 7.39
+  },
+  {
+   "text": "Seven weeks later, / most of the office did,",
+   "start": 7.39,
+   "end": 9.83
+  },
+  {
+   "text": "and people who'd / never coded",
+   "start": 9.83,
+   "end": 11.27
+  },
+  {
+   "text": "were building / their own tools.",
+   "start": 11.27,
+   "end": 13.27
+  },
+  {
+   "text": "Here's exactly / what Hourglass did.",
+   "start": 13.27,
+   "end": 15.75
+  },
+  {
+   "text": "Cadence Property / Group, in Melbourne,",
+   "start": 15.75,
+   "end": 17.79
+  },
+  {
+   "text": "was buried in reporting, / compliance and presentations.",
+   "start": 17.79,
+   "end": 21.47
+  },
+  {
+   "text": "Its team used AI / like, in their words,",
+   "start": 21.47,
+   "end": 24.47
+  },
+  {
+   "text": "\"a glorified Google / search engine\".",
+   "start": 24.47,
+   "end": 27.03
+  },
+  {
+   "text": "As their operations / manager put it:",
+   "start": 27.03,
+   "end": 29.03
+  },
+  {
+   "text": "\"We're not software / engineers.\"",
+   "start": 29.03,
+   "end": 31.35
+  },
+  {
+   "text": "First, Hourglass / took one job:",
+   "start": 31.35,
+   "end": 33.83
+  },
+  {
+   "text": "the executive / assistants' inboxes.",
+   "start": 33.83,
+   "end": 36.31
+  },
+  {
+   "text": "The AI only labelled / mail at first,",
+   "start": 36.31,
+   "end": 38.83
+  },
+  {
+   "text": "until it sorted it the / way the assistants would.",
+   "start": 38.83,
+   "end": 41.43
+  },
+  {
+   "text": "Then it drafted replies,",
+   "start": 41.43,
+   "end": 43.15
+  },
+  {
+   "text": "but it never / sends or deletes.",
+   "start": 43.15,
+   "end": 45.51
+  },
+  {
+   "text": "In one week, it sorted",
+   "start": 45.51,
+   "end": 46.95
+  },
+  {
+   "text": "more than three and a / half thousand emails.",
+   "start": 46.95,
+   "end": 50.07
+  },
+  {
+   "text": "Second, a company brain.",
+   "start": 50.07,
+   "end": 52.23
+  },
+  {
+   "text": "It reads Cadence's / SharePoint and email,",
+   "start": 52.23,
+   "end": 54.67
+  },
+  {
+   "text": "and it's backed up to / Cadence's own GitHub.",
+   "start": 54.67,
+   "end": 57.67
+  },
+  {
+   "text": "Third, shared / skills for jobs like",
+   "start": 57.67,
+   "end": 59.99
+  },
+  {
+   "text": "sign-off sheets and / drawdown notices.",
+   "start": 59.99,
+   "end": 62.87
+  },
+  {
+   "text": "Fourth, training, and a working / session every fortnight,",
+   "start": 62.87,
+   "end": 66.55
+  },
+  {
+   "text": "so the team could / build on top.",
+   "start": 66.55,
+   "end": 68.87
+  },
+  {
+   "text": "Then the team / started building.",
+   "start": 68.87,
+   "end": 71.11
+  },
+  {
+   "text": "Someone in finance / who'd never coded",
+   "start": 71.11,
+   "end": 73.11
+  },
+  {
+   "text": "built websites for / the team's numbers.",
+   "start": 73.11,
+   "end": 75.43
+  },
+  {
+   "text": "A new deal sets itself / up from one email.",
+   "start": 75.43,
+   "end": 78.67
+  },
+  {
+   "text": "Presentations take half / the time, at least.",
+   "start": 78.67,
+   "end": 81.49
+  },
+  {
+   "text": "As their operations / manager says:",
+   "start": 81.49,
+   "end": 83.73
+  },
+  {
+   "text": "this space moves so fast,",
+   "start": 83.73,
+   "end": 85.65
+  },
+  {
+   "text": "you need to have / someone in your corner.",
+   "start": 85.65,
+   "end": 87.81
+  },
+  {
+   "text": "If your team still uses / AI as a search box,",
+   "start": 87.81,
+   "end": 90.97
+  },
+  {
+   "text": "talk to Hourglass.",
+   "start": 90.97,
+   "end": 92.63
+  }
+ ],
+ "events": [
+  {
+   "id": "ev-pipeline",
+   "visual_time_sec": 0.0,
+   "description": "Property tiles slide along the pipeline"
+  },
+  {
+   "id": "ev-1bn",
+   "visual_time_sec": 0.39,
+   "description": "$1bn stamps over the pipeline (word: billion-dollar)"
+  },
+  {
+   "id": "ev-1bn-land",
+   "visual_time_sec": 1.54,
+   "description": "$1bn lands as the count finishes"
+  },
+  {
+   "id": "ev-office",
+   "visual_time_sec": 2.35,
+   "description": "An office building rises at the end of the pipeline as the camera comes down to it (words: run by thirty-six)"
+  },
+  {
+   "id": "ev-inside",
+   "visual_time_sec": 3.51,
+   "description": "The facade lifts away: a side-on cut-away of four floors, 36 people working at their desks (word: people)"
+  },
+  {
+   "id": "ev-five-lit",
+   "visual_time_sec": 5.47,
+   "description": "Five people's screens light with AI (word: five)"
+  },
+  {
+   "id": "ev-flood",
+   "visual_time_sec": 8.47,
+   "description": "Most of the office lights up with AI (word: most)"
+  },
+  {
+   "id": "ev-tools",
+   "visual_time_sec": 11.51,
+   "description": "Tool icons pop above desks (word: building)"
+  },
+  {
+   "id": "ev-steps-preview",
+   "visual_time_sec": 13.27,
+   "description": "Four numbered steps appear above the office (word: Here's)"
+  },
+  {
+   "id": "ev-before",
+   "visual_time_sec": 15.75,
+   "description": "Cut: one worker side-on at their desk, monitor turned towards us (word: Cadence)"
+  },
+  {
+   "id": "ev-piles",
+   "visual_time_sec": 18.63,
+   "description": "Piles labelled reporting, compliance, presentations rise around the worker (word: reporting)"
+  },
+  {
+   "id": "ev-push",
+   "visual_time_sec": 21.47,
+   "description": "Camera pushes in to the worker's screen (words: Its team)"
+  },
+  {
+   "id": "ev-typing",
+   "visual_time_sec": 21.99,
+   "description": "The worker types 'drawdown notice template' into the AI chat, like a search (word: used)"
+  },
+  {
+   "id": "ev-results",
+   "visual_time_sec": 22.61,
+   "description": "The query jumps up into the chat; the AI answers with a list of links (word: AI)"
+  },
+  {
+   "id": "ev-tabs",
+   "visual_time_sec": 23.06,
+   "description": "Tab after tab opens over the answer: search results, a template, an explainer, a forum post"
+  },
+  {
+   "id": "ev-pullback",
+   "visual_time_sec": 23.72,
+   "description": "Camera pulls back out to the desk as the windows pile up"
+  },
+  {
+   "id": "ev-search",
+   "visual_time_sec": 24.47,
+   "description": "Search box with the quote 'a glorified Google search engine' (word: a glorified)"
+  },
+  {
+   "id": "ev-bury",
+   "visual_time_sec": 27.03,
+   "description": "More books land and cover the screen (words: As their operations manager put it)"
+  },
+  {
+   "id": "ev-not-engineers",
+   "visual_time_sec": 29.03,
+   "description": "Quote card: 'We're not software engineers.' (word: We're)"
+  },
+  {
+   "id": "ev-step1",
+   "visual_time_sec": 31.35,
+   "description": "Cut: step 1, the assistants' inbox (word: First)"
+  },
+  {
+   "id": "ev-inbox-fill",
+   "visual_time_sec": 33.83,
+   "description": "Emails arrive one by one in the assistants' inbox (words: the executive)"
+  },
+  {
+   "id": "ev-labels-wrong",
+   "visual_time_sec": 37.27,
+   "description": "Labels land, some in the wrong place (word: labelled)"
+  },
+  {
+   "id": "ev-label-corrected",
+   "visual_time_sec": 39.11,
+   "description": "Labels snap to the right folders (word: sorted)"
+  },
+  {
+   "id": "ev-draft-reply",
+   "visual_time_sec": 41.95,
+   "description": "The inbox gives way to a reply being drafted, tagged DRAFTED BY AI (word: drafted)"
+  },
+  {
+   "id": "ev-lock",
+   "visual_time_sec": 43.43,
+   "description": "A person's pointer clicks Send; badge: a person sends, nothing deleted (word: never)"
+  },
+  {
+   "id": "ev-email-count",
+   "visual_time_sec": 46.95,
+   "description": "The draft gives way to the figure: 3,686 emails sorted in one week (words: more than three and a half thousand)"
+  },
+  {
+   "id": "ev-step2",
+   "visual_time_sec": 50.07,
+   "description": "Cut: step 2, the company brain (word: Second)"
+  },
+  {
+   "id": "ev-sharepoint",
+   "visual_time_sec": 53.27,
+   "description": "A line draws from the brain to SharePoint (word: SharePoint)"
+  },
+  {
+   "id": "ev-email-link",
+   "visual_time_sec": 53.99,
+   "description": "A line draws to email (word: email)"
+  },
+  {
+   "id": "ev-backup",
+   "visual_time_sec": 55.03,
+   "description": "A copy travels down to Cadence's GitHub (words: backed up)"
+  },
+  {
+   "id": "ev-step3",
+   "visual_time_sec": 57.67,
+   "description": "Cut: step 3, shared skills (word: Third)"
+  },
+  {
+   "id": "ev-signoff-tick",
+   "visual_time_sec": 60.47,
+   "description": "The sign-off sheet fills and ticks (word: sheets)"
+  },
+  {
+   "id": "ev-drawdown",
+   "visual_time_sec": 61.11,
+   "description": "A drawdown notice drafts itself (word: drawdown)"
+  },
+  {
+   "id": "ev-shared",
+   "visual_time_sec": 61.91,
+   "description": "Copies go out to desks across the office"
+  },
+  {
+   "id": "ev-step4",
+   "visual_time_sec": 62.87,
+   "description": "Cut: step 4, the team calendar (word: Fourth)"
+  },
+  {
+   "id": "ev-sessions",
+   "visual_time_sec": 65.51,
+   "description": "Sessions mark every second week (words: every fortnight)"
+  },
+  {
+   "id": "ev-team-tools",
+   "visual_time_sec": 67.31,
+   "description": "Team avatars pick up tools (word: build)"
+  },
+  {
+   "id": "ev-team",
+   "visual_time_sec": 68.87,
+   "description": "Cut: what the team built (words: Then the team)"
+  },
+  {
+   "id": "ev-finance-site",
+   "visual_time_sec": 73.11,
+   "description": "The finance site assembles: bars grow (word: built)"
+  },
+  {
+   "id": "ev-deal-drag",
+   "visual_time_sec": 75.75,
+   "description": "An email is dragged into the deal box (word: deal)"
+  },
+  {
+   "id": "ev-deal-folders",
+   "visual_time_sec": 76.19,
+   "description": "The deal and its folders appear (words: sets itself up)"
+  },
+  {
+   "id": "ev-presentations",
+   "visual_time_sec": 79.67,
+   "description": "Quote: half the time, at least (word: half)"
+  },
+  {
+   "id": "ev-quote",
+   "visual_time_sec": 81.49,
+   "description": "Cut: the operations manager's quote (word: As)"
+  },
+  {
+   "id": "ev-callback",
+   "visual_time_sec": 87.81,
+   "description": "Cut: the search box from the opening returns (words: If your team)"
+  },
+  {
+   "id": "ev-cta-turn",
+   "visual_time_sec": 89.89,
+   "description": "The search box turns green and becomes Talk to Hourglass (word: search box)"
+  },
+  {
+   "id": "ev-endcard",
+   "visual_time_sec": 90.97,
+   "description": "End card: wordmark and call offer (words: talk to Hourglass)"
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "project_id": "open-sauce-skills-r4",
+  "checked_at": "2026-11-16",
+  "status": "story_direction_approved",
+  "claims": [
+    {
+      "id": "C01",
+      "script_line": 1,
+      "wording": "Clients pay Hourglass thousands to set up these skills; Open Sauce now gives them away free.",
+      "source": "S01",
+      "source_url": "https://thehourglass.ai/open-sauce",
+      "exact_source_text": "The skills and playbooks clients pay us thousands to set up, from 20+ companies. All yours, free.",
+      "verification": "supported",
+      "confidence": "confirmed",
+      "event_status": "not_applicable"
+    },
+    {
+      "id": "C02",
+      "script_line": 4,
+      "wording": "The skills page lists eleven skills.",
+      "source": "S02",
+      "source_url": "https://thehourglass.ai/skills",
+      "exact_source_text": "Funnel teardown … Interview me … Sound less like AI … Quick-fire questions … Board review panel … Skill maker … Consume … Tutor … Eval gates … Skills usage … Getting started tour",
+      "verification": "supported",
+      "confidence": "confirmed",
+      "event_status": "not_applicable"
+    },
+    {
+      "id": "C03",
+      "script_line": 2,
+      "wording": "The skills run Hourglass and come from AI work at more than twenty companies.",
+      "source": "S02",
+      "source_url": "https://thehourglass.ai/skills",
+      "exact_source_text": "The skills that run Hourglass, free in your Claude. … The skills and playbooks clients pay us thousands to set up, from 20+ companies.",
+      "verification": "supported",
+      "confidence": "confirmed",
+      "event_status": "not_applicable"
+    },
+    {
+      "id": "C04",
+      "script_line": 3,
+      "wording": "Without a skill, each new chat needs the instructions again; a skill gives the same good answer every time.",
+      "source": "S03",
+      "source_url": "https://thehourglass.ai/blog/whats-a-skill-first-one-installed",
+      "exact_source_text": "You can get a good answer out of Claude once. A skill gets you that same good answer every time, without pasting your instructions into every chat.",
+      "verification": "supported",
+      "confidence": "confirmed",
+      "event_status": "not_applicable"
+    },
+    {
+      "id": "C05",
+      "script_line": 3,
+      "wording": "A skill is a set of written instructions the AI follows to do one job the same way every time.",
+      "source": "S03",
+      "source_url": "https://thehourglass.ai/blog/whats-a-skill-first-one-installed",
+      "exact_source_text": "A Claude skill is a set of written instructions Claude follows to do one job the same way every time.",
+      "verification": "supported",
+      "confidence": "confirmed",
+      "event_status": "not_applicable"
+    },
+    {
+      "id": "C06",
+      "script_line": 5,
+      "wording": "Sound less like AI strips the AI tells out of emails, posts and docs.",
+      "source": "S02",
+      "source_url": "https://thehourglass.ai/skills",
+      "exact_source_text": "Strips the AI tells out of your emails, posts and docs.",
+      "verification": "supported",
+      "confidence": "confirmed",
+      "event_status": "not_applicable"
+    },
+    {
+      "id": "C07",
+      "script_line": 6,
+      "wording": "Funnel teardown maps how a competitor wins customers, from first ad to signed deal, and what to copy.",
+      "source": "S02",
+      "source_url": "https://thehourglass.ai/skills",
+      "exact_source_text": "Maps how a competitor wins customers, from first ad to signed deal, and what to copy.",
+      "verification": "supported",
+      "confidence": "confirmed",
+      "event_status": "not_applicable"
+    },
+    {
+      "id": "C08",
+      "script_line": 7,
+      "wording": "Skill maker turns a task your team repeats every week into a new skill that runs the same way every time.",
+      "source": "S02",
+      "source_url": "https://thehourglass.ai/skills",
+      "exact_source_text": "Turns a task your team repeats every week into a new skill Claude runs the same way every time.",
+      "verification": "supported",
+      "confidence": "confirmed",
+      "event_status": "not_applicable"
+    },
+    {
+      "id": "C09",
+      "script_line": 9,
+      "wording": "The skills add to Claude or ChatGPT in about two minutes.",
+      "source": "S02",
+      "source_url": "https://thehourglass.ai/skills",
+      "exact_source_text": "No code, about two minutes.",
+      "verification": "supported",
+      "confidence": "confirmed",
+      "event_status": "not_applicable"
+    },
+    {
+      "id": "C10",
+      "script_line": 9,
+      "wording": "The skills are free and need a work email.",
+      "source": "S03",
+      "source_url": "https://thehourglass.ai/blog/whats-a-skill-first-one-installed",
+      "exact_source_text": "There's nothing to pay and no key to paste. … A work email on Google or Microsoft.",
+      "verification": "supported",
+      "confidence": "confirmed",
+      "event_status": "not_applicable"
+    },
+    {
+      "id": "C11",
+      "script_line": 8,
+      "wording": "One repeatable job at a time is how a company becomes AI-native (Hourglass's view).",
+      "source": "editorial",
+      "source_url": "editorial",
+      "exact_source_text": "Hourglass interpretation",
+      "verification": "interpretation",
+      "confidence": "editorial",
+      "event_status": "not_applicable"
+    },
+    {
+      "id": "C12",
+      "script_line": 2,
+      "wording": "No engineers are needed: the skills add in a few clicks and the playbooks are written for teams with no engineers.",
+      "source": "S01",
+      "source_url": "https://thehourglass.ai/open-sauce",
+      "exact_source_text": "Do I need to be technical? No. The skills add to Claude or ChatGPT in a few clicks, and the playbooks are written for teams with no engineers.",
+      "verification": "supported",
+      "confidence": "confirmed",
+      "event_status": "not_applicable"
+    },
+    {
+      "id": "C13",
+      "script_line": 4,
+      "wording": "Open Sauce also has step-by-step playbooks, with new ones added as they land.",
+      "source": "S01",
+      "source_url": "https://thehourglass.ai/open-sauce",
+      "exact_source_text": "Every skill and playbook now, then each new one by email. … A playbook is a written how-to your team follows, step by step.",
+      "verification": "supported",
+      "confidence": "confirmed",
+      "event_status": "not_applicable"
+    }
+  ]
+}

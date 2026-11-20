@@ -1,0 +1,112 @@
+contract_version: 4
+project_id: "commbank-scam-bots-r2"
+topic: "CommBank sends scam calls to Apate's AI bots, which keep scammers talking and collect the evidence the bank uses to warn customers and block scams"
+audience: "Curious operators and business leaders at 20–100-person Australian companies; wider technology viewers are welcome"
+desired_response: "comment"
+content_job: "authority"
+story_type: "journalism"
+viewer_value: "A reported Australian AI story that answers one question (why would a bank want scammers on the phone for longer?) and leaves one transferable idea: useful AI learns from every conversation and acts on it."
+cta_required: true
+cta_naturalness_notes: "Spoken close names Hourglass once after the meaning lands; the on-screen prompt calls back to the opening call."
+engagement_trigger: "A scammer spends two hours twelve minutes trying to scam an AI; the bank's reason is not the wasted time."
+commentable_proposition: "Would you keep a scammer talking, or hang up?"
+credible_counterposition: "Official advice is to hang up; bots only help a bank that can act on what they learn. CommBank does not publish what the bots have saved."
+caption_mode: "editorial_expansion"
+caption_require_new_information: true
+caption_first_line_must_differ_from_hook: true
+caption_outputs:
+  - "CAPTIONS.md"
+  - "captions.json"
+media_sourcing:
+  primary_source_search_required: true
+  generated_fallback_allowed: false
+  media_source_ledger: "media-ledger.json"
+  visual_credits_required: true
+  notes: "Real media: CommBank press photo (Kaafar crop, credited), CommBank and Apate logos (editorial identification), Unsplash photo of a person on a phone (Unsplash License). Everything else is code illustration."
+cover:
+  output: "COVER-SPEC.md"
+  visual_asset_ids: []
+  source_credit_ids:
+    - "S01"
+    - "S02"
+  brand_lock: "hourglass_official_wordmark"
+engagement_risk_limit: "Investigative, not sensational: never imply the bots end scams or caused any fall in losses; keep company figures attributed; never mock scam victims."
+platforms:
+  - "instagram"
+  - "tiktok"
+  - "linkedin"
+target_duration_sec: 92
+directing:
+  poster_frame: "The call card flipping to 'AI' while the timer reads 2:12:00"
+  first_complete_idea_by_sec: 4
+  hardest_comprehension_shot: "the turn: the link and account lifting out of the conversation into the bank's systems"
+  continuity_object: "the opening call card, which returns as stamped evidence"
+  motion_route: "hybrid"
+  peak_moment: "But for the bank, wasting their time isn't the prize"
+  planned_stop: "silence before the kicker"
+  energy_curve:
+    - "tense open"
+    - "pull back to scale"
+    - "question"
+    - "human origin"
+    - "build"
+    - "turn"
+    - "resolution"
+    - "quiet meaning"
+  sync_points:
+    - "card flips on 'AI'"
+    - "CommBank mark lands on 'CommBank'"
+    - "timer settles on 44:00"
+    - "cut and hit on 'But'"
+    - "BLOCKED on 'block'"
+tone:
+  - "investigative"
+  - "intelligent"
+  - "restrained"
+story_family: "investigation"
+story_hypothesis: "Stakes before the question make keeping scammers on the line feel like a contradiction; the answer (evidence, not wasted time) pays it off."
+story_clarity:
+  governing_question: "Why would a bank want scammers on the phone for longer?"
+  plain_language_retelling: "A Sydney company, Apate, runs 200,000 AI bots that pretend to be Australians. CommBank, its first customer, diverts scam calls to them. The bots keep scammers talking, but the real value is what the scammer reveals: fake links and the accounts the money goes to. CommBank feeds that into its scam systems in near real time to warn customers and block scams."
+  actors_and_stable_names:
+    - "the scammer"
+    - "Apate (the company) and its bots"
+    - "CommBank (the bank)"
+    - "Professor Dali Kaafar (Apate's founder)"
+    - "customers"
+  essential_context_before_action:
+    - "phone calls are where scams cost Australians the most"
+    - "scammers use AI to refine tactics"
+  terms_to_explain_before_use:
+    - "mule account is shown as 'the account the money is meant to land in'"
+  likely_confusion_points:
+    - "who runs the bots (Apate) versus who uses the intelligence (CommBank)"
+  first_listen_review: "pending"
+  ending:
+    documented_outcome: "CommBank says scam calls are diverted to Apate's bots and the intelligence feeds its scam systems in near real time, generating alerts and blocks."
+    higher_level_meaning: "The value of the AI is not the conversation itself but learning from every conversation and acting on it."
+    evidence_bridge: "The bot records fake links and mule accounts (Forbes); CommBank feeds them into its systems to warn and block (CommBank)."
+    viewer_relevance: "Every business has conversations it could learn from; Hourglass helps businesses use AI that way."
+    source_and_scope_limit: "CommBank does not publish its methods or a savings figure; company figures are attributed."
+    opening_payoff: "The opening call returns: the scammer thought they were running a con, but they were handing the bank the evidence."
+ending_cta:
+  kind: "comment_prompt"
+  spoken_line: "What could your conversations teach you? Talk to Hourglass."
+  on_screen_line: "Would you keep a scammer talking? Tell us below."
+  connects_to: "the opening scam call and the governing question about keeping scammers on the phone"
+  none_reason: null
+must_include:
+  - "attribution for every company figure"
+  - "reconstruction label on the opening call"
+  - "not-affiliated note in captions"
+must_avoid:
+  - "claims that bots reduced national scam losses"
+  - "real links, numbers or accounts"
+  - "the 2027 law line and the 'doesn't say' line cut in review"
+voice:
+  route: "house_preset"
+  consent_or_licence_id: null
+music:
+  mode: "story_selected"
+  recognition_priority: "medium"
+  licensed_asset_id: "nightfall"

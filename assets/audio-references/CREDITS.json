@@ -1,0 +1,20 @@
+{
+  "id": "signal",
+  "title": "Signal to Noise",
+  "artist": "Scott Buckley",
+  "source": "https://www.scottbuckley.com.au/library/signal-to-noise/",
+  "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2020/04/sb_signaltonoise_nomelody.mp3",
+  "sha256": "8e20b496b0614053565d4f43c80f469c84abd2aefb3ba01e29dfa813f49b9594",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "usage_source": "https://www.scottbuckley.com.au/library/using-this-music/",
+  "credit": "'Signal to Noise' by Scott Buckley \u2014 released under CC-BY 4.0. www.scottbuckley.com.au. https://creativecommons.org/licenses/by/4.0/",
+  "fit_hypothesis": "Neo-classical mystery; no-piano-melody alternate mix; test against technical/investigative stories.",
+  "acceptance": "Owner selected this excerpt direction on2026-10-30; quality reference, not universal soundtrack or finished-mix approval.",
+  "raw_redistribution": "Do not bundle raw tracks in the reusable pack. Use in credited productions; do not register in fingerprinting services.",
+  "mix_file": "cinematic-investigation-A.wav",
+  "music_start": 30,
+  "duration": 18,
+  "music_gain_db": -8.799999999999997,
+  "modifications": "Excerpt, level adjustment, fades, mixed under existing authorised narration; SFX omitted to isolate music comparison."
+}

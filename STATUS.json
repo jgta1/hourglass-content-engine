@@ -1,0 +1,35 @@
+{
+ "version": "0.3.0",
+ "scope": "Hourglass Content Engine with three finished example films. Read README.md.",
+ "installation": {
+  "stage": "new_copy: run `npm run setup` once per computer; it skips whatever is already installed",
+  "active_project": null,
+  "voice_connection": "not_configured_on_this_installation",
+  "paid_generation_authorised": false
+ },
+ "showcase_films": [
+  {
+   "project": "projects/commbank-scam-bots-r2",
+   "film": "The scammer was talking to an AI (CommBank)",
+   "kind": "investigation",
+   "status": "finished and approved; edit on request"
+  },
+  {
+   "project": "projects/open-sauce-skills-r4",
+   "film": "AI Open Sauce: the AI skills clients pay for, now free",
+   "kind": "product launch",
+   "status": "finished example; review before posting"
+  },
+  {
+   "project": "projects/cadence-ai-native-r2",
+   "film": "Search box to builders in seven weeks (Cadence)",
+   "kind": "client story",
+   "status": "finished and approved; edit on request; publish only with Cadence's written consent"
+  }
+ ],
+ "known_limits": {
+  "tested_platforms": "macOS on Apple silicon",
+  "music_free_end_card": "the music-free renders still credit the original score; remove that line if posting with platform music"
+ },
+ "next_action": "On 'Start', run setup if node_modules is missing, then propose new stories. Change an example film only when asked; never resume one as the active project."
+}

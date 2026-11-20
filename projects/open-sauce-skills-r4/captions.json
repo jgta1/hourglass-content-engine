@@ -1,0 +1,62 @@
+{
+ "project_id": "open-sauce-skills-r4",
+ "candidate": "r4",
+ "platforms": {
+  "instagram": {
+   "mode": "editorial_expansion",
+   "first_line": "Clients pay us thousands to set these AI skills up. We just made them free.",
+   "body": "Funnel teardown · Interview me · Sound less like AI · Quick-fire questions · Board review panel · Skill maker · Consume · Tutor · Eval gates · Skills usage · Getting started tour.\n\nThey add to Claude, ChatGPT, Codex, Cursor and most other AI apps in about two minutes. The skills need a work email; the playbooks are free to read with no sign-up.\n\nWhich job would you turn into a skill first? Tell us below. Everything is at thehourglass.ai/open-sauce.",
+   "pinned_comment": null,
+   "hashtags": [
+    "#AI",
+    "#claude",
+    "#chatgpt",
+    "#productivity"
+   ],
+   "source_note": "thehourglass.ai/open-sauce (retrieved 9 November 2026); thehourglass.ai/skills (retrieved 10 November 2026); 'What's a skill?' playbook (4 November 2026)",
+   "visual_credits": [
+    "All picture: illustration (Hourglass); examples are not real outputs or companies",
+    "Claude and ChatGPT marks (Wikimedia Commons) identify the products; Hourglass is not affiliated with Anthropic or OpenAI"
+   ],
+   "resource_variant": null,
+   "adds_beyond_video": [
+    "all eleven skill names",
+    "works in Codex, Cursor and other apps",
+    "playbooks need no sign-up"
+   ]
+  },
+  "tiktok": {
+   "mode": "editorial_expansion",
+   "first_line": "The AI skills clients pay us thousands for. Now free.",
+   "body": "11 skills plus playbooks, built from AI work at 20+ companies. Which job would you turn into a skill first?",
+   "pinned_comment": null,
+   "hashtags": [
+    "#AI",
+    "#productivity"
+   ],
+   "source_note": "thehourglass.ai/open-sauce (retrieved 9 November 2026); thehourglass.ai/skills (retrieved 10 November 2026); 'What's a skill?' playbook (4 November 2026)",
+   "visual_credits": [
+    "All picture: illustration (Hourglass); examples are not real outputs or companies",
+    "Claude and ChatGPT marks (Wikimedia Commons) identify the products; Hourglass is not affiliated with Anthropic or OpenAI"
+   ],
+   "resource_variant": null,
+   "adds_beyond_video": []
+  },
+  "linkedin": {
+   "mode": "editorial_expansion",
+   "first_line": "We're giving away the AI skills clients pay us thousands to set up.",
+   "body": "A skill is written instructions your AI follows to do one job your way, every time. It's the difference between a great answer once and the same great answer every week.\n\nAI Open Sauce has eleven of ours, from the work we've done at more than 20 companies: a funnel teardown for competitor research, a skill that strips the AI giveaways out of drafts, and the skill maker, which turns a job your team repeats into its own skill.\n\nNo code, about two minutes to add to Claude or ChatGPT, free with a work email.\n\nWhich weekly job would you turn into a skill first?",
+   "pinned_comment": null,
+   "hashtags": [],
+   "source_note": "thehourglass.ai/open-sauce (retrieved 9 November 2026); thehourglass.ai/skills (retrieved 10 November 2026); 'What's a skill?' playbook (4 November 2026)",
+   "visual_credits": [
+    "All picture: illustration (Hourglass); examples are not real outputs or companies",
+    "Claude and ChatGPT marks (Wikimedia Commons) identify the products; Hourglass is not affiliated with Anthropic or OpenAI"
+   ],
+   "resource_variant": null,
+   "adds_beyond_video": [
+    "origin in client work"
+   ]
+  }
+ }
+}

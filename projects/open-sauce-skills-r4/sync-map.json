@@ -1,0 +1,475 @@
+{
+ "project_id": "open-sauce-skills-r4",
+ "timing_source": "assets/audio/generated/word-timings.json (local transcription of recovered Take B provider audio) + 0.15 s placement offset. Narration placed whole.",
+ "duration_sec": 86.12,
+ "narration_placement": {
+  "file": "assets/audio/generated/narration-provider-original.mp3",
+  "data_start": 0.15,
+  "data_media_start": 0,
+  "data_duration": 83.17
+ },
+ "captions": [
+  {
+   "text": "Clients pay us thousands",
+   "start": 0.15,
+   "end": 1.67
+  },
+  {
+   "text": "to set up the AI skills",
+   "start": 1.67,
+   "end": 3.11
+  },
+  {
+   "text": "our company runs on.",
+   "start": 3.11,
+   "end": 4.505
+  },
+  {
+   "text": "Now we're giving / them away,",
+   "start": 4.505,
+   "end": 6.31
+  },
+  {
+   "text": "for free.",
+   "start": 6.31,
+   "end": 7.43
+  },
+  {
+   "text": "It's what we've learned",
+   "start": 7.43,
+   "end": 8.31
+  },
+  {
+   "text": "building AI for more / than twenty companies,",
+   "start": 8.31,
+   "end": 10.776
+  },
+  {
+   "text": "ready for your / team to use today,",
+   "start": 10.776,
+   "end": 12.71
+  },
+  {
+   "text": "with no engineers.",
+   "start": 12.71,
+   "end": 14.431
+  },
+  {
+   "text": "Here's why that matters.",
+   "start": 14.431,
+   "end": 16.107
+  },
+  {
+   "text": "Every new chat,",
+   "start": 16.107,
+   "end": 17.19
+  },
+  {
+   "text": "AI starts from scratch.",
+   "start": 17.19,
+   "end": 19.35
+  },
+  {
+   "text": "A skill is written / instructions",
+   "start": 19.35,
+   "end": 21.11
+  },
+  {
+   "text": "your AI follows,",
+   "start": 21.11,
+   "end": 22.409
+  },
+  {
+   "text": "so it does one job",
+   "start": 22.409,
+   "end": 23.67
+  },
+  {
+   "text": "your way, every time.",
+   "start": 23.67,
+   "end": 25.67
+  },
+  {
+   "text": "There are eleven,",
+   "start": 25.67,
+   "end": 26.845
+  },
+  {
+   "text": "plus step-by-step / playbooks,",
+   "start": 26.845,
+   "end": 28.843
+  },
+  {
+   "text": "with more on the way.",
+   "start": 28.843,
+   "end": 30.229
+  },
+  {
+   "text": "Here are three.",
+   "start": 30.229,
+   "end": 31.43
+  },
+  {
+   "text": "The first cleans up",
+   "start": 31.43,
+   "end": 32.71
+  },
+  {
+   "text": "anything AI has / written for you,",
+   "start": 32.71,
+   "end": 34.593
+  },
+  {
+   "text": "from emails to / posts to documents.",
+   "start": 34.593,
+   "end": 37.11
+  },
+  {
+   "text": "It strips out / the giveaways,",
+   "start": 37.11,
+   "end": 38.728
+  },
+  {
+   "text": "so it reads like / a person wrote it,",
+   "start": 38.728,
+   "end": 40.63
+  },
+  {
+   "text": "not a chatbot.",
+   "start": 40.63,
+   "end": 42.07
+  },
+  {
+   "text": "The second studies / a competitor.",
+   "start": 42.07,
+   "end": 44.448
+  },
+  {
+   "text": "Point it at their website,",
+   "start": 44.448,
+   "end": 45.75
+  },
+  {
+   "text": "and it maps how they turn",
+   "start": 45.75,
+   "end": 46.95
+  },
+  {
+   "text": "a stranger into / a customer,",
+   "start": 46.95,
+   "end": 48.753
+  },
+  {
+   "text": "from the first ad",
+   "start": 48.753,
+   "end": 49.67
+  },
+  {
+   "text": "to the signed deal,",
+   "start": 49.67,
+   "end": 51.14
+  },
+  {
+   "text": "then tells you / what's worth copying.",
+   "start": 51.14,
+   "end": 53.35
+  },
+  {
+   "text": "And the third,",
+   "start": 53.35,
+   "end": 54.31
+  },
+  {
+   "text": "the skill maker,",
+   "start": 54.31,
+   "end": 55.51
+  },
+  {
+   "text": "turns a job your team",
+   "start": 55.51,
+   "end": 56.71
+  },
+  {
+   "text": "repeats every week,",
+   "start": 56.71,
+   "end": 58.069
+  },
+  {
+   "text": "like a report,",
+   "start": 58.069,
+   "end": 59.11
+  },
+  {
+   "text": "into a skill of your own.",
+   "start": 59.11,
+   "end": 60.696
+  },
+  {
+   "text": "So it's done the / same way every time,",
+   "start": 60.696,
+   "end": 62.928
+  },
+  {
+   "text": "whoever does it.",
+   "start": 62.928,
+   "end": 64.235
+  },
+  {
+   "text": "Start with one job,",
+   "start": 64.235,
+   "end": 65.545
+  },
+  {
+   "text": "then the next.",
+   "start": 65.545,
+   "end": 66.696
+  },
+  {
+   "text": "That's how a company",
+   "start": 66.696,
+   "end": 67.6
+  },
+  {
+   "text": "becomes AI-native.",
+   "start": 67.6,
+   "end": 69.36
+  },
+  {
+   "text": "They add to / Claude or ChatGPT",
+   "start": 69.36,
+   "end": 71.6
+  },
+  {
+   "text": "in about two minutes,",
+   "start": 71.6,
+   "end": 72.8
+  },
+  {
+   "text": "and they're free / with a work email.",
+   "start": 72.8,
+   "end": 74.932
+  },
+  {
+   "text": "Which job would you turn",
+   "start": 74.932,
+   "end": 76.0
+  },
+  {
+   "text": "into a skill first?",
+   "start": 76.0,
+   "end": 77.546
+  },
+  {
+   "text": "Tell us below,",
+   "start": 77.546,
+   "end": 78.54
+  },
+  {
+   "text": "or get them all",
+   "start": 78.54,
+   "end": 79.28
+  },
+  {
+   "text": "at AI Open Sauce, / on thehourglass.ai.",
+   "start": 79.28,
+   "end": 83.22
+  }
+ ],
+ "events": [
+  {
+   "id": "ev-open",
+   "visual_time_sec": 0.0,
+   "description": "The skill cards the company runs on light up in a ripple from frame one"
+  },
+  {
+   "id": "ev-thousands",
+   "visual_time_sec": 1.11,
+   "description": "$X,XXX price tags slap onto the cards (word: thousands)"
+  },
+  {
+   "id": "ev-now",
+   "visual_time_sec": 4.505,
+   "description": "The price tags start to lift and tremble (word: Now)"
+  },
+  {
+   "id": "ev-tags-off",
+   "visual_time_sec": 5.67,
+   "description": "The price tags tear away (word: away)"
+  },
+  {
+   "id": "ev-free-stamp",
+   "visual_time_sec": 6.55,
+   "description": "FREE slams across the stack and the cards turn green (word: free)"
+  },
+  {
+   "id": "ev-learned",
+   "visual_time_sec": 7.43,
+   "description": "Cut: industry chips stream in around the stack (words: It's what we've learned)"
+  },
+  {
+   "id": "ev-twenty",
+   "visual_time_sec": 9.51,
+   "description": "The chips pour into the stack; '20+ companies' counts up (word: twenty)"
+  },
+  {
+   "id": "ev-team",
+   "visual_time_sec": 11.43,
+   "description": "The stack drops into the team's AI window (word: team)"
+  },
+  {
+   "id": "ev-no-eng",
+   "visual_time_sec": 12.95,
+   "description": "NO ENGINEERS NEEDED stamps onto the window (word: no)"
+  },
+  {
+   "id": "ev-why",
+   "visual_time_sec": 14.431,
+   "description": "Cut: a chat full of typed instructions (words: Here's why)"
+  },
+  {
+   "id": "ev-new-chat",
+   "visual_time_sec": 16.107,
+   "description": "The New chat button is pressed (words: Every new chat)"
+  },
+  {
+   "id": "ev-scratch",
+   "visual_time_sec": 17.75,
+   "description": "The chat wipes back to blank (word: starts)"
+  },
+  {
+   "id": "ev-retype",
+   "visual_time_sec": 18.31,
+   "description": "The instructions are typed again (word: scratch)"
+  },
+  {
+   "id": "ev-skill-replaces",
+   "visual_time_sec": 19.35,
+   "description": "One skill card slides over the chat (words: A skill)"
+  },
+  {
+   "id": "ev-every-time",
+   "visual_time_sec": 24.39,
+   "description": "Tag: your way, every time (words: every time)"
+  },
+  {
+   "id": "ev-eleven",
+   "visual_time_sec": 25.67,
+   "description": "Cut: eleven named skill cards arrive in order (words: There are eleven)"
+  },
+  {
+   "id": "ev-playbooks",
+   "visual_time_sec": 26.845,
+   "description": "Playbooks slide onto the shelf (words: plus step-by-step playbooks)"
+  },
+  {
+   "id": "ev-more",
+   "visual_time_sec": 28.843,
+   "description": "Empty slots: more on the way (words: with more)"
+  },
+  {
+   "id": "ev-three",
+   "visual_time_sec": 30.229,
+   "description": "Three skills light as 1, 2, 3 (words: Here are three)"
+  },
+  {
+   "id": "ev-ex1",
+   "visual_time_sec": 31.43,
+   "description": "Cut: 1, an AI-drafted email (words: The first)"
+  },
+  {
+   "id": "ev-tells-struck",
+   "visual_time_sec": 37.19,
+   "description": "The AI giveaways strike out (word: strips)"
+  },
+  {
+   "id": "ev-human-version",
+   "visual_time_sec": 38.95,
+   "description": "A plain human version settles (word: reads)"
+  },
+  {
+   "id": "ev-ex2",
+   "visual_time_sec": 42.07,
+   "description": "Cut: 2, a competitor's website card (words: The second)"
+  },
+  {
+   "id": "ev-funnel-draw",
+   "visual_time_sec": 45.99,
+   "description": "The path draws from the site to the ad (word: maps)"
+  },
+  {
+   "id": "ev-node1",
+   "visual_time_sec": 46.71,
+   "description": "PAGE joins the path (word: turn)"
+  },
+  {
+   "id": "ev-node2",
+   "visual_time_sec": 47.59,
+   "description": "CALL joins the path (word: into)"
+  },
+  {
+   "id": "ev-node3",
+   "visual_time_sec": 48.753,
+   "description": "DEAL joins the path (word: from)"
+  },
+  {
+   "id": "ev-copy-tags",
+   "visual_time_sec": 51.75,
+   "description": "'Worth copying' tags land (words: what's worth copying)"
+  },
+  {
+   "id": "ev-ex3",
+   "visual_time_sec": 53.35,
+   "description": "Cut: 3, scattered steps of a weekly report (words: And the third)"
+  },
+  {
+   "id": "ev-report-fold",
+   "visual_time_sec": 59.11,
+   "description": "The steps fold into one 'Weekly report' skill card (words: into a skill)"
+  },
+  {
+   "id": "ev-three-runs",
+   "visual_time_sec": 61.43,
+   "description": "Three teammates run it and get matching reports (words: same way)"
+  },
+  {
+   "id": "ev-shelf",
+   "visual_time_sec": 64.235,
+   "description": "Cut: the team's skills shelf (word: Start)"
+  },
+  {
+   "id": "ev-shelf-stack",
+   "visual_time_sec": 64.72,
+   "description": "Skills stack onto the shelf one at a time (word: one job)"
+  },
+  {
+   "id": "ev-ai-native",
+   "visual_time_sec": 68.08,
+   "description": "Label: AI-native (word: AI-native)"
+  },
+  {
+   "id": "ev-setup",
+   "visual_time_sec": 69.36,
+   "description": "Cut: how to get them (word: They)"
+  },
+  {
+   "id": "ev-fact0",
+   "visual_time_sec": 69.84,
+   "description": "Claude or ChatGPT lights (word: Claude)"
+  },
+  {
+   "id": "ev-fact1",
+   "visual_time_sec": 72.0,
+   "description": "About 2 minutes lights (word: two)"
+  },
+  {
+   "id": "ev-fact2",
+   "visual_time_sec": 73.12,
+   "description": "Free with a work email lights (word: free)"
+  },
+  {
+   "id": "ev-endcard",
+   "visual_time_sec": 74.932,
+   "description": "End card: the question and the address (words: Which job)"
+  }
+ ]
+}

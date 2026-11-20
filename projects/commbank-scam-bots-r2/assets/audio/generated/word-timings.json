@@ -1,0 +1,1230 @@
+{
+  "source": "provider_character_alignment",
+  "words": [
+    {
+      "word": "A",
+      "start": 0,
+      "end": 0.08
+    },
+    {
+      "word": "scammer",
+      "start": 0.16,
+      "end": 0.512
+    },
+    {
+      "word": "spent",
+      "start": 0.56,
+      "end": 0.896
+    },
+    {
+      "word": "two",
+      "start": 0.96,
+      "end": 1.147
+    },
+    {
+      "word": "hours",
+      "start": 1.2,
+      "end": 1.536
+    },
+    {
+      "word": "and",
+      "start": 1.6,
+      "end": 1.8
+    },
+    {
+      "word": "twelve",
+      "start": 1.84,
+      "end": 2.24
+    },
+    {
+      "word": "minutes",
+      "start": 2.4,
+      "end": 2.72
+    },
+    {
+      "word": "on",
+      "start": 2.76,
+      "end": 2.8
+    },
+    {
+      "word": "this",
+      "start": 2.88,
+      "end": 2.96
+    },
+    {
+      "word": "call.",
+      "start": 3.04,
+      "end": 3.84
+    },
+    {
+      "word": "The",
+      "start": 3.92,
+      "end": 4
+    },
+    {
+      "word": "person",
+      "start": 4.12,
+      "end": 4.24
+    },
+    {
+      "word": "they",
+      "start": 4.32,
+      "end": 4.4
+    },
+    {
+      "word": "were",
+      "start": 4.44,
+      "end": 4.48
+    },
+    {
+      "word": "trying",
+      "start": 4.6,
+      "end": 4.72
+    },
+    {
+      "word": "to",
+      "start": 4.76,
+      "end": 4.8
+    },
+    {
+      "word": "scam",
+      "start": 4.88,
+      "end": 5.36
+    },
+    {
+      "word": "was",
+      "start": 5.44,
+      "end": 5.6
+    },
+    {
+      "word": "an",
+      "start": 5.72,
+      "end": 5.84
+    },
+    {
+      "word": "AI.",
+      "start": 5.92,
+      "end": 6.68
+    },
+    {
+      "word": "It's",
+      "start": 6.96,
+      "end": 7.12
+    },
+    {
+      "word": "one",
+      "start": 7.16,
+      "end": 7.2
+    },
+    {
+      "word": "of",
+      "start": 7.28,
+      "end": 7.36
+    },
+    {
+      "word": "more",
+      "start": 7.44,
+      "end": 7.52
+    },
+    {
+      "word": "than",
+      "start": 7.64,
+      "end": 7.76
+    },
+    {
+      "word": "two",
+      "start": 7.84,
+      "end": 8
+    },
+    {
+      "word": "hundred",
+      "start": 8.08,
+      "end": 8.4
+    },
+    {
+      "word": "thousand",
+      "start": 8.64,
+      "end": 9.04
+    },
+    {
+      "word": "bots",
+      "start": 9.12,
+      "end": 9.44
+    },
+    {
+      "word": "run",
+      "start": 9.52,
+      "end": 9.68
+    },
+    {
+      "word": "by",
+      "start": 9.76,
+      "end": 9.84
+    },
+    {
+      "word": "Apate,",
+      "start": 9.92,
+      "end": 10.64
+    },
+    {
+      "word": "a",
+      "start": 10.68,
+      "end": 10.72
+    },
+    {
+      "word": "Sydney",
+      "start": 10.8,
+      "end": 11.04
+    },
+    {
+      "word": "company.",
+      "start": 11.24,
+      "end": 11.72
+    },
+    {
+      "word": "And",
+      "start": 12,
+      "end": 12.08
+    },
+    {
+      "word": "its",
+      "start": 12.16,
+      "end": 12.32
+    },
+    {
+      "word": "first",
+      "start": 12.44,
+      "end": 12.56
+    },
+    {
+      "word": "customer",
+      "start": 12.64,
+      "end": 13.04
+    },
+    {
+      "word": "was",
+      "start": 13.12,
+      "end": 13.28
+    },
+    {
+      "word": "Australia's",
+      "start": 13.52,
+      "end": 14
+    },
+    {
+      "word": "biggest",
+      "start": 14.08,
+      "end": 14.32
+    },
+    {
+      "word": "bank,",
+      "start": 14.4,
+      "end": 15.04
+    },
+    {
+      "word": "CommBank.",
+      "start": 15.2,
+      "end": 16.04
+    },
+    {
+      "word": "Phone",
+      "start": 16.48,
+      "end": 16.64
+    },
+    {
+      "word": "calls",
+      "start": 16.72,
+      "end": 17.04
+    },
+    {
+      "word": "are",
+      "start": 17.08,
+      "end": 17.12
+    },
+    {
+      "word": "where",
+      "start": 17.2,
+      "end": 17.28
+    },
+    {
+      "word": "scams",
+      "start": 17.36,
+      "end": 17.76
+    },
+    {
+      "word": "cost",
+      "start": 17.84,
+      "end": 18.08
+    },
+    {
+      "word": "Australians",
+      "start": 18.12,
+      "end": 18.64
+    },
+    {
+      "word": "the",
+      "start": 18.68,
+      "end": 18.72
+    },
+    {
+      "word": "most,",
+      "start": 18.88,
+      "end": 19.52
+    },
+    {
+      "word": "and",
+      "start": 19.6,
+      "end": 19.68
+    },
+    {
+      "word": "scammers",
+      "start": 19.76,
+      "end": 20.16
+    },
+    {
+      "word": "are",
+      "start": 20.2,
+      "end": 20.24
+    },
+    {
+      "word": "increasingly",
+      "start": 20.4,
+      "end": 20.96
+    },
+    {
+      "word": "using",
+      "start": 21.04,
+      "end": 21.28
+    },
+    {
+      "word": "AI",
+      "start": 21.44,
+      "end": 21.84
+    },
+    {
+      "word": "to",
+      "start": 21.88,
+      "end": 21.92
+    },
+    {
+      "word": "refine",
+      "start": 22,
+      "end": 22.4
+    },
+    {
+      "word": "their",
+      "start": 22.48,
+      "end": 22.56
+    },
+    {
+      "word": "tactics.",
+      "start": 22.64,
+      "end": 23.56
+    },
+    {
+      "word": "So",
+      "start": 23.92,
+      "end": 24.08
+    },
+    {
+      "word": "why",
+      "start": 24.24,
+      "end": 24.4
+    },
+    {
+      "word": "would",
+      "start": 24.48,
+      "end": 24.56
+    },
+    {
+      "word": "a",
+      "start": 24.6,
+      "end": 24.64
+    },
+    {
+      "word": "bank",
+      "start": 24.72,
+      "end": 24.96
+    },
+    {
+      "word": "want",
+      "start": 25.04,
+      "end": 25.2
+    },
+    {
+      "word": "scammers",
+      "start": 25.28,
+      "end": 25.6
+    },
+    {
+      "word": "on",
+      "start": 25.68,
+      "end": 25.72
+    },
+    {
+      "word": "the",
+      "start": 25.76,
+      "end": 25.84
+    },
+    {
+      "word": "phone",
+      "start": 25.92,
+      "end": 26.08
+    },
+    {
+      "word": "for",
+      "start": 26.16,
+      "end": 26.24
+    },
+    {
+      "word": "longer?",
+      "start": 26.32,
+      "end": 26.72
+    },
+    {
+      "word": "The",
+      "start": 27.44,
+      "end": 27.52
+    },
+    {
+      "word": "idea",
+      "start": 27.6,
+      "end": 27.92
+    },
+    {
+      "word": "began",
+      "start": 28.053,
+      "end": 28.32
+    },
+    {
+      "word": "at",
+      "start": 28.4,
+      "end": 28.48
+    },
+    {
+      "word": "a",
+      "start": 28.52,
+      "end": 28.56
+    },
+    {
+      "word": "family",
+      "start": 28.64,
+      "end": 28.96
+    },
+    {
+      "word": "picnic.",
+      "start": 29.04,
+      "end": 29.68
+    },
+    {
+      "word": "Professor",
+      "start": 29.92,
+      "end": 30.32
+    },
+    {
+      "word": "Dali",
+      "start": 30.4,
+      "end": 30.64
+    },
+    {
+      "word": "Kaafar",
+      "start": 30.72,
+      "end": 31.12
+    },
+    {
+      "word": "got",
+      "start": 31.2,
+      "end": 31.28
+    },
+    {
+      "word": "a",
+      "start": 31.333,
+      "end": 31.387
+    },
+    {
+      "word": "scam",
+      "start": 31.44,
+      "end": 31.68
+    },
+    {
+      "word": "call,",
+      "start": 31.76,
+      "end": 32.4
+    },
+    {
+      "word": "kept",
+      "start": 32.48,
+      "end": 32.56
+    },
+    {
+      "word": "the",
+      "start": 32.64,
+      "end": 32.68
+    },
+    {
+      "word": "scammer",
+      "start": 32.72,
+      "end": 33.04
+    },
+    {
+      "word": "talking",
+      "start": 33.08,
+      "end": 33.44
+    },
+    {
+      "word": "for",
+      "start": 33.52,
+      "end": 33.6
+    },
+    {
+      "word": "forty-four",
+      "start": 33.68,
+      "end": 34.16
+    },
+    {
+      "word": "minutes,",
+      "start": 34.24,
+      "end": 34.88
+    },
+    {
+      "word": "then",
+      "start": 34.96,
+      "end": 35.04
+    },
+    {
+      "word": "asked:",
+      "start": 35.12,
+      "end": 35.68
+    },
+    {
+      "word": "what",
+      "start": 35.92,
+      "end": 36
+    },
+    {
+      "word": "if",
+      "start": 36.08,
+      "end": 36.24
+    },
+    {
+      "word": "AI",
+      "start": 36.32,
+      "end": 36.64
+    },
+    {
+      "word": "could",
+      "start": 36.72,
+      "end": 36.8
+    },
+    {
+      "word": "do",
+      "start": 36.88,
+      "end": 37.04
+    },
+    {
+      "word": "that,",
+      "start": 37.16,
+      "end": 37.52
+    },
+    {
+      "word": "at",
+      "start": 37.6,
+      "end": 37.68
+    },
+    {
+      "word": "scale?",
+      "start": 37.76,
+      "end": 38.88
+    },
+    {
+      "word": "So",
+      "start": 39.04,
+      "end": 39.2
+    },
+    {
+      "word": "each",
+      "start": 39.28,
+      "end": 39.44
+    },
+    {
+      "word": "bot",
+      "start": 39.52,
+      "end": 39.76
+    },
+    {
+      "word": "plays",
+      "start": 39.84,
+      "end": 40
+    },
+    {
+      "word": "a",
+      "start": 40.08,
+      "end": 40.16
+    },
+    {
+      "word": "different",
+      "start": 40.24,
+      "end": 40.48
+    },
+    {
+      "word": "Australian,",
+      "start": 40.56,
+      "end": 41.36
+    },
+    {
+      "word": "with",
+      "start": 41.4,
+      "end": 41.44
+    },
+    {
+      "word": "its",
+      "start": 41.52,
+      "end": 41.6
+    },
+    {
+      "word": "own",
+      "start": 41.68,
+      "end": 41.84
+    },
+    {
+      "word": "number,",
+      "start": 42,
+      "end": 42.48
+    },
+    {
+      "word": "personality",
+      "start": 42.64,
+      "end": 43.2
+    },
+    {
+      "word": "and",
+      "start": 43.36,
+      "end": 43.52
+    },
+    {
+      "word": "local",
+      "start": 43.6,
+      "end": 43.84
+    },
+    {
+      "word": "slang.",
+      "start": 43.92,
+      "end": 44.88
+    },
+    {
+      "word": "CommBank",
+      "start": 44.96,
+      "end": 45.36
+    },
+    {
+      "word": "says",
+      "start": 45.44,
+      "end": 45.68
+    },
+    {
+      "word": "hundreds",
+      "start": 45.76,
+      "end": 46.16
+    },
+    {
+      "word": "of",
+      "start": 46.24,
+      "end": 46.32
+    },
+    {
+      "word": "thousands",
+      "start": 46.4,
+      "end": 46.8
+    },
+    {
+      "word": "of",
+      "start": 46.88,
+      "end": 46.92
+    },
+    {
+      "word": "scam",
+      "start": 46.96,
+      "end": 47.28
+    },
+    {
+      "word": "calls",
+      "start": 47.36,
+      "end": 47.6
+    },
+    {
+      "word": "have",
+      "start": 47.68,
+      "end": 47.76
+    },
+    {
+      "word": "been",
+      "start": 47.8,
+      "end": 47.84
+    },
+    {
+      "word": "diverted",
+      "start": 47.92,
+      "end": 48.4
+    },
+    {
+      "word": "to",
+      "start": 48.48,
+      "end": 48.56
+    },
+    {
+      "word": "them.",
+      "start": 48.64,
+      "end": 49.36
+    },
+    {
+      "word": "But",
+      "start": 49.4,
+      "end": 49.44
+    },
+    {
+      "word": "for",
+      "start": 49.52,
+      "end": 49.6
+    },
+    {
+      "word": "the",
+      "start": 49.64,
+      "end": 49.68
+    },
+    {
+      "word": "bank,",
+      "start": 49.76,
+      "end": 50.4
+    },
+    {
+      "word": "wasting",
+      "start": 50.507,
+      "end": 50.72
+    },
+    {
+      "word": "their",
+      "start": 50.8,
+      "end": 50.96
+    },
+    {
+      "word": "time",
+      "start": 51.2,
+      "end": 51.44
+    },
+    {
+      "word": "isn't",
+      "start": 51.52,
+      "end": 51.76
+    },
+    {
+      "word": "the",
+      "start": 51.8,
+      "end": 51.84
+    },
+    {
+      "word": "prize.",
+      "start": 51.92,
+      "end": 53.04
+    },
+    {
+      "word": "While",
+      "start": 53.12,
+      "end": 53.2
+    },
+    {
+      "word": "the",
+      "start": 53.28,
+      "end": 53.32
+    },
+    {
+      "word": "scammer",
+      "start": 53.36,
+      "end": 53.68
+    },
+    {
+      "word": "talks,",
+      "start": 53.88,
+      "end": 54.427
+    },
+    {
+      "word": "the",
+      "start": 54.453,
+      "end": 54.48
+    },
+    {
+      "word": "bot",
+      "start": 54.56,
+      "end": 54.72
+    },
+    {
+      "word": "records",
+      "start": 54.8,
+      "end": 55.2
+    },
+    {
+      "word": "how",
+      "start": 55.28,
+      "end": 55.44
+    },
+    {
+      "word": "the",
+      "start": 55.48,
+      "end": 55.52
+    },
+    {
+      "word": "scam",
+      "start": 55.6,
+      "end": 55.92
+    },
+    {
+      "word": "works:",
+      "start": 56,
+      "end": 56.8
+    },
+    {
+      "word": "the",
+      "start": 56.84,
+      "end": 56.88
+    },
+    {
+      "word": "fake",
+      "start": 56.96,
+      "end": 57.2
+    },
+    {
+      "word": "links,",
+      "start": 57.28,
+      "end": 57.92
+    },
+    {
+      "word": "and",
+      "start": 57.96,
+      "end": 58
+    },
+    {
+      "word": "the",
+      "start": 58.04,
+      "end": 58.08
+    },
+    {
+      "word": "bank",
+      "start": 58.16,
+      "end": 58.32
+    },
+    {
+      "word": "accounts",
+      "start": 58.4,
+      "end": 58.72
+    },
+    {
+      "word": "the",
+      "start": 58.8,
+      "end": 58.88
+    },
+    {
+      "word": "money",
+      "start": 59,
+      "end": 59.12
+    },
+    {
+      "word": "is",
+      "start": 59.16,
+      "end": 59.2
+    },
+    {
+      "word": "meant",
+      "start": 59.28,
+      "end": 59.44
+    },
+    {
+      "word": "to",
+      "start": 59.48,
+      "end": 59.52
+    },
+    {
+      "word": "land",
+      "start": 59.6,
+      "end": 59.84
+    },
+    {
+      "word": "in.",
+      "start": 59.92,
+      "end": 60.36
+    },
+    {
+      "word": "CommBank",
+      "start": 60.72,
+      "end": 61.2
+    },
+    {
+      "word": "feeds",
+      "start": 61.28,
+      "end": 61.52
+    },
+    {
+      "word": "that",
+      "start": 61.6,
+      "end": 61.76
+    },
+    {
+      "word": "into",
+      "start": 61.84,
+      "end": 62
+    },
+    {
+      "word": "its",
+      "start": 62.08,
+      "end": 62.16
+    },
+    {
+      "word": "scam",
+      "start": 62.24,
+      "end": 62.48
+    },
+    {
+      "word": "systems",
+      "start": 62.56,
+      "end": 63.04
+    },
+    {
+      "word": "in",
+      "start": 63.16,
+      "end": 63.28
+    },
+    {
+      "word": "near",
+      "start": 63.36,
+      "end": 63.52
+    },
+    {
+      "word": "real",
+      "start": 63.68,
+      "end": 63.84
+    },
+    {
+      "word": "time.",
+      "start": 63.92,
+      "end": 64.72
+    },
+    {
+      "word": "So",
+      "start": 64.84,
+      "end": 64.96
+    },
+    {
+      "word": "as",
+      "start": 65.12,
+      "end": 65.2
+    },
+    {
+      "word": "tactics",
+      "start": 65.28,
+      "end": 65.68
+    },
+    {
+      "word": "change,",
+      "start": 65.76,
+      "end": 66.4
+    },
+    {
+      "word": "the",
+      "start": 66.48,
+      "end": 66.56
+    },
+    {
+      "word": "bank",
+      "start": 66.68,
+      "end": 66.8
+    },
+    {
+      "word": "can",
+      "start": 66.92,
+      "end": 67.04
+    },
+    {
+      "word": "warn",
+      "start": 67.16,
+      "end": 67.28
+    },
+    {
+      "word": "customers",
+      "start": 67.56,
+      "end": 67.84
+    },
+    {
+      "word": "and",
+      "start": 67.92,
+      "end": 68.08
+    },
+    {
+      "word": "block",
+      "start": 68.24,
+      "end": 68.4
+    },
+    {
+      "word": "those",
+      "start": 68.52,
+      "end": 68.64
+    },
+    {
+      "word": "scams",
+      "start": 68.68,
+      "end": 69.04
+    },
+    {
+      "word": "before",
+      "start": 69.12,
+      "end": 69.44
+    },
+    {
+      "word": "they",
+      "start": 69.52,
+      "end": 69.6
+    },
+    {
+      "word": "reach",
+      "start": 69.68,
+      "end": 69.84
+    },
+    {
+      "word": "them.",
+      "start": 69.92,
+      "end": 70.8
+    },
+    {
+      "word": "The",
+      "start": 70.84,
+      "end": 70.88
+    },
+    {
+      "word": "scammer",
+      "start": 70.96,
+      "end": 71.36
+    },
+    {
+      "word": "thinks",
+      "start": 71.4,
+      "end": 71.6
+    },
+    {
+      "word": "they're",
+      "start": 71.64,
+      "end": 71.76
+    },
+    {
+      "word": "running",
+      "start": 71.88,
+      "end": 72
+    },
+    {
+      "word": "a",
+      "start": 72.08,
+      "end": 72.16
+    },
+    {
+      "word": "con.",
+      "start": 72.36,
+      "end": 73.04
+    },
+    {
+      "word": "They're",
+      "start": 73.08,
+      "end": 73.16
+    },
+    {
+      "word": "actually",
+      "start": 73.2,
+      "end": 73.52
+    },
+    {
+      "word": "handing",
+      "start": 73.64,
+      "end": 73.84
+    },
+    {
+      "word": "the",
+      "start": 73.92,
+      "end": 74
+    },
+    {
+      "word": "bank",
+      "start": 74.12,
+      "end": 74.24
+    },
+    {
+      "word": "the",
+      "start": 74.32,
+      "end": 74.4
+    },
+    {
+      "word": "evidence",
+      "start": 74.48,
+      "end": 74.8
+    },
+    {
+      "word": "it",
+      "start": 74.88,
+      "end": 75.04
+    },
+    {
+      "word": "needs",
+      "start": 75.2,
+      "end": 75.36
+    },
+    {
+      "word": "to",
+      "start": 75.44,
+      "end": 75.52
+    },
+    {
+      "word": "stop",
+      "start": 75.6,
+      "end": 75.84
+    },
+    {
+      "word": "them.",
+      "start": 75.92,
+      "end": 76.8
+    },
+    {
+      "word": "That's",
+      "start": 76.88,
+      "end": 77.04
+    },
+    {
+      "word": "the",
+      "start": 77.12,
+      "end": 77.2
+    },
+    {
+      "word": "shift",
+      "start": 77.32,
+      "end": 77.44
+    },
+    {
+      "word": "worth",
+      "start": 77.52,
+      "end": 77.68
+    },
+    {
+      "word": "noticing:",
+      "start": 77.76,
+      "end": 78.8
+    },
+    {
+      "word": "AI",
+      "start": 78.92,
+      "end": 79.28
+    },
+    {
+      "word": "that",
+      "start": 79.36,
+      "end": 79.44
+    },
+    {
+      "word": "doesn't",
+      "start": 79.52,
+      "end": 79.68
+    },
+    {
+      "word": "just",
+      "start": 79.76,
+      "end": 80
+    },
+    {
+      "word": "answer,",
+      "start": 80.24,
+      "end": 80.72
+    },
+    {
+      "word": "but",
+      "start": 80.8,
+      "end": 80.88
+    },
+    {
+      "word": "learns",
+      "start": 81.04,
+      "end": 81.36
+    },
+    {
+      "word": "from",
+      "start": 81.44,
+      "end": 81.68
+    },
+    {
+      "word": "every",
+      "start": 81.76,
+      "end": 82
+    },
+    {
+      "word": "conversation,",
+      "start": 82.4,
+      "end": 83.04
+    },
+    {
+      "word": "and",
+      "start": 83.16,
+      "end": 83.28
+    },
+    {
+      "word": "acts",
+      "start": 83.36,
+      "end": 83.6
+    },
+    {
+      "word": "on",
+      "start": 83.64,
+      "end": 83.68
+    },
+    {
+      "word": "it.",
+      "start": 83.76,
+      "end": 84.56
+    },
+    {
+      "word": "What",
+      "start": 84.64,
+      "end": 84.72
+    },
+    {
+      "word": "could",
+      "start": 84.8,
+      "end": 84.96
+    },
+    {
+      "word": "your",
+      "start": 85.08,
+      "end": 85.2
+    },
+    {
+      "word": "conversations",
+      "start": 85.28,
+      "end": 85.92
+    },
+    {
+      "word": "teach",
+      "start": 85.96,
+      "end": 86.16
+    },
+    {
+      "word": "you?",
+      "start": 86.24,
+      "end": 86.88
+    },
+    {
+      "word": "Talk",
+      "start": 86.96,
+      "end": 87.12
+    },
+    {
+      "word": "to",
+      "start": 87.2,
+      "end": 87.28
+    },
+    {
+      "word": "Hourglass.",
+      "start": 87.4,
+      "end": 88.16
+    }
+  ]
+}

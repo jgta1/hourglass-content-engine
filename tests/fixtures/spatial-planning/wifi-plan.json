@@ -1,0 +1,136 @@
+{
+  "status": "PLANNING TEST ONLY: written to test the contract-4 shot-plan method on a different outline. Not built, not rendered, not reviewed, not an accepted film. Facts come from the frozen example's own script/claims; no new research.",
+  "source_outline": "examples/wifi-pilot/SCRIPT.md (frozen; unchanged)",
+  "camera": {
+    "world": "#world",
+    "frame": [
+      540,
+      640
+    ]
+  },
+  "beats": [
+    {
+      "id": "echo-to-signal",
+      "role": "central_proof",
+      "kind": "mechanism",
+      "source_claims": [
+        "see examples/wifi-pilot/SOURCES.md"
+      ],
+      "viewer_understanding": "Indoors a radio signal bounces into many echoes; astronomy maths from a failed black-hole search separated them and rebuilt one clean signal.",
+      "original_meaning": "Echo-smeared signal in a room; astronomy maths built to find exploding black holes.",
+      "changed_meaning": "The same maths separates the room's echoes.",
+      "consequence": "One clean signal: a crucial step toward fast indoor Wi-Fi.",
+      "factual_limit": "Australia did not invent Wi-Fi; CSIRO patented a crucial technique. Device and money figures are CSIRO's own claims.",
+      "states": [
+        {
+          "role": "evidence",
+          "visible_state": "one signal pulse leaves a laptop and splits into several echoes off the room's walls",
+          "event_id": "ev-echo"
+        },
+        {
+          "role": "interpretation",
+          "visible_state": "the same smeared pulse is pulled apart into separate echoes and re-stacked",
+          "event_id": "ev-untangle"
+        },
+        {
+          "role": "consequence",
+          "visible_state": "one clean pulse arrives at the router",
+          "event_id": "ev-clean"
+        }
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "S1",
+      "subject": "a signal pulse leaving a laptop in a room",
+      "viewer_relationship": "travelling with the pulse across the room",
+      "action": "the pulse hits walls and splits into echoes that arrive late and overlap",
+      "visible_state": "many echoes reaching the router at once",
+      "handoff": "the smeared pulse (shape match)",
+      "camera": {
+        "type": "move",
+        "at_sec": 0,
+        "duration_sec": 3.0,
+        "focus": [
+          1400,
+          900
+        ],
+        "scale": 1.0,
+        "reason": "follow the pulse to show why indoor radio smears"
+      }
+    },
+    {
+      "id": "S2",
+      "subject": "a radio dish listening for an exploding black hole",
+      "viewer_relationship": "beneath the dish at night, looking up its beam",
+      "action": "a faint smeared blip arrives and nothing is found",
+      "visible_state": "empty sky; the maths left on a chalkboard",
+      "handoff": "the chalkboard maths sliding toward the smeared pulse",
+      "camera": {
+        "type": "cut",
+        "at_sec": 5,
+        "focus": [
+          3200,
+          700
+        ],
+        "scale": 1.0,
+        "reason": "match cut on the smeared shape: the failed search"
+      }
+    },
+    {
+      "id": "S3",
+      "subject": "the smeared pulse",
+      "viewer_relationship": "inside the signal, close enough to see its overlapping copies",
+      "action": "the maths pulls the copies apart and lines them up",
+      "visible_state": "echoes separated and re-stacked into one",
+      "handoff": "the rebuilt pulse leaving the frame",
+      "camera": {
+        "type": "cut",
+        "at_sec": 12,
+        "focus": [
+          1400,
+          2600
+        ],
+        "scale": 2.2,
+        "reason": "enter the mechanism where the change happens"
+      }
+    },
+    {
+      "id": "S4",
+      "subject": "the rebuilt pulse in the same room",
+      "viewer_relationship": "back in the room, travelling with the clean pulse",
+      "action": "one clean pulse reaches the router; the laptop loads",
+      "visible_state": "clean arrival",
+      "handoff": "a patent document sliding out from under the router",
+      "camera": {
+        "type": "cut",
+        "at_sec": 18,
+        "focus": [
+          1400,
+          900
+        ],
+        "scale": 1.0,
+        "reason": "return to the room with the solved problem"
+      }
+    },
+    {
+      "id": "S5",
+      "subject": "the patent, then everyday devices",
+      "viewer_relationship": "pulled back from the patent to a field of devices",
+      "action": "the patent line extends to devices; CSIRO's stated figures appear with attribution",
+      "visible_state": "patent connected to devices; figures attributed to CSIRO",
+      "camera": {
+        "type": "move",
+        "at_sec": 23,
+        "duration_sec": 1.5,
+        "focus": [
+          2600,
+          3600
+        ],
+        "scale": 0.7,
+        "reason": "reveal the scale of the consequence"
+      }
+    }
+  ]
+}

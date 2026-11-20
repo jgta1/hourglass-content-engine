@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "purpose": "Describe the central explanation and the spatial shot plan before animating. Agent working fields reviewed inside the story-direction review; not a new human form or proof of comprehension.",
+  "camera": {
+    "world": "#world",
+    "frame": [
+      540,
+      640
+    ]
+  },
+  "beats": [],
+  "shots": []
+}

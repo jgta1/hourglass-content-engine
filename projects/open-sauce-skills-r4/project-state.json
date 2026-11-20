@@ -1,0 +1,38 @@
+{
+ "contract_version": 4,
+ "project_id": "open-sauce-skills-r4",
+ "current_stage": "finished_preview_review",
+ "approved": {
+  "idea": true,
+  "script": true,
+  "storyboard": true,
+  "picture": false,
+  "voice": true,
+  "mix": false,
+  "render": false
+ },
+ "artifacts": {
+  "narration": "pending generation",
+  "word_timings": "word-timings.json (provider alignment + 0.15 s placement)",
+  "film": "index.html",
+  "cover": "cover.png, cover-4x5.png (source renders/cover/index.html)",
+  "captions": "CAPTIONS.md, captions.json",
+  "renders": {
+   "original-score": {
+    "file": "renders/original-score.mp4",
+    "sha256": "0b20386e967d50fa2896635a9ea4ec2de6bc4edc9e70c26d51f6f0bb81ff79cc",
+    "rendered_on": "2026-11-18"
+   },
+   "musicless": {
+    "file": "renders/musicless.mp4",
+    "sha256": "11476b2b0388fe024ca43ba34d37947628346128412a6e5125fb52ade745df89",
+    "rendered_on": "2026-11-18"
+   }
+  }
+ },
+ "story_type": "promotion",
+ "narration_chars": 1203,
+ "pending_items": [
+  "Check the current skill count before publication."
+ ]
+}

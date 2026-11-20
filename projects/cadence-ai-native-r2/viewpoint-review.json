@@ -1,0 +1,2066 @@
+{
+ "schema_version": 2,
+ "purpose": "Actual landing frame versus promised subject/viewpoint, per shot. Fill verdict (delivered | not_delivered), image_shows (what the frame actually shows) and reviewed_by after looking at the sheet. Not a taste or comprehension approval.",
+ "frames_inputs_sha256": "3d15878281ab45c39631a3a7b3e4a4346c37858f580baa7ac85d11093f88d6f1",
+ "sheet": "qa/viewpoint/3d15878281ab/viewpoint-sheet.png",
+ "sheets": [
+  "qa/viewpoint/3d15878281ab/viewpoint-sheet.png",
+  "qa/viewpoint/3d15878281ab/viewpoint-sheet-p02.png",
+  "qa/viewpoint/3d15878281ab/viewpoint-sheet-p03.png",
+  "qa/viewpoint/3d15878281ab/viewpoint-sheet-p04.png"
+ ],
+ "shots": [
+  {
+   "shot": "S1",
+   "frame": "qa/frames/3d15878281ab/007-ev-1bn-land.png",
+   "frame_sha256": "b9bb5b85e856132146ea1d41a9a9c9d4398d5f28c099044c49b1702d229aff1d",
+   "captured_at_sec": 2.14,
+   "promised_subject": "a property pipeline running off the frame",
+   "promised_view": "alongside the pipeline",
+   "verdict": "delivered",
+   "image_shows": "A row of property tiles (houses, townhouses, apartments, offices) running off both edges above an amber-framed '$1bn · PROPERTY PIPELINE' panel.",
+   "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+  },
+  {
+   "shot": "S2",
+   "frame": "qa/frames/3d15878281ab/025-ev-steps-preview.png",
+   "frame_sha256": "8a0c6fbc4e3315002bfff668ebc385fdcd881623d6237661db53568e74fa1aa1",
+   "captured_at_sec": 13.87,
+   "promised_subject": "Cadence's office: a two-storey office-warehouse with a sawtooth roof, then a side-on cut-away of the 36 people working inside",
+   "promised_view": "coming down from the street to the brick front, which lifts away into a side-on cut-away with depth (back benches by the windows, desk pods, a standing desk, a meeting table)",
+   "verdict": "delivered",
+   "image_shows": "A side-on cut-away of a two-storey office-warehouse under a sawtooth roof: back benches of smaller people by tall windows, desk pods of two facing each other, a standing desk, a meeting table under a wall screen, potted plants and pendant lights; most screens lit green with faces in the glow, amber tool badges above some, and step numbers 1-4 above the roof.",
+   "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+  },
+  {
+   "shot": "S3",
+   "frame": "qa/frames/3d15878281ab/031-ev-piles.png",
+   "frame_sha256": "47caef012c200832f7d1647a503d0fba1279472c8e9e1d0c6c3343833523a37a",
+   "captured_at_sec": 19.23,
+   "promised_subject": "one Cadence worker (the same person icon as the office, close up) at a normal desk and monitor",
+   "promised_view": "side-on beside the worker at their desk; the monitor faces us",
+   "verdict": "delivered",
+   "image_shows": "Side-on beside one worker drawn as the same person icon as the office, close up, at a timber desk with a normal-sized monitor facing us, a window wall and a pendant lamp behind; a small stack of books with a REPORTING tag lands beside the monitor.",
+   "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+  },
+  {
+   "shot": "S3b",
+   "frame": "qa/frames/3d15878281ab/040-ev-tabs.png",
+   "frame_sha256": "37b42e0fee84523f906cde70f14efe8635faac92e750f4e35c8448ea6dd36222",
+   "captured_at_sec": 23.66,
+   "promised_subject": "the worker's screen: a search-style question, a list of links, then tab after tab",
+   "promised_view": "pushed in close on the monitor",
+   "verdict": "delivered",
+   "image_shows": "Pushed in close on the monitor: the AI chat with 'drawdown notice template', 'Here are some links:' and three links, a row of browser tabs along the top and stacked windows ('Search: drawdown', 'Template (1).docx', 'What is a drawdown?') opened over the answer; book stacks along the bottom edge.",
+   "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+  },
+  {
+   "shot": "S3c",
+   "frame": "qa/frames/3d15878281ab/051-ev-not-engineers.png",
+   "frame_sha256": "f41128250b5d1a068ab0661728f2e89269003ca4fd29077b01b8157690d161ff",
+   "captured_at_sec": 29.63,
+   "promised_subject": "the worker buried: books stacked over the screen",
+   "promised_view": "pulled back out to the desk, beside the worker",
+   "verdict": "delivered",
+   "image_shows": "Pulled back to the desk beside the worker: books stacked in front of the monitor until it is covered, a taller stack beside it and a paper pile under the desk; the worker leans forward, slumped; an amber-outlined card above reads '“We're not software engineers.” · OPERATIONS MANAGER, CADENCE'.",
+   "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+  },
+  {
+   "shot": "S4",
+   "frame": "qa/frames/3d15878281ab/072-ev-email-count.png",
+   "frame_sha256": "d9713d59b8cf017966bb98be26e0fa1d5d72be588532fb1f369da180c3bbeb8b",
+   "captured_at_sec": 47.55,
+   "promised_subject": "step 1: the assistants' inbox",
+   "promised_view": "looking over the assistant's inbox",
+   "verdict": "delivered",
+   "image_shows": "'1 · One job first': the inbox window now holding only the counting figure '2,998 emails sorted in one week · WEEK TO 23 OCT' (still counting), with the separate badge 'A PERSON SENDS · NOTHING DELETED' below.",
+   "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+  },
+  {
+   "shot": "S5",
+   "frame": "qa/frames/3d15878281ab/084-ev-backup.png",
+   "frame_sha256": "99b1db5e1bad397a8ef76ca61a18ea77c294dba2a46ea7dff48d1da1ea978ec9",
+   "captured_at_sec": 55.63,
+   "promised_subject": "step 2: the company brain",
+   "promised_view": "facing the brain as it connects",
+   "verdict": "delivered",
+   "image_shows": "'2 · A company brain': a large centred brain connected to SharePoint and Email, with a document line down to 'Cadence's own GitHub · BACKED UP'.",
+   "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+  },
+  {
+   "shot": "S6",
+   "frame": "qa/frames/3d15878281ab/095-ev-shared.png",
+   "frame_sha256": "a4f6e07dfecb025fecccf6a1d795670fa6e1ce0ab5e02b7ab1fb9eb89e30163f",
+   "captured_at_sec": 62.51,
+   "promised_subject": "step 3: shared skills at work",
+   "promised_view": "facing two skills as they run",
+   "verdict": "delivered",
+   "image_shows": "'3 · Shared skills': a ticked Sign-off sheet and a Drawdown notice draft, 'ANYONE IN THE OFFICE CAN USE THEM' with six people holding copies.",
+   "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+  },
+  {
+   "shot": "S7",
+   "frame": "qa/frames/3d15878281ab/104-ev-team-tools.png",
+   "frame_sha256": "dda7a9ebcb59bfd8f4bb1039bbe39f8a8b215183f8c8243bf3f57961486e0e6a",
+   "captured_at_sec": 67.91,
+   "promised_subject": "step 4: the fortnightly sessions",
+   "promised_view": "facing the team calendar",
+   "verdict": "delivered",
+   "image_shows": "'4 · Teach the team': a W1-W8 calendar with fortnightly sessions marked, 'A WORKING SESSION EVERY FORTNIGHT', five people with amber ticks and 'SO THE TEAM CAN BUILD'.",
+   "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+  },
+  {
+   "shot": "S8",
+   "frame": "qa/frames/3d15878281ab/118-ev-presentations.png",
+   "frame_sha256": "658bf305bfcb93d7d703fd03c01683c3efa4dba203ddfeb527238bf428662746",
+   "captured_at_sec": 80.27,
+   "promised_subject": "what the team built",
+   "promised_view": "facing the team's own tools",
+   "verdict": "delivered",
+   "image_shows": "What the team built: a finance numbers chart 'Built by someone in finance', a 'New deal' card with folders, and 'Presentations: \"half the time, at least\"'.",
+   "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+  },
+  {
+   "shot": "S9",
+   "frame": "qa/frames/3d15878281ab/121-ev-quote.png",
+   "frame_sha256": "9510fb8c968e88a7961bfdd9f9b5ea392ac1bc4b2eaeef70cf6b3169b8ff456e",
+   "captured_at_sec": 82.09,
+   "promised_subject": "the operations manager's quote",
+   "promised_view": "facing the quote",
+   "verdict": "delivered",
+   "image_shows": "The centred quote 'This space moves so fast, you need to have someone in your corner.' with the operations manager credit, lines dimmed before they are spoken.",
+   "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+  },
+  {
+   "shot": "S10",
+   "frame": "qa/frames/3d15878281ab/127-ev-cta-turn.png",
+   "frame_sha256": "5894dac66cf634c42377213190493edf2c9e9b7f66ae8264d6b09d18685ba1a2",
+   "captured_at_sec": 90.49,
+   "promised_subject": "a search box",
+   "promised_view": "facing a search box as it becomes the Hourglass offer",
+   "verdict": "delivered",
+   "image_shows": "'STILL USING AI LIKE THIS?' above a large green pill reading 'Talk to Hourglass →' (the search box after it turns).",
+   "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+  },
+  {
+   "shot": "S11",
+   "frame": "qa/frames/3d15878281ab/131-end-card.png",
+   "frame_sha256": "12b7e6b211c2c3744d153a4fc6074066ae52215deee68e8ba83113e3b4c5edf8",
+   "captured_at_sec": 95.23,
+   "promised_subject": "the Hourglass end card",
+   "promised_view": "clean field",
+   "verdict": "delivered",
+   "image_shows": "End card: 'hourglass ai', '30-minute call · We'll find the 3 jobs eating your team's week · THEHOURGLASS.AI' and credits.",
+   "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+  }
+ ],
+ "history": [
+  {
+   "frames_inputs_sha256": "b9e88961b4a94b1592f3fc021b534f4f402dd1b70a5ec1eaa706ee34bfb5ca04",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/b9e88961b4a9/004-ev-1bn.png",
+     "frame_sha256": "df4634536ab76cc6f666c9bb1938517a8e7fff22a78380774af82de19049f0be",
+     "captured_at_sec": 0.99,
+     "promised_subject": "a property pipeline running off the frame",
+     "promised_view": "alongside the pipeline",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/b9e88961b4a9/019-ev-steps-preview.png",
+     "frame_sha256": "80d7fe2ffd252f5ab3c19414b40180311caa0c373bd51bece4458560a1ce8ec7",
+     "captured_at_sec": 13.87,
+     "promised_subject": "the office of 36 desks",
+     "promised_view": "pulling back to see the whole office",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/b9e88961b4a9/031-ev-not-engineers.png",
+     "frame_sha256": "2b3eadfb199a5e86ac770c6c5d8610b413a44ff9e5641d220286eab036953957",
+     "captured_at_sec": 29.63,
+     "promised_subject": "Cadence's workload and its search box",
+     "promised_view": "at a desk buried in work",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/b9e88961b4a9/049-ev-email-count.png",
+     "frame_sha256": "6764e70fefabe13c871981ba0d6d77846a0cfe6eb8644fc302c3aadd386c4b4c",
+     "captured_at_sec": 47.55,
+     "promised_subject": "step 1: the assistants' inbox",
+     "promised_view": "looking over the assistant's inbox",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/b9e88961b4a9/061-ev-backup.png",
+     "frame_sha256": "f278fffb2e778b1d036e3e751cf50d3b36f0e682444958be9a555c6cceafc751",
+     "captured_at_sec": 55.63,
+     "promised_subject": "step 2: the company brain",
+     "promised_view": "facing the brain as it connects",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/b9e88961b4a9/072-ev-shared.png",
+     "frame_sha256": "c61877d3cafd1fb1d363c0bb4bd6584bc9e26ffd64c191a4291c2d6648df5393",
+     "captured_at_sec": 62.51,
+     "promised_subject": "step 3: shared skills at work",
+     "promised_view": "over the desk as skills run",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/b9e88961b4a9/081-ev-team-tools.png",
+     "frame_sha256": "d255453a91d0e1d2eb29018505dbc5e1f562f86d0d92c80da6ea5aba87628b00",
+     "captured_at_sec": 67.91,
+     "promised_subject": "step 4: the fortnightly sessions",
+     "promised_view": "facing the team calendar",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/b9e88961b4a9/095-ev-presentations.png",
+     "frame_sha256": "1c5d0814450ed48b51c359d76574a59d4df7901520fa667b648af2b3c4110ccc",
+     "captured_at_sec": 80.27,
+     "promised_subject": "what the team built",
+     "promised_view": "among the team's own tools",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/b9e88961b4a9/098-ev-quote.png",
+     "frame_sha256": "9ee3f5b4f00ec75661e3ffab868c88a1786fec5aaf2bf96de62e61ab2dbbb0b3",
+     "captured_at_sec": 82.19,
+     "promised_subject": "the operations manager's quote",
+     "promised_view": "facing the quote",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S10",
+     "frame": "qa/frames/b9e88961b4a9/101-ev-callback.png",
+     "frame_sha256": "787fafeb00189511d6e5e88f7cc8b213b41160043b5b754743f65a55b8c51f95",
+     "captured_at_sec": 88.11,
+     "promised_subject": "the search box from the opening",
+     "promised_view": "back at the desk",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S11",
+     "frame": "qa/frames/b9e88961b4a9/105-end-card.png",
+     "frame_sha256": "d9803e75784caa4d8703844381dc00e50b3cb66b8a5027c464c45fda97e14e61",
+     "captured_at_sec": 94.77,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    }
+   ]
+  },
+  {
+   "frames_inputs_sha256": "5c78bbbe7de59700d25500452324c117964e56a7474d7368cfac9d468cda031c",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/5c78bbbe7de5/004-ev-1bn.png",
+     "frame_sha256": "df4634536ab76cc6f666c9bb1938517a8e7fff22a78380774af82de19049f0be",
+     "captured_at_sec": 0.99,
+     "promised_subject": "a property pipeline running off the frame",
+     "promised_view": "alongside the pipeline",
+     "verdict": "delivered",
+     "image_shows": "Close alongside the pipeline: a row of property tiles running off both edges with the amber '$1bn pipeline' stamp below.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/5c78bbbe7de5/019-ev-steps-preview.png",
+     "frame_sha256": "80d7fe2ffd252f5ab3c19414b40180311caa0c373bd51bece4458560a1ce8ec7",
+     "captured_at_sec": 13.87,
+     "promised_subject": "the office of 36 desks",
+     "promised_view": "pulling back to see the whole office",
+     "verdict": "delivered",
+     "image_shows": "Pulled back: the pipeline along the top, the 36-desk office below with most monitors lit green and tool badges, tag '7 WEEKS LATER · MOST', and the numbered markers 1–4 underneath.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/5c78bbbe7de5/031-ev-not-engineers.png",
+     "frame_sha256": "2b3eadfb199a5e86ac770c6c5d8610b413a44ff9e5641d220286eab036953957",
+     "captured_at_sec": 29.63,
+     "promised_subject": "Cadence's workload and its search box",
+     "promised_view": "facing the workload and the search box",
+     "verdict": "delivered",
+     "image_shows": "The search box 'Ask AI anything…', the quote 'a glorified Google search engine' (Cadence team), three paper piles labelled reporting, compliance, presentations, and the card 'We're not software engineers.' (operations manager).",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/5c78bbbe7de5/049-ev-email-count.png",
+     "frame_sha256": "6764e70fefabe13c871981ba0d6d77846a0cfe6eb8644fc302c3aadd386c4b4c",
+     "captured_at_sec": 47.55,
+     "promised_subject": "step 1: the assistants' inbox",
+     "promised_view": "looking over the assistant's inbox",
+     "verdict": "delivered",
+     "image_shows": "Step 1: numeral 1 and 'One job first'; the inbox with five emails all carrying green correct labels; 'Draft reply ready · A PERSON SENDS', 'NEVER SENDS OR DELETES', '3,686 emails in one week · week to 23 Oct'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/5c78bbbe7de5/061-ev-backup.png",
+     "frame_sha256": "f278fffb2e778b1d036e3e751cf50d3b36f0e682444958be9a555c6cceafc751",
+     "captured_at_sec": 55.63,
+     "promised_subject": "step 2: the company brain",
+     "promised_view": "facing the brain as it connects",
+     "verdict": "delivered",
+     "image_shows": "Step 2: numeral 2 'A company brain'; the brain node linked to SharePoint and Email; a copy below it going to 'Cadence's own GitHub · BACKED UP'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/5c78bbbe7de5/072-ev-shared.png",
+     "frame_sha256": "c61877d3cafd1fb1d363c0bb4bd6584bc9e26ffd64c191a4291c2d6648df5393",
+     "captured_at_sec": 62.51,
+     "promised_subject": "step 3: shared skills at work",
+     "promised_view": "facing two skills as they run",
+     "verdict": "delivered",
+     "image_shows": "Step 3: numeral 3 'Shared skills'; the sign-off sheet filled with a green tick beside the drawdown notice marked DRAFT; 'ANYONE IN THE OFFICE CAN USE THEM' with copies on six desks.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/5c78bbbe7de5/081-ev-team-tools.png",
+     "frame_sha256": "d255453a91d0e1d2eb29018505dbc5e1f562f86d0d92c80da6ea5aba87628b00",
+     "captured_at_sec": 67.91,
+     "promised_subject": "step 4: the fortnightly sessions",
+     "promised_view": "facing the team calendar",
+     "verdict": "delivered",
+     "image_shows": "Step 4: numeral 4 'Teach the team'; eight week columns with sessions marked in W2, W4, W6, W8; 'A WORKING SESSION EVERY FORTNIGHT'; five team members with tool badges; 'SO THE TEAM CAN BUILD'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/5c78bbbe7de5/095-ev-presentations.png",
+     "frame_sha256": "1c5d0814450ed48b51c359d76574a59d4df7901520fa667b648af2b3c4110ccc",
+     "captured_at_sec": 80.27,
+     "promised_subject": "what the team built",
+     "promised_view": "facing the team's own tools",
+     "verdict": "delivered",
+     "image_shows": "The team's tools: finance numbers site with bar chart and 'Built by someone in finance', 'New deal' with folders, presentations row with the quote 'half the time, at least'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/5c78bbbe7de5/098-ev-quote.png",
+     "frame_sha256": "4953b36d135d0c1ed7c69aa48e8bb36f042df60688cc0a3157b212ad1b91ad5e",
+     "captured_at_sec": 82.19,
+     "promised_subject": "the operations manager's quote",
+     "promised_view": "facing the quote",
+     "verdict": "delivered",
+     "image_shows": "The whole quote on the cut, dimmed: 'This space moves so fast, you need to have someone in your corner.' with the attribution 'Operations manager, Cadence Property Group'; lines light as they are spoken.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S10",
+     "frame": "qa/frames/5c78bbbe7de5/101-ev-callback.png",
+     "frame_sha256": "787fafeb00189511d6e5e88f7cc8b213b41160043b5b754743f65a55b8c51f95",
+     "captured_at_sec": 88.11,
+     "promised_subject": "the search box from the opening",
+     "promised_view": "back at the search box",
+     "verdict": "delivered",
+     "image_shows": "Back at the search box with the 'glorified Google search engine' quote above a green 'Talk to Hourglass →' card.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S11",
+     "frame": "qa/frames/5c78bbbe7de5/105-end-card.png",
+     "frame_sha256": "d9803e75784caa4d8703844381dc00e50b3cb66b8a5027c464c45fda97e14e61",
+     "captured_at_sec": 94.77,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field",
+     "verdict": "delivered",
+     "image_shows": "End card: hourglass ai wordmark, '30-minute call · We'll find the 3 jobs eating your team's week · THEHOURGLASS.AI', source, estimates and music credit.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    }
+   ]
+  },
+  {
+   "frames_inputs_sha256": "7a3050eb255a66e86cc4de23b721d90372d803054f138ea7fcd3ac1d7eb60cd8",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/7a3050eb255a/007-ev-1bn-land.png",
+     "frame_sha256": "41d6ae52cdb34af73b7aa6cf1947123890741797a73ca45fbefee18b6d526360",
+     "captured_at_sec": 2.14,
+     "promised_subject": "a property pipeline running off the frame",
+     "promised_view": "alongside the pipeline",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/7a3050eb255a/022-ev-steps-preview.png",
+     "frame_sha256": "927653bc45fc5b9311158e83d12ce3262f941804d471458d7ed793d5c96614b3",
+     "captured_at_sec": 13.87,
+     "promised_subject": "the office of 36 desks",
+     "promised_view": "pulling back to see the whole office",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/7a3050eb255a/028-ev-piles.png",
+     "frame_sha256": "615794b66ec4d43836e1ba39ca6a87ce15247d31b74f3ad631be43dab939d264",
+     "captured_at_sec": 19.23,
+     "promised_subject": "Cadence's workload and its search box",
+     "promised_view": "facing the workload and the search box",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S3b",
+     "frame": "qa/frames/7a3050eb255a/034-ev-not-engineers.png",
+     "frame_sha256": "294db367eabc3d25e70a7937118a1c9c90cab2afa69f834911189d82c67cf1c0",
+     "captured_at_sec": 29.63,
+     "promised_subject": "the laptop's search box on the buried desk",
+     "promised_view": "pushing in over the desk to the laptop",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/7a3050eb255a/055-ev-email-count.png",
+     "frame_sha256": "67e91c740d48b7a099e3961f9026db0d9bedd688c2a18367b1bf42fa518192ae",
+     "captured_at_sec": 47.55,
+     "promised_subject": "step 1: the assistants' inbox",
+     "promised_view": "looking over the assistant's inbox",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/7a3050eb255a/067-ev-backup.png",
+     "frame_sha256": "ac2cfb585452ba09a92fe89ffea3abfb63f8789dedad703b0ed07c56e8086417",
+     "captured_at_sec": 55.63,
+     "promised_subject": "step 2: the company brain",
+     "promised_view": "facing the brain as it connects",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/7a3050eb255a/078-ev-shared.png",
+     "frame_sha256": "e53f4afc124ef8dce54e1a0807fe99b42c483f82a4150312f290c1947baca216",
+     "captured_at_sec": 62.51,
+     "promised_subject": "step 3: shared skills at work",
+     "promised_view": "facing two skills as they run",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/7a3050eb255a/087-ev-team-tools.png",
+     "frame_sha256": "3494583eda50da5a3f0718e790966e5a3847c2daa1ac4bb22d7f91f0ccee22e1",
+     "captured_at_sec": 67.91,
+     "promised_subject": "step 4: the fortnightly sessions",
+     "promised_view": "facing the team calendar",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/7a3050eb255a/101-ev-presentations.png",
+     "frame_sha256": "d1369c570e441bbc0a624ea7207f1fd672a74ac7e51113627890ff3919685932",
+     "captured_at_sec": 80.27,
+     "promised_subject": "what the team built",
+     "promised_view": "facing the team's own tools",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/7a3050eb255a/104-ev-quote.png",
+     "frame_sha256": "8ba74db9db19cb698eb860d818aae10e141e2128853bfa1761a2d8a4b36fb429",
+     "captured_at_sec": 82.19,
+     "promised_subject": "the operations manager's quote",
+     "promised_view": "facing the quote",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S10",
+     "frame": "qa/frames/7a3050eb255a/110-ev-cta-turn.png",
+     "frame_sha256": "e56bc5022eea76277099a49e8b9671c13ac566a2d868a0c29c4ebbea0ea87103",
+     "captured_at_sec": 90.03,
+     "promised_subject": "a search box",
+     "promised_view": "facing a search box as it becomes the Hourglass offer",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S11",
+     "frame": "qa/frames/7a3050eb255a/114-end-card.png",
+     "frame_sha256": "ae5f642a898c2c83b90aa8ed6396bc262d71893f3d91f1ab90674361c9dac381",
+     "captured_at_sec": 94.77,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    }
+   ]
+  },
+  {
+   "frames_inputs_sha256": "fd87d8e41da043efe6060a5b5605c70bb562e4df85983dddc7a226b8d3a9b85a",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/fd87d8e41da0/007-ev-1bn-land.png",
+     "frame_sha256": "68d7ea8b417d3ef4ef346cdfd6c01951fe3d8b155cad4533e07277cc8a1e193b",
+     "captured_at_sec": 2.14,
+     "promised_subject": "a property pipeline running off the frame",
+     "promised_view": "alongside the pipeline",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/fd87d8e41da0/022-ev-steps-preview.png",
+     "frame_sha256": "927653bc45fc5b9311158e83d12ce3262f941804d471458d7ed793d5c96614b3",
+     "captured_at_sec": 13.87,
+     "promised_subject": "the office of 36 desks",
+     "promised_view": "pulling back to see the whole office",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/fd87d8e41da0/028-ev-piles.png",
+     "frame_sha256": "615794b66ec4d43836e1ba39ca6a87ce15247d31b74f3ad631be43dab939d264",
+     "captured_at_sec": 19.23,
+     "promised_subject": "Cadence's workload and its search box",
+     "promised_view": "facing the workload and the search box",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S3b",
+     "frame": "qa/frames/fd87d8e41da0/034-ev-not-engineers.png",
+     "frame_sha256": "294db367eabc3d25e70a7937118a1c9c90cab2afa69f834911189d82c67cf1c0",
+     "captured_at_sec": 29.63,
+     "promised_subject": "the laptop's search box on the buried desk",
+     "promised_view": "pushing in over the desk to the laptop",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/fd87d8e41da0/055-ev-email-count.png",
+     "frame_sha256": "661251a33a6e7cfa783a076dc5bcdf1894f990b222a8a7e077edc184f699bb75",
+     "captured_at_sec": 47.55,
+     "promised_subject": "step 1: the assistants' inbox",
+     "promised_view": "looking over the assistant's inbox",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/fd87d8e41da0/067-ev-backup.png",
+     "frame_sha256": "ac2cfb585452ba09a92fe89ffea3abfb63f8789dedad703b0ed07c56e8086417",
+     "captured_at_sec": 55.63,
+     "promised_subject": "step 2: the company brain",
+     "promised_view": "facing the brain as it connects",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/fd87d8e41da0/078-ev-shared.png",
+     "frame_sha256": "e53f4afc124ef8dce54e1a0807fe99b42c483f82a4150312f290c1947baca216",
+     "captured_at_sec": 62.51,
+     "promised_subject": "step 3: shared skills at work",
+     "promised_view": "facing two skills as they run",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/fd87d8e41da0/087-ev-team-tools.png",
+     "frame_sha256": "3494583eda50da5a3f0718e790966e5a3847c2daa1ac4bb22d7f91f0ccee22e1",
+     "captured_at_sec": 67.91,
+     "promised_subject": "step 4: the fortnightly sessions",
+     "promised_view": "facing the team calendar",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/fd87d8e41da0/101-ev-presentations.png",
+     "frame_sha256": "d1369c570e441bbc0a624ea7207f1fd672a74ac7e51113627890ff3919685932",
+     "captured_at_sec": 80.27,
+     "promised_subject": "what the team built",
+     "promised_view": "facing the team's own tools",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/fd87d8e41da0/104-ev-quote.png",
+     "frame_sha256": "8ba74db9db19cb698eb860d818aae10e141e2128853bfa1761a2d8a4b36fb429",
+     "captured_at_sec": 82.19,
+     "promised_subject": "the operations manager's quote",
+     "promised_view": "facing the quote",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S10",
+     "frame": "qa/frames/fd87d8e41da0/110-ev-cta-turn.png",
+     "frame_sha256": "e56bc5022eea76277099a49e8b9671c13ac566a2d868a0c29c4ebbea0ea87103",
+     "captured_at_sec": 90.03,
+     "promised_subject": "a search box",
+     "promised_view": "facing a search box as it becomes the Hourglass offer",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S11",
+     "frame": "qa/frames/fd87d8e41da0/114-end-card.png",
+     "frame_sha256": "ae5f642a898c2c83b90aa8ed6396bc262d71893f3d91f1ab90674361c9dac381",
+     "captured_at_sec": 94.77,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    }
+   ]
+  },
+  {
+   "frames_inputs_sha256": "162a196a4ff0fa1a084b285142993ca7f3d8251af547fc1009fd484bd776b549",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/162a196a4ff0/007-ev-1bn-land.png",
+     "frame_sha256": "68d7ea8b417d3ef4ef346cdfd6c01951fe3d8b155cad4533e07277cc8a1e193b",
+     "captured_at_sec": 2.14,
+     "promised_subject": "a property pipeline running off the frame",
+     "promised_view": "alongside the pipeline",
+     "verdict": "delivered",
+     "image_shows": "Close alongside the pipeline: property tiles running off both edges above an amber box where '$1bn' has landed over 'PROPERTY PIPELINE'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/162a196a4ff0/022-ev-steps-preview.png",
+     "frame_sha256": "927653bc45fc5b9311158e83d12ce3262f941804d471458d7ed793d5c96614b3",
+     "captured_at_sec": 13.87,
+     "promised_subject": "the office of 36 desks",
+     "promised_view": "pulling back to see the whole office",
+     "verdict": "delivered",
+     "image_shows": "Pulled back: the pipeline along the top, 36 desks below with most monitors lit and tool badges, '7 WEEKS LATER · MOST', and the numbered markers 1–4.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/162a196a4ff0/028-ev-piles.png",
+     "frame_sha256": "615794b66ec4d43836e1ba39ca6a87ce15247d31b74f3ad631be43dab939d264",
+     "captured_at_sec": 19.23,
+     "promised_subject": "Cadence's workload and its search box",
+     "promised_view": "facing the workload and the search box",
+     "verdict": "delivered",
+     "image_shows": "A desk in perspective with a tall paper pile on the left and a laptop showing 'Ask AI anything…'; more piles building.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S3b",
+     "frame": "qa/frames/162a196a4ff0/034-ev-not-engineers.png",
+     "frame_sha256": "294db367eabc3d25e70a7937118a1c9c90cab2afa69f834911189d82c67cf1c0",
+     "captured_at_sec": 29.63,
+     "promised_subject": "the laptop's search box on the buried desk",
+     "promised_view": "pushing in over the desk to the laptop",
+     "verdict": "delivered",
+     "image_shows": "Pushed in over the desk: the operations manager's quote 'We're not software engineers.' in a bubble above the laptop's search box, paper piles on both sides.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/162a196a4ff0/055-ev-email-count.png",
+     "frame_sha256": "661251a33a6e7cfa783a076dc5bcdf1894f990b222a8a7e077edc184f699bb75",
+     "captured_at_sec": 47.55,
+     "promised_subject": "step 1: the assistants' inbox",
+     "promised_view": "looking over the assistant's inbox",
+     "verdict": "delivered",
+     "image_shows": "Step 1 on a monitor: the inbox dimmed behind a large green panel counting up the emails ('emails sorted in one week · week to 23 Oct'); below, 'Draft reply ready · AI drafts it', a green SEND button and 'Safeguard: a person sends · nothing deleted'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/162a196a4ff0/067-ev-backup.png",
+     "frame_sha256": "ac2cfb585452ba09a92fe89ffea3abfb63f8789dedad703b0ed07c56e8086417",
+     "captured_at_sec": 55.63,
+     "promised_subject": "step 2: the company brain",
+     "promised_view": "facing the brain as it connects",
+     "verdict": "delivered",
+     "image_shows": "Step 2: '2 · A company brain'; a brain icon linked to SharePoint and Email, a copy going down to 'Cadence's own GitHub · BACKED UP'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/162a196a4ff0/078-ev-shared.png",
+     "frame_sha256": "e53f4afc124ef8dce54e1a0807fe99b42c483f82a4150312f290c1947baca216",
+     "captured_at_sec": 62.51,
+     "promised_subject": "step 3: shared skills at work",
+     "promised_view": "facing two skills as they run",
+     "verdict": "delivered",
+     "image_shows": "Step 3: '3 · Shared skills'; the sign-off sheet filled with a green tick, the drawdown notice marked DRAFT, 'Anyone in the office can use them' with copies on six desks.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/162a196a4ff0/087-ev-team-tools.png",
+     "frame_sha256": "3494583eda50da5a3f0718e790966e5a3847c2daa1ac4bb22d7f91f0ccee22e1",
+     "captured_at_sec": 67.91,
+     "promised_subject": "step 4: the fortnightly sessions",
+     "promised_view": "facing the team calendar",
+     "verdict": "delivered",
+     "image_shows": "Step 4: '4 · Teach the team'; eight week columns with sessions in W2, W4, W6, W8; five team members with tool badges; 'So the team can build'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/162a196a4ff0/101-ev-presentations.png",
+     "frame_sha256": "d1369c570e441bbc0a624ea7207f1fd672a74ac7e51113627890ff3919685932",
+     "captured_at_sec": 80.27,
+     "promised_subject": "what the team built",
+     "promised_view": "facing the team's own tools",
+     "verdict": "delivered",
+     "image_shows": "The team's tools: a finance numbers site with bars and 'Built by someone in finance', 'New deal' with folders, and presentations at 'half the time, at least'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/162a196a4ff0/104-ev-quote.png",
+     "frame_sha256": "8ba74db9db19cb698eb860d818aae10e141e2128853bfa1761a2d8a4b36fb429",
+     "captured_at_sec": 82.19,
+     "promised_subject": "the operations manager's quote",
+     "promised_view": "facing the quote",
+     "verdict": "delivered",
+     "image_shows": "The whole quote on the cut, dimmed and centred: 'This space moves so fast, you need to have someone in your corner.' with the operations manager's attribution; lines light as spoken.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S10",
+     "frame": "qa/frames/162a196a4ff0/110-ev-cta-turn.png",
+     "frame_sha256": "3b17fb83a57783e079aebd038feeb09aa17600dba906174bc4c2f74f81dd651e",
+     "captured_at_sec": 90.03,
+     "promised_subject": "a search box",
+     "promised_view": "facing a search box as it becomes the Hourglass offer",
+     "verdict": "delivered",
+     "image_shows": "'STILL USING AI LIKE THIS?' above a green bar reading 'Talk to Hourglass →'; the search placeholder and icon have faded out.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S11",
+     "frame": "qa/frames/162a196a4ff0/114-end-card.png",
+     "frame_sha256": "ae5f642a898c2c83b90aa8ed6396bc262d71893f3d91f1ab90674361c9dac381",
+     "captured_at_sec": 94.77,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field",
+     "verdict": "delivered",
+     "image_shows": "End card: hourglass ai wordmark, '30-minute call · We'll find the 3 jobs eating your team's week · THEHOURGLASS.AI', source, estimates and music credit.",
+     "reviewed_by": "operator agent (Claude), 2026-11-11; agent verdict from the landing frame, not human approval"
+    }
+   ]
+  },
+  {
+   "frames_inputs_sha256": "7f72bb3e4064e4173dd57443f4cb4611773eef5d65d1eefa91b1b7b94ef2aa06",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/7f72bb3e4064/007-ev-1bn-land.png",
+     "frame_sha256": "5c5150ace140445b46d13dd3ca91895161b31430045094089923519f4a237336",
+     "captured_at_sec": 2.14,
+     "promised_subject": "a property pipeline running off the frame",
+     "promised_view": "alongside the pipeline",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/7f72bb3e4064/022-ev-steps-preview.png",
+     "frame_sha256": "927653bc45fc5b9311158e83d12ce3262f941804d471458d7ed793d5c96614b3",
+     "captured_at_sec": 13.87,
+     "promised_subject": "the office of 36 desks",
+     "promised_view": "pulling back to see the whole office",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/7f72bb3e4064/028-ev-piles.png",
+     "frame_sha256": "5677888e40b9881b6c16e9663e5901c83fbb642cbaf55180959d0c99cae5115a",
+     "captured_at_sec": 19.23,
+     "promised_subject": "Cadence's workload and its search box",
+     "promised_view": "facing the workload and the search box",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S3b",
+     "frame": "qa/frames/7f72bb3e4064/034-ev-not-engineers.png",
+     "frame_sha256": "b0b6139a43d9c17d1f3e5559cffc49fd9597ecf64fd584ef245b244a508725b3",
+     "captured_at_sec": 29.63,
+     "promised_subject": "the laptop's search box on the buried desk",
+     "promised_view": "pushing in over the desk to the laptop",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/7f72bb3e4064/055-ev-email-count.png",
+     "frame_sha256": "cfc8574b53032bc536477af9f89d83db967d7b67e305823c4dfa0f4512984de6",
+     "captured_at_sec": 47.55,
+     "promised_subject": "step 1: the assistants' inbox",
+     "promised_view": "looking over the assistant's inbox",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/7f72bb3e4064/067-ev-backup.png",
+     "frame_sha256": "84e971c11eb6a1113fce09aed332281e27f41cbc48261144b8a658fbd0f858db",
+     "captured_at_sec": 55.63,
+     "promised_subject": "step 2: the company brain",
+     "promised_view": "facing the brain as it connects",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/7f72bb3e4064/078-ev-shared.png",
+     "frame_sha256": "3c2ad9ec757d1fc70d97d96a513da9720f9af59652c5a7443158fb39e0ea57ba",
+     "captured_at_sec": 62.51,
+     "promised_subject": "step 3: shared skills at work",
+     "promised_view": "facing two skills as they run",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/7f72bb3e4064/087-ev-team-tools.png",
+     "frame_sha256": "38cf173e57d6521b22e26b4fecffa4cd7bd7fd1c019100de1b7cf950e6700d37",
+     "captured_at_sec": 67.91,
+     "promised_subject": "step 4: the fortnightly sessions",
+     "promised_view": "facing the team calendar",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/7f72bb3e4064/101-ev-presentations.png",
+     "frame_sha256": "e280e572a6303acd82b713f081c44a9a955315a10c9e0479b5852bb6d4b1143f",
+     "captured_at_sec": 80.27,
+     "promised_subject": "what the team built",
+     "promised_view": "facing the team's own tools",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/7f72bb3e4064/104-ev-quote.png",
+     "frame_sha256": "70f1641cae8fa92fc9acc8118ba63187cbef9305c3f04641c4986db1d6109602",
+     "captured_at_sec": 82.19,
+     "promised_subject": "the operations manager's quote",
+     "promised_view": "facing the quote",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S10",
+     "frame": "qa/frames/7f72bb3e4064/110-ev-cta-turn.png",
+     "frame_sha256": "3b17fb83a57783e079aebd038feeb09aa17600dba906174bc4c2f74f81dd651e",
+     "captured_at_sec": 90.03,
+     "promised_subject": "a search box",
+     "promised_view": "facing a search box as it becomes the Hourglass offer",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S11",
+     "frame": "qa/frames/7f72bb3e4064/114-end-card.png",
+     "frame_sha256": "ae5f642a898c2c83b90aa8ed6396bc262d71893f3d91f1ab90674361c9dac381",
+     "captured_at_sec": 94.77,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    }
+   ]
+  },
+  {
+   "frames_inputs_sha256": "9d31b96dbd667243801eb682a088fc60fbb7b44b6bcf03411be076e642d1dfdb",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/9d31b96dbd66/007-ev-1bn-land.png",
+     "frame_sha256": "5c5150ace140445b46d13dd3ca91895161b31430045094089923519f4a237336",
+     "captured_at_sec": 2.14,
+     "promised_subject": "a property pipeline running off the frame",
+     "promised_view": "alongside the pipeline",
+     "verdict": "delivered",
+     "image_shows": "Close alongside the pipeline: property tiles running off both edges above an amber box where '$1bn' has landed over 'PROPERTY PIPELINE'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-15; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/9d31b96dbd66/022-ev-steps-preview.png",
+     "frame_sha256": "927653bc45fc5b9311158e83d12ce3262f941804d471458d7ed793d5c96614b3",
+     "captured_at_sec": 13.87,
+     "promised_subject": "the office of 36 desks",
+     "promised_view": "pulling back to see the whole office",
+     "verdict": "delivered",
+     "image_shows": "Pulled back: the pipeline along the top, 36 desks below with most monitors lit and tool badges, '7 WEEKS LATER · MOST', and the numbered markers 1–4.",
+     "reviewed_by": "operator agent (Claude), 2026-11-15; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/9d31b96dbd66/028-ev-piles.png",
+     "frame_sha256": "5677888e40b9881b6c16e9663e5901c83fbb642cbaf55180959d0c99cae5115a",
+     "captured_at_sec": 19.23,
+     "promised_subject": "Cadence's workload and its search box",
+     "promised_view": "facing the workload and the search box",
+     "verdict": "delivered",
+     "image_shows": "A desk in perspective with a tall paper pile on the left and a laptop showing 'Ask AI anything…'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-15; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S3b",
+     "frame": "qa/frames/9d31b96dbd66/034-ev-not-engineers.png",
+     "frame_sha256": "b0b6139a43d9c17d1f3e5559cffc49fd9597ecf64fd584ef245b244a508725b3",
+     "captured_at_sec": 29.63,
+     "promised_subject": "the laptop's search box on the buried desk",
+     "promised_view": "pushing in over the desk to the laptop",
+     "verdict": "delivered",
+     "image_shows": "Pushed in over the desk: the operations manager's quote 'We're not software engineers.' in a bubble above the laptop's search box, paper piles on both sides.",
+     "reviewed_by": "operator agent (Claude), 2026-11-15; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/9d31b96dbd66/055-ev-email-count.png",
+     "frame_sha256": "cfc8574b53032bc536477af9f89d83db967d7b67e305823c4dfa0f4512984de6",
+     "captured_at_sec": 47.55,
+     "promised_subject": "step 1: the assistants' inbox",
+     "promised_view": "looking over the assistant's inbox",
+     "verdict": "delivered",
+     "image_shows": "Step 1 on a monitor: the inbox dimmed behind a large green panel mid count-up (2,998 on its way to 3,686 · 'emails sorted in one week · week to 23 Oct'); below, 'Draft reply ready · AI drafts it', a green SEND button and 'Safeguard: a person sends · nothing deleted'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-15; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/9d31b96dbd66/067-ev-backup.png",
+     "frame_sha256": "84e971c11eb6a1113fce09aed332281e27f41cbc48261144b8a658fbd0f858db",
+     "captured_at_sec": 55.63,
+     "promised_subject": "step 2: the company brain",
+     "promised_view": "facing the brain as it connects",
+     "verdict": "delivered",
+     "image_shows": "Step 2: '2 · A company brain'; a brain icon linked to SharePoint and Email, a copy going down to 'Cadence's own GitHub · BACKED UP'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-15; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/9d31b96dbd66/078-ev-shared.png",
+     "frame_sha256": "3c2ad9ec757d1fc70d97d96a513da9720f9af59652c5a7443158fb39e0ea57ba",
+     "captured_at_sec": 62.51,
+     "promised_subject": "step 3: shared skills at work",
+     "promised_view": "facing two skills as they run",
+     "verdict": "delivered",
+     "image_shows": "Step 3: '3 · Shared skills'; the sign-off sheet filled with a green tick, the drawdown notice marked DRAFT, 'Anyone in the office can use them' with copies on six desks.",
+     "reviewed_by": "operator agent (Claude), 2026-11-15; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/9d31b96dbd66/087-ev-team-tools.png",
+     "frame_sha256": "38cf173e57d6521b22e26b4fecffa4cd7bd7fd1c019100de1b7cf950e6700d37",
+     "captured_at_sec": 67.91,
+     "promised_subject": "step 4: the fortnightly sessions",
+     "promised_view": "facing the team calendar",
+     "verdict": "delivered",
+     "image_shows": "Step 4: '4 · Teach the team'; eight week columns with sessions in W2, W4, W6, W8; five team members with tool badges; 'So the team can build'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-15; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/9d31b96dbd66/101-ev-presentations.png",
+     "frame_sha256": "e280e572a6303acd82b713f081c44a9a955315a10c9e0479b5852bb6d4b1143f",
+     "captured_at_sec": 80.27,
+     "promised_subject": "what the team built",
+     "promised_view": "facing the team's own tools",
+     "verdict": "delivered",
+     "image_shows": "The team's tools: a finance numbers site with bars and 'Built by someone in finance', 'New deal' with folders, and presentations at 'half the time, at least'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-15; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/9d31b96dbd66/104-ev-quote.png",
+     "frame_sha256": "70f1641cae8fa92fc9acc8118ba63187cbef9305c3f04641c4986db1d6109602",
+     "captured_at_sec": 82.19,
+     "promised_subject": "the operations manager's quote",
+     "promised_view": "facing the quote",
+     "verdict": "delivered",
+     "image_shows": "The whole quote on the cut, dimmed and centred: 'This space moves so fast, you need to have someone in your corner.' with the operations manager's attribution; lines light as spoken.",
+     "reviewed_by": "operator agent (Claude), 2026-11-15; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S10",
+     "frame": "qa/frames/9d31b96dbd66/110-ev-cta-turn.png",
+     "frame_sha256": "3b17fb83a57783e079aebd038feeb09aa17600dba906174bc4c2f74f81dd651e",
+     "captured_at_sec": 90.03,
+     "promised_subject": "a search box",
+     "promised_view": "facing a search box as it becomes the Hourglass offer",
+     "verdict": "delivered",
+     "image_shows": "'STILL USING AI LIKE THIS?' above a green bar reading 'Talk to Hourglass →'; the search placeholder and icon have faded out.",
+     "reviewed_by": "operator agent (Claude), 2026-11-15; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S11",
+     "frame": "qa/frames/9d31b96dbd66/114-end-card.png",
+     "frame_sha256": "ae5f642a898c2c83b90aa8ed6396bc262d71893f3d91f1ab90674361c9dac381",
+     "captured_at_sec": 94.77,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field",
+     "verdict": "delivered",
+     "image_shows": "End card: hourglass ai wordmark, '30-minute call · We'll find the 3 jobs eating your team's week · THEHOURGLASS.AI', source, estimates and music credit.",
+     "reviewed_by": "operator agent (Claude), 2026-11-15; agent verdict from the landing frame, not human approval"
+    }
+   ]
+  },
+  {
+   "frames_inputs_sha256": "b0fbb0ab09fa2eb9418c70eff13dd4cd9529e18fc1be723cc659bc9c73bcf993",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/b0fbb0ab09fa/007-ev-1bn-land.png",
+     "frame_sha256": "8bb4aa6128a17e178a8a28815791b384010e20922c16acd8a3a0f15101a249c9",
+     "captured_at_sec": 2.14,
+     "promised_subject": "a property pipeline running off the frame",
+     "promised_view": "alongside the pipeline",
+     "verdict": "delivered",
+     "image_shows": "A row of house outlines running off both edges above an amber-framed '$1bn · PROPERTY PIPELINE' panel.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/b0fbb0ab09fa/022-ev-steps-preview.png",
+     "frame_sha256": "fad57d5331ec04ae92491d76199d768bcf9134392267e47ff159878f51609b03",
+     "captured_at_sec": 13.87,
+     "promised_subject": "the office of 36 desks",
+     "promised_view": "pulling back to see the whole office",
+     "verdict": "delivered",
+     "image_shows": "Pulled back over the pipeline to the office: six rows of desks, most lit green with amber tool badges, '7 WEEKS LATER · MOST' and step markers 1-4.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/b0fbb0ab09fa/028-ev-piles.png",
+     "frame_sha256": "abadf0396e45afa2f34c1f28d241ecdb4766b3c06f792209e9615d55c3e3d5d4",
+     "captured_at_sec": 19.23,
+     "promised_subject": "Cadence's workload and its search box",
+     "promised_view": "facing the workload and the search box",
+     "verdict": "delivered",
+     "image_shows": "A desk with a tall paper stack beside a laptop showing an 'Ask AI anything…' search box.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S3b",
+     "frame": "qa/frames/b0fbb0ab09fa/034-ev-not-engineers.png",
+     "frame_sha256": "0d288a6507412fb0bcc5620a6b644b3e3dbea0cf1109a396aa8ccfa83c5df4dd",
+     "captured_at_sec": 29.63,
+     "promised_subject": "the laptop's search box on the buried desk",
+     "promised_view": "pushing in over the desk to the laptop",
+     "verdict": "delivered",
+     "image_shows": "Pushed in over the buried desk: more stacks either side of the laptop's search box, and the quote '\"We're not software engineers.\" · OPERATIONS MANAGER, CADENCE' above.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/b0fbb0ab09fa/055-ev-email-count.png",
+     "frame_sha256": "181b4f450e9b859529fef9953d504cf7139daa7404bd81a782b2bd138a9ebc76",
+     "captured_at_sec": 47.55,
+     "promised_subject": "step 1: the assistants' inbox",
+     "promised_view": "looking over the assistant's inbox",
+     "verdict": "delivered",
+     "image_shows": "'1 · One job first': the assistant's labelled inbox under a large '2,998 emails sorted in one week · WEEK TO 23 OCT' counter (still counting), and a 'Draft reply ready · AI drafts it · SEND' bar with 'SAFEGUARD: A PERSON SENDS · NOTHING DELETED'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/b0fbb0ab09fa/067-ev-backup.png",
+     "frame_sha256": "a9405d4a5ca6ba699745f3ac322ff5074534b9cde2f0e102eabfe803454b7a58",
+     "captured_at_sec": 55.63,
+     "promised_subject": "step 2: the company brain",
+     "promised_view": "facing the brain as it connects",
+     "verdict": "delivered",
+     "image_shows": "'2 · A company brain': a large centred brain connected to SharePoint and Email, with a document line down to 'Cadence's own GitHub · BACKED UP'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/b0fbb0ab09fa/078-ev-shared.png",
+     "frame_sha256": "4112dafba11745a2a62e35b7d5e5d3bb5a946449b4b9ec95458195ff405067c6",
+     "captured_at_sec": 62.51,
+     "promised_subject": "step 3: shared skills at work",
+     "promised_view": "facing two skills as they run",
+     "verdict": "delivered",
+     "image_shows": "'3 · Shared skills': a ticked Sign-off sheet and a Drawdown notice draft, 'ANYONE IN THE OFFICE CAN USE THEM' with six people holding copies.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/b0fbb0ab09fa/087-ev-team-tools.png",
+     "frame_sha256": "f102464bc34b45aad7ede0f1da57217c6655775a988bf26f82841253c2242c77",
+     "captured_at_sec": 67.91,
+     "promised_subject": "step 4: the fortnightly sessions",
+     "promised_view": "facing the team calendar",
+     "verdict": "delivered",
+     "image_shows": "'4 · Teach the team': a W1-W8 calendar with fortnightly sessions marked, 'A WORKING SESSION EVERY FORTNIGHT', five people with amber ticks and 'SO THE TEAM CAN BUILD'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/b0fbb0ab09fa/101-ev-presentations.png",
+     "frame_sha256": "652d61fba0ba1c6fe9a95647b117cda87622f7aa5151264e3113b226f0a53726",
+     "captured_at_sec": 80.27,
+     "promised_subject": "what the team built",
+     "promised_view": "facing the team's own tools",
+     "verdict": "delivered",
+     "image_shows": "What the team built: a finance numbers chart 'Built by someone in finance', a 'New deal' card with folders, and 'Presentations: \"half the time, at least\"'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/b0fbb0ab09fa/104-ev-quote.png",
+     "frame_sha256": "916db97e6f68f4bd836b2974254a4d9e4be975af151a0297e22e97c02db99441",
+     "captured_at_sec": 82.19,
+     "promised_subject": "the operations manager's quote",
+     "promised_view": "facing the quote",
+     "verdict": "delivered",
+     "image_shows": "The centred quote 'This space moves so fast, you need to have someone in your corner.' with the operations manager credit, lines dimmed before they are spoken.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S10",
+     "frame": "qa/frames/b0fbb0ab09fa/110-ev-cta-turn.png",
+     "frame_sha256": "245effd33d7a4b28f60ab371f5a0ad42a9acb7912adea38635aaea7de6301090",
+     "captured_at_sec": 90.03,
+     "promised_subject": "a search box",
+     "promised_view": "facing a search box as it becomes the Hourglass offer",
+     "verdict": "delivered",
+     "image_shows": "'STILL USING AI LIKE THIS?' above a large green pill reading 'Talk to Hourglass →' (the search box after it turns).",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S11",
+     "frame": "qa/frames/b0fbb0ab09fa/114-end-card.png",
+     "frame_sha256": "b349ece61729babb06893f86fd6b168c329f8a7c46207c7796a69d77239c745e",
+     "captured_at_sec": 94.77,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field",
+     "verdict": "delivered",
+     "image_shows": "End card: 'hourglass ai', '30-minute call · We'll find the 3 jobs eating your team's week · THEHOURGLASS.AI' and credits.",
+     "reviewed_by": "operator agent (Claude), 2026-11-18; agent verdict from the landing frame, not human approval"
+    }
+   ]
+  },
+  {
+   "frames_inputs_sha256": "b017cfb74fc7fe2123d1b6417faea86b7c53cea159e738fbd174a7474cdcae58",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/b017cfb74fc7/007-ev-1bn-land.png",
+     "frame_sha256": "86c7f82c8b2e0491eb58985111535e7fdb977f4dc38f65868f936d7772b85e8d",
+     "captured_at_sec": 2.14,
+     "promised_subject": "a property pipeline running off the frame",
+     "promised_view": "alongside the pipeline",
+     "verdict": "delivered",
+     "image_shows": "A row of property tiles (houses, townhouses, apartments, offices) running off both edges above an amber-framed '$1bn · PROPERTY PIPELINE' panel.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/b017cfb74fc7/025-ev-steps-preview.png",
+     "frame_sha256": "d3feed3aa96e69f95b4bba8f75022511dc79c9bdabb36ed8f80c5b99db643a99",
+     "captured_at_sec": 13.87,
+     "promised_subject": "Cadence's office: the building, then the 36 people inside",
+     "promised_view": "coming down from the street into the office, through its windows",
+     "verdict": "delivered",
+     "image_shows": "Inside the office after coming through its windows: six rows of people at their screens, most lit green with amber tool badges, '7 WEEKS LATER · MOST' above and step markers 1-4 below.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/b017cfb74fc7/036-ev-results.png",
+     "frame_sha256": "0491a6ef2920065b436362ebe43e78743eaeb8d1d2b07b17e6ffdbde582728d3",
+     "captured_at_sec": 23.21,
+     "promised_subject": "one Cadence worker buried in work, typing into an AI box",
+     "promised_view": "over the worker's shoulder at their desk",
+     "verdict": "delivered",
+     "image_shows": "Over a dark worker silhouette's shoulder: a desk with piles labelled REPORTING, COMPLIANCE and PRESENTATIONS around a laptop where 'find last report' is typed and a list of links has come back.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S3b",
+     "frame": "qa/frames/b017cfb74fc7/042-ev-not-engineers.png",
+     "frame_sha256": "c97ce8c8c06458c074f559d6ed04f7bd4fc0e99fd6d62dca0e8c685ab05db378",
+     "captured_at_sec": 29.63,
+     "promised_subject": "the worker's laptop: a question and a list of links",
+     "promised_view": "pushing in over the worker's shoulder to the laptop",
+     "verdict": "delivered",
+     "image_shows": "Pushed in over the worker's shoulder to the laptop's typed question and links, with the quote '\"We're not software engineers.\" · OPERATIONS MANAGER, CADENCE' above.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/b017cfb74fc7/063-ev-email-count.png",
+     "frame_sha256": "6a50ec9d479fbc3e81f501a300bf646278f29cc438d739aea67ac2c6b92ccb3e",
+     "captured_at_sec": 47.55,
+     "promised_subject": "step 1: the assistants' inbox",
+     "promised_view": "looking over the assistant's inbox",
+     "verdict": "delivered",
+     "image_shows": "'1 · One job first': the assistant's labelled inbox under a large '2,998 emails sorted in one week · WEEK TO 23 OCT' counter (still counting), and a 'Draft reply ready · AI drafts it · SEND' bar with 'SAFEGUARD: A PERSON SENDS · NOTHING DELETED'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/b017cfb74fc7/075-ev-backup.png",
+     "frame_sha256": "a9405d4a5ca6ba699745f3ac322ff5074534b9cde2f0e102eabfe803454b7a58",
+     "captured_at_sec": 55.63,
+     "promised_subject": "step 2: the company brain",
+     "promised_view": "facing the brain as it connects",
+     "verdict": "delivered",
+     "image_shows": "'2 · A company brain': a large centred brain connected to SharePoint and Email, with a document line down to 'Cadence's own GitHub · BACKED UP'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/b017cfb74fc7/086-ev-shared.png",
+     "frame_sha256": "4112dafba11745a2a62e35b7d5e5d3bb5a946449b4b9ec95458195ff405067c6",
+     "captured_at_sec": 62.51,
+     "promised_subject": "step 3: shared skills at work",
+     "promised_view": "facing two skills as they run",
+     "verdict": "delivered",
+     "image_shows": "'3 · Shared skills': a ticked Sign-off sheet and a Drawdown notice draft, 'ANYONE IN THE OFFICE CAN USE THEM' with six people holding copies.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/b017cfb74fc7/095-ev-team-tools.png",
+     "frame_sha256": "f102464bc34b45aad7ede0f1da57217c6655775a988bf26f82841253c2242c77",
+     "captured_at_sec": 67.91,
+     "promised_subject": "step 4: the fortnightly sessions",
+     "promised_view": "facing the team calendar",
+     "verdict": "delivered",
+     "image_shows": "'4 · Teach the team': a W1-W8 calendar with fortnightly sessions marked, 'A WORKING SESSION EVERY FORTNIGHT', five people with amber ticks and 'SO THE TEAM CAN BUILD'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/b017cfb74fc7/109-ev-presentations.png",
+     "frame_sha256": "652d61fba0ba1c6fe9a95647b117cda87622f7aa5151264e3113b226f0a53726",
+     "captured_at_sec": 80.27,
+     "promised_subject": "what the team built",
+     "promised_view": "facing the team's own tools",
+     "verdict": "delivered",
+     "image_shows": "What the team built: a finance numbers chart 'Built by someone in finance', a 'New deal' card with folders, and 'Presentations: \"half the time, at least\"'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/b017cfb74fc7/112-ev-quote.png",
+     "frame_sha256": "916db97e6f68f4bd836b2974254a4d9e4be975af151a0297e22e97c02db99441",
+     "captured_at_sec": 82.19,
+     "promised_subject": "the operations manager's quote",
+     "promised_view": "facing the quote",
+     "verdict": "delivered",
+     "image_shows": "The centred quote 'This space moves so fast, you need to have someone in your corner.' with the operations manager credit, lines dimmed before they are spoken.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S10",
+     "frame": "qa/frames/b017cfb74fc7/118-ev-cta-turn.png",
+     "frame_sha256": "245effd33d7a4b28f60ab371f5a0ad42a9acb7912adea38635aaea7de6301090",
+     "captured_at_sec": 90.03,
+     "promised_subject": "a search box",
+     "promised_view": "facing a search box as it becomes the Hourglass offer",
+     "verdict": "delivered",
+     "image_shows": "'STILL USING AI LIKE THIS?' above a large green pill reading 'Talk to Hourglass →' (the search box after it turns).",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S11",
+     "frame": "qa/frames/b017cfb74fc7/122-end-card.png",
+     "frame_sha256": "b349ece61729babb06893f86fd6b168c329f8a7c46207c7796a69d77239c745e",
+     "captured_at_sec": 94.77,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field",
+     "verdict": "delivered",
+     "image_shows": "End card: 'hourglass ai', '30-minute call · We'll find the 3 jobs eating your team's week · THEHOURGLASS.AI' and credits.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    }
+   ]
+  },
+  {
+   "frames_inputs_sha256": "979d1ae2b1f8d80c9ea488afddc436ae7202cf5f1d6566c4728d34ded9d2b076",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/979d1ae2b1f8/007-ev-1bn-land.png",
+     "frame_sha256": "86c7f82c8b2e0491eb58985111535e7fdb977f4dc38f65868f936d7772b85e8d",
+     "captured_at_sec": 2.14,
+     "promised_subject": "a property pipeline running off the frame",
+     "promised_view": "alongside the pipeline",
+     "verdict": "delivered",
+     "image_shows": "A row of property tiles (houses, townhouses, apartments, offices) running off both edges above an amber-framed '$1bn · PROPERTY PIPELINE' panel.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/979d1ae2b1f8/025-ev-steps-preview.png",
+     "frame_sha256": "d3feed3aa96e69f95b4bba8f75022511dc79c9bdabb36ed8f80c5b99db643a99",
+     "captured_at_sec": 13.87,
+     "promised_subject": "Cadence's office: the building, then the 36 people inside",
+     "promised_view": "coming down from the street into the office, through its windows",
+     "verdict": "delivered",
+     "image_shows": "Inside the office after coming through its windows: six rows of people at their screens, most lit green with amber tool badges, '7 WEEKS LATER · MOST' above and step markers 1-4 below.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/979d1ae2b1f8/036-ev-results.png",
+     "frame_sha256": "0491a6ef2920065b436362ebe43e78743eaeb8d1d2b07b17e6ffdbde582728d3",
+     "captured_at_sec": 23.21,
+     "promised_subject": "one Cadence worker buried in work, typing into an AI box",
+     "promised_view": "over the worker's shoulder at their desk",
+     "verdict": "delivered",
+     "image_shows": "Over a dark worker silhouette's shoulder: a desk with piles labelled REPORTING, COMPLIANCE and PRESENTATIONS around a laptop where 'find last report' is typed and a list of links has come back.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S3b",
+     "frame": "qa/frames/979d1ae2b1f8/042-ev-not-engineers.png",
+     "frame_sha256": "c97ce8c8c06458c074f559d6ed04f7bd4fc0e99fd6d62dca0e8c685ab05db378",
+     "captured_at_sec": 29.63,
+     "promised_subject": "the worker's laptop: a question and a list of links",
+     "promised_view": "pushing in over the worker's shoulder to the laptop",
+     "verdict": "delivered",
+     "image_shows": "Pushed in over the worker's shoulder to the laptop's typed question and links, with the quote '\"We're not software engineers.\" · OPERATIONS MANAGER, CADENCE' above.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/979d1ae2b1f8/063-ev-email-count.png",
+     "frame_sha256": "51d49565aaba56ab631a69dc3c67a8caed87049b9a731fcf8e8e2a21b1e41534",
+     "captured_at_sec": 47.55,
+     "promised_subject": "step 1: the assistants' inbox",
+     "promised_view": "looking over the assistant's inbox",
+     "verdict": "delivered",
+     "image_shows": "'1 · One job first': the assistant's labelled inbox under a large '2,998 emails sorted in one week · WEEK TO 23 OCT' counter (still counting), and a 'Draft reply ready · AI drafts it · SEND' bar with 'SAFEGUARD: A PERSON SENDS · NOTHING DELETED'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/979d1ae2b1f8/075-ev-backup.png",
+     "frame_sha256": "a9405d4a5ca6ba699745f3ac322ff5074534b9cde2f0e102eabfe803454b7a58",
+     "captured_at_sec": 55.63,
+     "promised_subject": "step 2: the company brain",
+     "promised_view": "facing the brain as it connects",
+     "verdict": "delivered",
+     "image_shows": "'2 · A company brain': a large centred brain connected to SharePoint and Email, with a document line down to 'Cadence's own GitHub · BACKED UP'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/979d1ae2b1f8/086-ev-shared.png",
+     "frame_sha256": "4112dafba11745a2a62e35b7d5e5d3bb5a946449b4b9ec95458195ff405067c6",
+     "captured_at_sec": 62.51,
+     "promised_subject": "step 3: shared skills at work",
+     "promised_view": "facing two skills as they run",
+     "verdict": "delivered",
+     "image_shows": "'3 · Shared skills': a ticked Sign-off sheet and a Drawdown notice draft, 'ANYONE IN THE OFFICE CAN USE THEM' with six people holding copies.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/979d1ae2b1f8/095-ev-team-tools.png",
+     "frame_sha256": "f102464bc34b45aad7ede0f1da57217c6655775a988bf26f82841253c2242c77",
+     "captured_at_sec": 67.91,
+     "promised_subject": "step 4: the fortnightly sessions",
+     "promised_view": "facing the team calendar",
+     "verdict": "delivered",
+     "image_shows": "'4 · Teach the team': a W1-W8 calendar with fortnightly sessions marked, 'A WORKING SESSION EVERY FORTNIGHT', five people with amber ticks and 'SO THE TEAM CAN BUILD'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/979d1ae2b1f8/109-ev-presentations.png",
+     "frame_sha256": "652d61fba0ba1c6fe9a95647b117cda87622f7aa5151264e3113b226f0a53726",
+     "captured_at_sec": 80.27,
+     "promised_subject": "what the team built",
+     "promised_view": "facing the team's own tools",
+     "verdict": "delivered",
+     "image_shows": "What the team built: a finance numbers chart 'Built by someone in finance', a 'New deal' card with folders, and 'Presentations: \"half the time, at least\"'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/979d1ae2b1f8/112-ev-quote.png",
+     "frame_sha256": "916db97e6f68f4bd836b2974254a4d9e4be975af151a0297e22e97c02db99441",
+     "captured_at_sec": 82.19,
+     "promised_subject": "the operations manager's quote",
+     "promised_view": "facing the quote",
+     "verdict": "delivered",
+     "image_shows": "The centred quote 'This space moves so fast, you need to have someone in your corner.' with the operations manager credit, lines dimmed before they are spoken.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S10",
+     "frame": "qa/frames/979d1ae2b1f8/118-ev-cta-turn.png",
+     "frame_sha256": "245effd33d7a4b28f60ab371f5a0ad42a9acb7912adea38635aaea7de6301090",
+     "captured_at_sec": 90.03,
+     "promised_subject": "a search box",
+     "promised_view": "facing a search box as it becomes the Hourglass offer",
+     "verdict": "delivered",
+     "image_shows": "'STILL USING AI LIKE THIS?' above a large green pill reading 'Talk to Hourglass →' (the search box after it turns).",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S11",
+     "frame": "qa/frames/979d1ae2b1f8/122-end-card.png",
+     "frame_sha256": "b349ece61729babb06893f86fd6b168c329f8a7c46207c7796a69d77239c745e",
+     "captured_at_sec": 94.77,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field",
+     "verdict": "delivered",
+     "image_shows": "End card: 'hourglass ai', '30-minute call · We'll find the 3 jobs eating your team's week · THEHOURGLASS.AI' and credits.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    }
+   ]
+  },
+  {
+   "frames_inputs_sha256": "d17dfdefde194f00e7df83c9b2bc7531b8ee27a93438ec4548f65e523f83c42f",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/d17dfdefde19/007-ev-1bn-land.png",
+     "frame_sha256": "86c7f82c8b2e0491eb58985111535e7fdb977f4dc38f65868f936d7772b85e8d",
+     "captured_at_sec": 2.14,
+     "promised_subject": "a property pipeline running off the frame",
+     "promised_view": "alongside the pipeline",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/d17dfdefde19/025-ev-steps-preview.png",
+     "frame_sha256": "134e832751d3bf17a6ee35ae9980e7ca1de0b09dad27b0c464b3970a55ed9249",
+     "captured_at_sec": 13.87,
+     "promised_subject": "Cadence's office: the building, then a side-on cut-away of its four floors and the 36 people working in them",
+     "promised_view": "coming down from the street to the building, which opens into a side-on cut-away of the floors",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/d17dfdefde19/036-ev-results.png",
+     "frame_sha256": "dee00cecd263057b8c57394b19d8faf028dac1f5d924d6a50a6bcb4e92bdef7f",
+     "captured_at_sec": 23.21,
+     "promised_subject": "one Cadence worker at their desk, buried in work, using the AI chat like a search engine",
+     "promised_view": "side-on beside the worker at their desk, their monitor turned towards us",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S3b",
+     "frame": "qa/frames/d17dfdefde19/042-ev-not-engineers.png",
+     "frame_sha256": "3096531355c44279523804e93cb25a072e6ab96604d7040f1e26d16f167c9673",
+     "captured_at_sec": 29.63,
+     "promised_subject": "the worker's screen: a search-style question and a list of links",
+     "promised_view": "pushing in to the worker's screen",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/d17dfdefde19/063-ev-email-count.png",
+     "frame_sha256": "f39af3e99275f1faf096ebe2af498fc595ab90f2b3d1accea4366b800cc0822c",
+     "captured_at_sec": 47.55,
+     "promised_subject": "step 1: the assistants' inbox",
+     "promised_view": "looking over the assistant's inbox",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/d17dfdefde19/075-ev-backup.png",
+     "frame_sha256": "a9405d4a5ca6ba699745f3ac322ff5074534b9cde2f0e102eabfe803454b7a58",
+     "captured_at_sec": 55.63,
+     "promised_subject": "step 2: the company brain",
+     "promised_view": "facing the brain as it connects",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/d17dfdefde19/086-ev-shared.png",
+     "frame_sha256": "4112dafba11745a2a62e35b7d5e5d3bb5a946449b4b9ec95458195ff405067c6",
+     "captured_at_sec": 62.51,
+     "promised_subject": "step 3: shared skills at work",
+     "promised_view": "facing two skills as they run",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/d17dfdefde19/095-ev-team-tools.png",
+     "frame_sha256": "f102464bc34b45aad7ede0f1da57217c6655775a988bf26f82841253c2242c77",
+     "captured_at_sec": 67.91,
+     "promised_subject": "step 4: the fortnightly sessions",
+     "promised_view": "facing the team calendar",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/d17dfdefde19/109-ev-presentations.png",
+     "frame_sha256": "652d61fba0ba1c6fe9a95647b117cda87622f7aa5151264e3113b226f0a53726",
+     "captured_at_sec": 80.27,
+     "promised_subject": "what the team built",
+     "promised_view": "facing the team's own tools",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/d17dfdefde19/112-ev-quote.png",
+     "frame_sha256": "916db97e6f68f4bd836b2974254a4d9e4be975af151a0297e22e97c02db99441",
+     "captured_at_sec": 82.19,
+     "promised_subject": "the operations manager's quote",
+     "promised_view": "facing the quote",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S10",
+     "frame": "qa/frames/d17dfdefde19/118-ev-cta-turn.png",
+     "frame_sha256": "245effd33d7a4b28f60ab371f5a0ad42a9acb7912adea38635aaea7de6301090",
+     "captured_at_sec": 90.03,
+     "promised_subject": "a search box",
+     "promised_view": "facing a search box as it becomes the Hourglass offer",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    },
+    {
+     "shot": "S11",
+     "frame": "qa/frames/d17dfdefde19/122-end-card.png",
+     "frame_sha256": "b349ece61729babb06893f86fd6b168c329f8a7c46207c7796a69d77239c745e",
+     "captured_at_sec": 94.77,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field",
+     "verdict": "pending",
+     "image_shows": "",
+     "reviewed_by": null
+    }
+   ]
+  },
+  {
+   "frames_inputs_sha256": "949a272b8557616d7f49f5f6755628b84c0e7705c3b9244389a9c052e44a1b60",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/949a272b8557/007-ev-1bn-land.png",
+     "frame_sha256": "86c7f82c8b2e0491eb58985111535e7fdb977f4dc38f65868f936d7772b85e8d",
+     "captured_at_sec": 2.14,
+     "promised_subject": "a property pipeline running off the frame",
+     "promised_view": "alongside the pipeline",
+     "verdict": "delivered",
+     "image_shows": "A row of property tiles (houses, townhouses, apartments, offices) running off both edges above an amber-framed '$1bn · PROPERTY PIPELINE' panel.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/949a272b8557/025-ev-steps-preview.png",
+     "frame_sha256": "134e832751d3bf17a6ee35ae9980e7ca1de0b09dad27b0c464b3970a55ed9249",
+     "captured_at_sec": 13.87,
+     "promised_subject": "Cadence's office: the building, then a side-on cut-away of its four floors and the 36 people working in them",
+     "promised_view": "coming down from the street to the building, which opens into a side-on cut-away of the floors",
+     "verdict": "delivered",
+     "image_shows": "A side-on cut-away of the office building: four floors of people seated in profile at desks under pendant lights, most screens lit green with faces in the glow, amber tool badges above some, and step numbers 1-4 above the roof.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/949a272b8557/036-ev-results.png",
+     "frame_sha256": "e36ee11e3f5d283e14fdc6c0c837348ede3adff9bf797b71e79bc25416dcaf9e",
+     "captured_at_sec": 23.21,
+     "promised_subject": "one Cadence worker at their desk, buried in work, using the AI chat like a search engine",
+     "promised_view": "side-on beside the worker at their desk, their monitor turned towards us",
+     "verdict": "delivered",
+     "image_shows": "Side-on beside one worker in a chair at their desk, monitor turned towards us showing the AI chat: 'drawdown notice template', 'Here are some links:' and three links; paper stacks under the desk and a REPORTING stack beside the monitor.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S3b",
+     "frame": "qa/frames/949a272b8557/042-ev-not-engineers.png",
+     "frame_sha256": "2427a2ee19a6c400b5bca98453ac6a68801aa4c29eacca4aa7db0e07877c316c",
+     "captured_at_sec": 29.63,
+     "promised_subject": "the worker's screen: a search-style question and a list of links",
+     "promised_view": "pushing in to the worker's screen",
+     "verdict": "delivered",
+     "image_shows": "Pushed in to the worker's screen: the search-style query and three links, under an amber-outlined bubble '“We're not software engineers.” · OPERATIONS MANAGER, CADENCE' whose tail points to the worker.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/949a272b8557/063-ev-email-count.png",
+     "frame_sha256": "134917aca5e04e253ba7787e933d5dcd00fa5f24ae1f387dccee974835b01f68",
+     "captured_at_sec": 47.55,
+     "promised_subject": "step 1: the assistants' inbox",
+     "promised_view": "looking over the assistant's inbox",
+     "verdict": "delivered",
+     "image_shows": "'1 · One job first': the inbox window now holding only the counting figure '2,998 emails sorted in one week · WEEK TO 23 OCT' (still counting), with the separate badge 'A PERSON SENDS · NOTHING DELETED' below.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/949a272b8557/075-ev-backup.png",
+     "frame_sha256": "a9405d4a5ca6ba699745f3ac322ff5074534b9cde2f0e102eabfe803454b7a58",
+     "captured_at_sec": 55.63,
+     "promised_subject": "step 2: the company brain",
+     "promised_view": "facing the brain as it connects",
+     "verdict": "delivered",
+     "image_shows": "'2 · A company brain': a large centred brain connected to SharePoint and Email, with a document line down to 'Cadence's own GitHub · BACKED UP'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/949a272b8557/086-ev-shared.png",
+     "frame_sha256": "4112dafba11745a2a62e35b7d5e5d3bb5a946449b4b9ec95458195ff405067c6",
+     "captured_at_sec": 62.51,
+     "promised_subject": "step 3: shared skills at work",
+     "promised_view": "facing two skills as they run",
+     "verdict": "delivered",
+     "image_shows": "'3 · Shared skills': a ticked Sign-off sheet and a Drawdown notice draft, 'ANYONE IN THE OFFICE CAN USE THEM' with six people holding copies.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/949a272b8557/095-ev-team-tools.png",
+     "frame_sha256": "f102464bc34b45aad7ede0f1da57217c6655775a988bf26f82841253c2242c77",
+     "captured_at_sec": 67.91,
+     "promised_subject": "step 4: the fortnightly sessions",
+     "promised_view": "facing the team calendar",
+     "verdict": "delivered",
+     "image_shows": "'4 · Teach the team': a W1-W8 calendar with fortnightly sessions marked, 'A WORKING SESSION EVERY FORTNIGHT', five people with amber ticks and 'SO THE TEAM CAN BUILD'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/949a272b8557/109-ev-presentations.png",
+     "frame_sha256": "652d61fba0ba1c6fe9a95647b117cda87622f7aa5151264e3113b226f0a53726",
+     "captured_at_sec": 80.27,
+     "promised_subject": "what the team built",
+     "promised_view": "facing the team's own tools",
+     "verdict": "delivered",
+     "image_shows": "What the team built: a finance numbers chart 'Built by someone in finance', a 'New deal' card with folders, and 'Presentations: \"half the time, at least\"'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/949a272b8557/112-ev-quote.png",
+     "frame_sha256": "916db97e6f68f4bd836b2974254a4d9e4be975af151a0297e22e97c02db99441",
+     "captured_at_sec": 82.19,
+     "promised_subject": "the operations manager's quote",
+     "promised_view": "facing the quote",
+     "verdict": "delivered",
+     "image_shows": "The centred quote 'This space moves so fast, you need to have someone in your corner.' with the operations manager credit, lines dimmed before they are spoken.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S10",
+     "frame": "qa/frames/949a272b8557/118-ev-cta-turn.png",
+     "frame_sha256": "245effd33d7a4b28f60ab371f5a0ad42a9acb7912adea38635aaea7de6301090",
+     "captured_at_sec": 90.03,
+     "promised_subject": "a search box",
+     "promised_view": "facing a search box as it becomes the Hourglass offer",
+     "verdict": "delivered",
+     "image_shows": "'STILL USING AI LIKE THIS?' above a large green pill reading 'Talk to Hourglass →' (the search box after it turns).",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S11",
+     "frame": "qa/frames/949a272b8557/122-end-card.png",
+     "frame_sha256": "b349ece61729babb06893f86fd6b168c329f8a7c46207c7796a69d77239c745e",
+     "captured_at_sec": 94.77,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field",
+     "verdict": "delivered",
+     "image_shows": "End card: 'hourglass ai', '30-minute call · We'll find the 3 jobs eating your team's week · THEHOURGLASS.AI' and credits.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    }
+   ]
+  },
+  {
+   "frames_inputs_sha256": "19003a2d716d8a7325b1bb0964f627ec908dc93c1fe1d3171ca92db2e1d47c6f",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/19003a2d716d/007-ev-1bn-land.png",
+     "frame_sha256": "86c7f82c8b2e0491eb58985111535e7fdb977f4dc38f65868f936d7772b85e8d",
+     "captured_at_sec": 2.14,
+     "promised_subject": "a property pipeline running off the frame",
+     "promised_view": "alongside the pipeline",
+     "verdict": "delivered",
+     "image_shows": "A row of property tiles (houses, townhouses, apartments, offices) running off both edges above an amber-framed '$1bn · PROPERTY PIPELINE' panel.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/19003a2d716d/025-ev-steps-preview.png",
+     "frame_sha256": "134e832751d3bf17a6ee35ae9980e7ca1de0b09dad27b0c464b3970a55ed9249",
+     "captured_at_sec": 13.87,
+     "promised_subject": "Cadence's office: the building, then a side-on cut-away of its four floors and the 36 people working in them",
+     "promised_view": "coming down from the street to the building, which opens into a side-on cut-away of the floors",
+     "verdict": "delivered",
+     "image_shows": "A side-on cut-away of the office building: four floors of people seated in profile at desks under pendant lights, most screens lit green with faces in the glow, amber tool badges above some, and step numbers 1-4 above the roof.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/19003a2d716d/036-ev-results.png",
+     "frame_sha256": "e36ee11e3f5d283e14fdc6c0c837348ede3adff9bf797b71e79bc25416dcaf9e",
+     "captured_at_sec": 23.21,
+     "promised_subject": "one Cadence worker at their desk, buried in work, using the AI chat like a search engine",
+     "promised_view": "side-on beside the worker at their desk, their monitor turned towards us",
+     "verdict": "delivered",
+     "image_shows": "Side-on beside one worker in a chair at their desk, monitor turned towards us showing the AI chat: 'drawdown notice template', 'Here are some links:' and three links; paper stacks under the desk and a REPORTING stack beside the monitor.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S3b",
+     "frame": "qa/frames/19003a2d716d/042-ev-not-engineers.png",
+     "frame_sha256": "2427a2ee19a6c400b5bca98453ac6a68801aa4c29eacca4aa7db0e07877c316c",
+     "captured_at_sec": 29.63,
+     "promised_subject": "the worker's screen: a search-style question and a list of links",
+     "promised_view": "pushing in to the worker's screen",
+     "verdict": "delivered",
+     "image_shows": "Pushed in to the worker's screen: the search-style query and three links, under an amber-outlined bubble '“We're not software engineers.” · OPERATIONS MANAGER, CADENCE' whose tail points to the worker.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/19003a2d716d/063-ev-email-count.png",
+     "frame_sha256": "134917aca5e04e253ba7787e933d5dcd00fa5f24ae1f387dccee974835b01f68",
+     "captured_at_sec": 47.55,
+     "promised_subject": "step 1: the assistants' inbox",
+     "promised_view": "looking over the assistant's inbox",
+     "verdict": "delivered",
+     "image_shows": "'1 · One job first': the inbox window now holding only the counting figure '2,998 emails sorted in one week · WEEK TO 23 OCT' (still counting), with the separate badge 'A PERSON SENDS · NOTHING DELETED' below.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/19003a2d716d/075-ev-backup.png",
+     "frame_sha256": "a9405d4a5ca6ba699745f3ac322ff5074534b9cde2f0e102eabfe803454b7a58",
+     "captured_at_sec": 55.63,
+     "promised_subject": "step 2: the company brain",
+     "promised_view": "facing the brain as it connects",
+     "verdict": "delivered",
+     "image_shows": "'2 · A company brain': a large centred brain connected to SharePoint and Email, with a document line down to 'Cadence's own GitHub · BACKED UP'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/19003a2d716d/086-ev-shared.png",
+     "frame_sha256": "4112dafba11745a2a62e35b7d5e5d3bb5a946449b4b9ec95458195ff405067c6",
+     "captured_at_sec": 62.51,
+     "promised_subject": "step 3: shared skills at work",
+     "promised_view": "facing two skills as they run",
+     "verdict": "delivered",
+     "image_shows": "'3 · Shared skills': a ticked Sign-off sheet and a Drawdown notice draft, 'ANYONE IN THE OFFICE CAN USE THEM' with six people holding copies.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/19003a2d716d/095-ev-team-tools.png",
+     "frame_sha256": "f102464bc34b45aad7ede0f1da57217c6655775a988bf26f82841253c2242c77",
+     "captured_at_sec": 67.91,
+     "promised_subject": "step 4: the fortnightly sessions",
+     "promised_view": "facing the team calendar",
+     "verdict": "delivered",
+     "image_shows": "'4 · Teach the team': a W1-W8 calendar with fortnightly sessions marked, 'A WORKING SESSION EVERY FORTNIGHT', five people with amber ticks and 'SO THE TEAM CAN BUILD'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/19003a2d716d/109-ev-presentations.png",
+     "frame_sha256": "652d61fba0ba1c6fe9a95647b117cda87622f7aa5151264e3113b226f0a53726",
+     "captured_at_sec": 80.27,
+     "promised_subject": "what the team built",
+     "promised_view": "facing the team's own tools",
+     "verdict": "delivered",
+     "image_shows": "What the team built: a finance numbers chart 'Built by someone in finance', a 'New deal' card with folders, and 'Presentations: \"half the time, at least\"'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/19003a2d716d/112-ev-quote.png",
+     "frame_sha256": "916db97e6f68f4bd836b2974254a4d9e4be975af151a0297e22e97c02db99441",
+     "captured_at_sec": 82.19,
+     "promised_subject": "the operations manager's quote",
+     "promised_view": "facing the quote",
+     "verdict": "delivered",
+     "image_shows": "The centred quote 'This space moves so fast, you need to have someone in your corner.' with the operations manager credit, lines dimmed before they are spoken.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S10",
+     "frame": "qa/frames/19003a2d716d/118-ev-cta-turn.png",
+     "frame_sha256": "245effd33d7a4b28f60ab371f5a0ad42a9acb7912adea38635aaea7de6301090",
+     "captured_at_sec": 90.03,
+     "promised_subject": "a search box",
+     "promised_view": "facing a search box as it becomes the Hourglass offer",
+     "verdict": "delivered",
+     "image_shows": "'STILL USING AI LIKE THIS?' above a large green pill reading 'Talk to Hourglass →' (the search box after it turns).",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S11",
+     "frame": "qa/frames/19003a2d716d/122-end-card.png",
+     "frame_sha256": "b349ece61729babb06893f86fd6b168c329f8a7c46207c7796a69d77239c745e",
+     "captured_at_sec": 94.77,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field",
+     "verdict": "delivered",
+     "image_shows": "End card: 'hourglass ai', '30-minute call · We'll find the 3 jobs eating your team's week · THEHOURGLASS.AI' and credits.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    }
+   ]
+  },
+  {
+   "frames_inputs_sha256": "8536f5ec75e87b9e7fb18e396f02eb1b15f8ef7fbf78ace9941c62961194a70d",
+   "shots": [
+    {
+     "shot": "S1",
+     "frame": "qa/frames/8536f5ec75e8/007-ev-1bn-land.png",
+     "frame_sha256": "b9bb5b85e856132146ea1d41a9a9c9d4398d5f28c099044c49b1702d229aff1d",
+     "captured_at_sec": 2.14,
+     "promised_subject": "a property pipeline running off the frame",
+     "promised_view": "alongside the pipeline",
+     "verdict": "delivered",
+     "image_shows": "A row of property tiles (houses, townhouses, apartments, offices) running off both edges above an amber-framed '$1bn · PROPERTY PIPELINE' panel.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S2",
+     "frame": "qa/frames/8536f5ec75e8/025-ev-steps-preview.png",
+     "frame_sha256": "8a0c6fbc4e3315002bfff668ebc385fdcd881623d6237661db53568e74fa1aa1",
+     "captured_at_sec": 13.87,
+     "promised_subject": "Cadence's office: a two-storey office-warehouse with a sawtooth roof, then a side-on cut-away of the 36 people working inside",
+     "promised_view": "coming down from the street to the brick front, which lifts away into a side-on cut-away with depth (back benches by the windows, desk pods, a standing desk, a meeting table)",
+     "verdict": "delivered",
+     "image_shows": "A side-on cut-away of a two-storey office-warehouse under a sawtooth roof: back benches of smaller people by tall windows, desk pods of two facing each other, a standing desk, a meeting table under a wall screen, potted plants and pendant lights; most screens lit green with faces in the glow, amber tool badges above some, and step numbers 1-4 above the roof.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S3",
+     "frame": "qa/frames/8536f5ec75e8/031-ev-piles.png",
+     "frame_sha256": "47caef012c200832f7d1647a503d0fba1279472c8e9e1d0c6c3343833523a37a",
+     "captured_at_sec": 19.23,
+     "promised_subject": "one Cadence worker (the same person icon as the office, close up) at a normal desk and monitor",
+     "promised_view": "side-on beside the worker at their desk; the monitor faces us",
+     "verdict": "delivered",
+     "image_shows": "Side-on beside one worker drawn as the same person icon as the office, close up, at a timber desk with a normal-sized monitor facing us, a window wall and a pendant lamp behind; a small stack of books with a REPORTING tag lands beside the monitor.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S3b",
+     "frame": "qa/frames/8536f5ec75e8/040-ev-tabs.png",
+     "frame_sha256": "37b42e0fee84523f906cde70f14efe8635faac92e750f4e35c8448ea6dd36222",
+     "captured_at_sec": 23.66,
+     "promised_subject": "the worker's screen: a search-style question, a list of links, then tab after tab",
+     "promised_view": "pushed in close on the monitor",
+     "verdict": "delivered",
+     "image_shows": "Pushed in close on the monitor: the AI chat with 'drawdown notice template', 'Here are some links:' and three links, a row of browser tabs along the top and stacked windows ('Search: drawdown', 'Template (1).docx', 'What is a drawdown?') opened over the answer; book stacks along the bottom edge.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S3c",
+     "frame": "qa/frames/8536f5ec75e8/051-ev-not-engineers.png",
+     "frame_sha256": "f41128250b5d1a068ab0661728f2e89269003ca4fd29077b01b8157690d161ff",
+     "captured_at_sec": 29.63,
+     "promised_subject": "the worker buried: books stacked over the screen",
+     "promised_view": "pulled back out to the desk, beside the worker",
+     "verdict": "delivered",
+     "image_shows": "Pulled back to the desk beside the worker: books stacked in front of the monitor until it is covered, a taller stack beside it and a paper pile under the desk; the worker leans forward, slumped; an amber-outlined card above reads '“We're not software engineers.” · OPERATIONS MANAGER, CADENCE'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S4",
+     "frame": "qa/frames/8536f5ec75e8/072-ev-email-count.png",
+     "frame_sha256": "0f114ddb49b250e5b29d2eda505048866b95744392314bac34f238bae0efc8fb",
+     "captured_at_sec": 47.55,
+     "promised_subject": "step 1: the assistants' inbox",
+     "promised_view": "looking over the assistant's inbox",
+     "verdict": "delivered",
+     "image_shows": "'1 · One job first': the inbox window now holding only the counting figure '2,998 emails sorted in one week · WEEK TO 23 OCT' (still counting), with the separate badge 'A PERSON SENDS · NOTHING DELETED' below.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S5",
+     "frame": "qa/frames/8536f5ec75e8/084-ev-backup.png",
+     "frame_sha256": "99b1db5e1bad397a8ef76ca61a18ea77c294dba2a46ea7dff48d1da1ea978ec9",
+     "captured_at_sec": 55.63,
+     "promised_subject": "step 2: the company brain",
+     "promised_view": "facing the brain as it connects",
+     "verdict": "delivered",
+     "image_shows": "'2 · A company brain': a large centred brain connected to SharePoint and Email, with a document line down to 'Cadence's own GitHub · BACKED UP'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S6",
+     "frame": "qa/frames/8536f5ec75e8/095-ev-shared.png",
+     "frame_sha256": "a4f6e07dfecb025fecccf6a1d795670fa6e1ce0ab5e02b7ab1fb9eb89e30163f",
+     "captured_at_sec": 62.51,
+     "promised_subject": "step 3: shared skills at work",
+     "promised_view": "facing two skills as they run",
+     "verdict": "delivered",
+     "image_shows": "'3 · Shared skills': a ticked Sign-off sheet and a Drawdown notice draft, 'ANYONE IN THE OFFICE CAN USE THEM' with six people holding copies.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S7",
+     "frame": "qa/frames/8536f5ec75e8/104-ev-team-tools.png",
+     "frame_sha256": "dda7a9ebcb59bfd8f4bb1039bbe39f8a8b215183f8c8243bf3f57961486e0e6a",
+     "captured_at_sec": 67.91,
+     "promised_subject": "step 4: the fortnightly sessions",
+     "promised_view": "facing the team calendar",
+     "verdict": "delivered",
+     "image_shows": "'4 · Teach the team': a W1-W8 calendar with fortnightly sessions marked, 'A WORKING SESSION EVERY FORTNIGHT', five people with amber ticks and 'SO THE TEAM CAN BUILD'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S8",
+     "frame": "qa/frames/8536f5ec75e8/118-ev-presentations.png",
+     "frame_sha256": "658bf305bfcb93d7d703fd03c01683c3efa4dba203ddfeb527238bf428662746",
+     "captured_at_sec": 80.27,
+     "promised_subject": "what the team built",
+     "promised_view": "facing the team's own tools",
+     "verdict": "delivered",
+     "image_shows": "What the team built: a finance numbers chart 'Built by someone in finance', a 'New deal' card with folders, and 'Presentations: \"half the time, at least\"'.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S9",
+     "frame": "qa/frames/8536f5ec75e8/121-ev-quote.png",
+     "frame_sha256": "9510fb8c968e88a7961bfdd9f9b5ea392ac1bc4b2eaeef70cf6b3169b8ff456e",
+     "captured_at_sec": 82.09,
+     "promised_subject": "the operations manager's quote",
+     "promised_view": "facing the quote",
+     "verdict": "delivered",
+     "image_shows": "The centred quote 'This space moves so fast, you need to have someone in your corner.' with the operations manager credit, lines dimmed before they are spoken.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S10",
+     "frame": "qa/frames/8536f5ec75e8/127-ev-cta-turn.png",
+     "frame_sha256": "5894dac66cf634c42377213190493edf2c9e9b7f66ae8264d6b09d18685ba1a2",
+     "captured_at_sec": 90.49,
+     "promised_subject": "a search box",
+     "promised_view": "facing a search box as it becomes the Hourglass offer",
+     "verdict": "delivered",
+     "image_shows": "'STILL USING AI LIKE THIS?' above a large green pill reading 'Talk to Hourglass →' (the search box after it turns).",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    },
+    {
+     "shot": "S11",
+     "frame": "qa/frames/8536f5ec75e8/131-end-card.png",
+     "frame_sha256": "12b7e6b211c2c3744d153a4fc6074066ae52215deee68e8ba83113e3b4c5edf8",
+     "captured_at_sec": 95.23,
+     "promised_subject": "the Hourglass end card",
+     "promised_view": "clean field",
+     "verdict": "delivered",
+     "image_shows": "End card: 'hourglass ai', '30-minute call · We'll find the 3 jobs eating your team's week · THEHOURGLASS.AI' and credits.",
+     "reviewed_by": "operator agent (Claude), 2026-11-19; agent verdict from the landing frame, not human approval"
+    }
+   ]
+  }
+ ]
+}

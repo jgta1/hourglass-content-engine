@@ -1,0 +1,17 @@
+A billion-dollar property pipeline, run by thirty-six people. At kickoff, five of them used AI. Seven weeks later, most of the office did, and people who'd never coded were building their own tools. Here's exactly what Hourglass did.
+
+Cadence Property Group, in Melbourne, was buried in reporting, compliance and presentations. Its team used AI like, in their words, "a glorified Google search engine". As their operations manager put it: "We're not software engineers."
+
+First, Hourglass took one job: the executive assistants' inboxes. The AI only labelled mail at first, until it sorted it the way the assistants would. Then it drafted replies, but it never sends or deletes. In one week, it sorted more than three and a half thousand emails.
+
+Second, a company brain. It reads Cadence's SharePoint and email, and it's backed up to Cadence's own GitHub.
+
+Third, shared skills for jobs like sign-off sheets and drawdown notices.
+
+Fourth, training, and a working session every fortnight, so the team could build on top.
+
+Then the team started building. Someone in finance who'd never coded built websites for the team's numbers. A new deal sets itself up from one email. Presentations take half the time, at least.
+
+As their operations manager says: this space moves so fast, you need to have someone in your corner.
+
+If your team still uses AI as a search box, talk to Hourglass.

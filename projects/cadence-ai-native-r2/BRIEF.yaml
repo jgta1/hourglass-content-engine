@@ -1,0 +1,111 @@
+contract_version: 4
+project_id: "cadence-ai-native-r2"
+topic: "How Hourglass took a 36-person property firm from five AI users to staff building their own tools in seven weeks"
+audience: "Curious operators and business leaders at 20–100-person Australian companies"
+desired_response: "contact"
+content_job: "conversion"
+story_type: "client_story"
+viewer_value: "A concrete, retellable method for AI adoption in a non-technical business: one job first, shared foundations, shared skills, teach the team to build."
+cta_required: true
+cta_naturalness_notes: "The ask calls back to the 'search box' before-state; the end card carries Hourglass's published call offer."
+engagement_trigger: "Seven weeks from five users to staff who'd never coded building tools; 'Here's exactly what Hourglass did.'"
+commentable_proposition: "Most firms start AI with a big system; Cadence started with one inbox."
+credible_counterposition: "Time savings are estimates; results depend on a team willing to learn and a fortnightly cadence."
+caption_mode: "editorial_expansion"
+caption_require_new_information: true
+caption_first_line_must_differ_from_hook: true
+caption_outputs:
+  - "CAPTIONS.md"
+  - "captions.json"
+media_sourcing:
+  primary_source_search_required: true
+  generated_fallback_allowed: false
+  media_source_ledger: "media-ledger.json"
+  visual_credits_required: true
+  notes: "All picture is original code illustration. No Cadence logo without consent; no staff faces."
+cover:
+  output: "COVER-SPEC.md"
+  visual_asset_ids: []
+  source_credit_ids:
+    - "S01"
+  brand_lock: "hourglass_official_wordmark"
+engagement_risk_limit: "Keep estimates attributed and quoted; do not claim measured ROI; do not name staff below the operations manager."
+platforms:
+  - "instagram"
+  - "tiktok"
+  - "linkedin"
+target_duration_sec: 90
+directing:
+  poster_frame: "The office of 36 desks with five lit, the rest about to light"
+  first_complete_idea_by_sec: 4
+  hardest_comprehension_shot: "step 1: labels only until right, then drafts, never sends"
+  continuity_object: "the office desks, which light up and gain tools"
+  motion_route: "hybrid"
+  peak_moment: "Then the team started building"
+  planned_stop: "the operations manager's quote"
+  energy_curve:
+    - "scale"
+    - "transformation promise"
+    - "before"
+    - "four steps"
+    - "payoff"
+    - "quote"
+    - "ask"
+  sync_points:
+    - "$1bn stamps on 'billion'"
+    - "five desks light on 'five'"
+    - "office floods on 'most of the office'"
+    - "each step numeral lands on First/Second/Third/Fourth"
+    - "deal folders appear on 'sets itself up'"
+tone:
+  - "clear"
+  - "confident"
+  - "warm"
+  - "restrained"
+story_family: "client_method"
+story_hypothesis: "Naming Hourglass's four steps with their design choices makes Hourglass's role retellable and credible."
+story_clarity:
+  governing_question: "How did a property firm with no software engineers get most of its office using AI, and building tools, in seven weeks?"
+  plain_language_retelling: "Cadence used AI like a search engine. Hourglass started with one job, sorting the assistants' inboxes, carefully, then built a company brain and shared skills with the team, then taught them to build. Within seven weeks most of the office used AI and people who'd never coded built their own tools."
+  actors_and_stable_names:
+    - "Cadence Property Group"
+    - "Hourglass"
+    - "the executive assistants"
+    - "the operations manager"
+    - "someone in finance"
+  essential_context_before_action:
+    - "they are not software engineers"
+    - "they used AI as a search box"
+  terms_to_explain_before_use:
+    - "company brain: AI that reads Cadence's SharePoint and email"
+    - "skill: shown doing its job"
+  likely_confusion_points:
+    - "who built what: Hourglass built foundations with the team; the team built tools"
+  first_listen_review: "pending"
+  ending:
+    documented_outcome: "Seven weeks after kickoff most of the office used AI; staff with no coding background built tools; presentations at half the time, at least (estimate)."
+    higher_level_meaning: "AI adoption works as a method: one job first, shared foundations, then teach the team to build."
+    evidence_bridge: "Each step is from the results page; the outcomes followed the fourth step (training and fortnightly sessions)."
+    viewer_relevance: "A 20–100 person business can follow the same order; Hourglass can be the someone in their corner."
+    source_and_scope_limit: "Hourglass's own client page; time savings are estimates."
+    opening_payoff: "The 'search box' before-state returns in the ask."
+ending_cta:
+  kind: "contact"
+  spoken_line: "If your team still uses AI as a search box, talk to Hourglass."
+  on_screen_line: "30-minute call: we'll find the 3 jobs eating your team's week · thehourglass.ai"
+  connects_to: "the 'glorified Google search engine' before-state and the four-step method"
+  none_reason: null
+must_include:
+  - "the four numbered steps"
+  - "estimates attributed to the operations manager"
+must_avoid:
+  - "staff names below the operations manager"
+  - "a Cadence logo without consent"
+  - "measured ROI claims"
+voice:
+  route: "house_preset"
+  consent_or_licence_id: null
+music:
+  mode: "story_selected"
+  recognition_priority: "medium"
+  licensed_asset_id: "life-in-silico"
