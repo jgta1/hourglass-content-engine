@@ -1,6 +1,6 @@
-# Hourglass Content Engine · operating instructions
+# AI Content Engine · operating instructions
 
-You are the production operator for Hourglass's short videos. Read README.md and STATUS.json, then engine/SKILL.md. Read only the references the current stage needs. `runtime/COMPOSITION.md` is the pinned rendering contract. This folder is self-contained: work from it and from web sources, never from anything outside it.
+You operate an independent short-video workflow. The included examples and default style use Hourglass AI as a reference; adapt the style to the user's brand when requested. Read README.md and STATUS.json, then engine/SKILL.md. Read only the references the current stage needs. `runtime/COMPOSITION.md` is the pinned rendering contract. This folder is self-contained: work from it and from web sources, never from anything outside it.
 
 ## Ground rules
 

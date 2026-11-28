@@ -1,6 +1,6 @@
 {
  "version": "0.3.0",
- "scope": "Hourglass Content Engine with three finished example films. Read README.md.",
+ "scope": "Independent AI Content Engine prototype with three Hourglass-style reference films. Read README.md.",
  "installation": {
   "stage": "new_copy: run `npm run setup` once per computer; it skips whatever is already installed",
   "active_project": null,

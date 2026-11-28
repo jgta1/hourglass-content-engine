@@ -1,9 +1,9 @@
 ---
 name: hourglass-content-engine
-description: Research, script, package, produce, and quality-check evidence-led vertical videos for Hourglass AI across Instagram, TikTok, and LinkedIn. Use for new Hourglass organic-social stories, platform variants, engagement plans, lead-magnet campaigns, or revisions to this reusable video system; do not use for unrelated brand content or direct publishing.
+description: Research, script, package, produce, and quality-check evidence-led vertical videos across Instagram, TikTok and LinkedIn. The reference style uses Hourglass AI as an example; adapt it to the requested brand. Use for organic-social stories, platform variants, engagement plans and revisions to this workflow; do not publish directly.
 ---
 
-# Hourglass Content Engine
+# AI Content Engine
 
 Create a truthful, visually distinctive Reel that turns a surprising technology fact into a short editorial story. Match the system, not another creator's identity.
 
